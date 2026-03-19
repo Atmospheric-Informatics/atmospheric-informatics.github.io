@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Members – Atmospheric Informatics Laboratory</title>
+  <meta name="description" content="Team members of the Atmospheric Informatics Laboratory, University of Tsukuba." />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2312213d'/><text y='72' x='12' font-size='68'>🌐</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+  <style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{--navy:#12213d;--navy-mid:#1c3358;--navy-light:#264573;--blue:#3a8fc7;--blue-light:#5aafe7;--sky:#e8f4fd;--white:#fff;--gray-light:#f5f7fa;--gray-mid:#e1e6ed;--gray-text:#64748b;--text:#1e293b;--accent:#f0a500;--radius:10px;--shadow:0 4px 24px rgba(18,33,61,.10);--shadow-lg:0 12px 48px rgba(18,33,61,.18);--trans:.25s ease;}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter','Noto Sans JP',sans-serif;color:var(--text);background:var(--white);line-height:1.7;overflow-x:hidden}
+  html[lang=ja] body{font-family:'Noto Sans JP','Inter',sans-serif}
+  a{color:var(--blue);text-decoration:none;transition:color var(--trans)}
+  a:hover{color:var(--blue-light)}
+  img{max-width:100%;display:block}
+  section{padding:110px 0}
+  .container{max-width:1140px;margin:0 auto;padding:0 32px}
+  .section-label{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+  .section-label::before{content:'';width:24px;height:2px;background:var(--blue);border-radius:2px;flex-shrink:0}
+  .section-title{font-family:'Merriweather',serif;font-size:2.1rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:12px}
+  html[lang=ja] .section-title{font-family:'Noto Sans JP',sans-serif}
+  .section-title span{color:var(--blue)}
+  .section-subtitle{color:var(--gray-text);font-size:1.02rem;margin-bottom:52px;max-width:580px;line-height:1.75}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(18,33,61,.96);backdrop-filter:blur(10px);height:64px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 1px 0 rgba(255,255,255,.06),0 4px 20px rgba(0,0,0,.2);transition:background var(--trans)}
+  .nav-brand{display:flex;align-items:center;gap:11px;color:var(--white);font-weight:700;font-size:1rem;flex-shrink:0}
+  .nav-logo{width:34px;height:34px;background:linear-gradient(135deg,var(--blue),var(--blue-light));border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.15rem}
+  .nav-right{display:flex;align-items:center;gap:10px}
+  .nav-links{display:flex;gap:2px}
+  .nav-links a{color:rgba(255,255,255,.72);padding:6px 13px;border-radius:7px;font-size:.89rem;font-weight:500;transition:all var(--trans)}
+  .nav-links a:hover,.nav-links a.active{color:var(--white);background:rgba(255,255,255,.1)}
+  .lang-switcher{display:flex;gap:2px;background:rgba(255,255,255,.07);border-radius:8px;padding:3px}
+  .lang-btn{padding:5px 11px;border-radius:6px;background:transparent;border:none;color:rgba(255,255,255,.5);font-size:.76rem;font-weight:700;cursor:pointer;transition:all var(--trans);letter-spacing:.04em}
+  .lang-btn.active{background:var(--blue);color:var(--white);box-shadow:0 2px 8px rgba(58,143,199,.4)}
+  .lang-btn:hover:not(.active){color:var(--white);background:rgba(255,255,255,.1)}
+
+  .team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:24px}
+  .member-group-label{grid-column:1/-1;font-size:1.05rem;font-weight:700;color:var(--navy);margin-top:18px;margin-bottom:10px;border-bottom:1px solid rgba(0,0,0,.08);padding-bottom:6px}
+  .member-card{text-align:center;transition:all var(--trans)}
+  .member-card a{display:block;text-decoration:none}
+  .member-photo-wrap{width:124px;height:124px;margin:0 auto 14px;position:relative}
+  .member-photo-wrap img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid rgba(58,143,199,.35);transition:all var(--trans);background:var(--navy-light)}
+  .member-card:hover .member-photo-wrap img{border-color:var(--blue-light);box-shadow:0 0 0 5px rgba(58,143,199,.18),0 8px 20px rgba(0,0,0,.3)}
+  .member-overlay{position:absolute;inset:0;border-radius:50%;background:rgba(58,143,199,0);display:flex;align-items:center;justify-content:center;transition:all var(--trans)}
+  .member-card:hover .member-overlay{background:rgba(58,143,199,.18)}
+  .member-overlay span{color:white;font-size:1.1rem;opacity:0;transition:opacity var(--trans)}
+  .member-card:hover .member-overlay span{opacity:1}
+  .member-placeholder{width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,var(--navy-light),var(--navy-mid));display:flex;align-items:center;justify-content:center;font-size:2rem;color:rgba(255,255,255,.35);border:3px solid rgba(58,143,199,.35)}
+  .member-name{font-size:.95rem;font-weight:600;color:var(--navy);margin-bottom:4px}
+  .member-role{font-size:.8rem;color:var(--blue-light);font-weight:500}
+  .member-bio{font-size:.75rem;color:rgba(0,0,0,.6);margin-top:5px;line-height:1.5}
+  </style>
+</head>
+<body>
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">🌐</div>
+    <span>AI<sup style="font-size:.62em;opacity:.65">atmos</sup> Lab</span>
+  </div>
+  <div class="nav-right">
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" data-i18n="nav_home">Home</a>
+      <a href="members.html" data-i18n="nav_members">Members</a>
+      <a href="projects.html" data-i18n="nav_projects">Projects</a>
+      <a href="index.html#news" data-i18n="nav_news">News</a>
+      <a href="index.html#publications" data-i18n="nav_publications">Publications</a>
+      <a href="index.html#gallery" data-i18n="nav_gallery">Gallery</a>
+      <a href="index.html#join" data-i18n="nav_join">Join Us</a>
+    </div>
+    <div class="lang-switcher">
+      <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+      <button class="lang-btn" id="btn-ja" onclick="switchLang('ja')">日本語</button>
+    </div>
+    <div class="nav-toggle" onclick="toggleNav()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<section id="members">
+  <div class="container">
+    <div class="anim">
+      <div class="section-label" data-i18n="label_team">People</div>
+      <h2 class="section-title" data-i18n-html="team_title">Our <span>Team</span></h2>
+      <p class="section-subtitle" data-i18n="team_subtitle"></p>
+    </div>
+    <div class="team-grid" id="team-grid"></div>
+  </div>
+</section>
+
+<footer style="padding:48px 0;background:var(--navy);color:rgba(255,255,255,.65);text-align:center;">
+  <div class="container">
+    <p style="margin-bottom:8px;">Center for Computational Sciences, University of Tsukuba</p>
+    <p style="font-size:.9rem;">&copy; <span id="year"></span> Atmospheric Informatics Laboratory</p>
+  </div>
+</footer>
+
+<script>
+let lang = (localStorage.getItem('lang') || navigator.language || 'en').startsWith('ja') ? 'ja' : 'en';
+let ui = {};
+
+function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}
+async function fetchFile(path){try{const r=await fetch(path);if(!r.ok) throw new Error(r.status);return await r.text()}catch(e){console.warn('Could not load',path,e.message);return null}}
+
+function applyUI(){
+  const t = ui[lang];
+  if(!t) return;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    if(t[el.dataset.i18n] !== undefined) el.textContent = t[el.dataset.i18n];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    if(t[el.dataset.i18nHtml] !== undefined) el.innerHTML = t[el.dataset.i18nHtml];
+  });
+  document.documentElement.lang = lang;
+  document.getElementById('btn-en').classList.toggle('active', lang==='en');
+  document.getElementById('btn-ja').classList.toggle('active', lang==='ja');
+}
+
+function parseSections(text){
+  const sections = {}; let current='__main__'; sections[current]=[];
+  text.split('\n').forEach(line => {
+    const h2 = line.match(/^##\s+(.+)/);
+    if(h2){ current = h2[1].trim(); sections[current]=[]; }
+    else sections[current].push(line);
+  });
+  return sections;
+}
+
+function observeAnims(){
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+  }, {threshold:.12});
+  document.querySelectorAll('.anim').forEach(el => obs.observe(el));
+}
+
+async function loadMembers(){
+  const text = await fetchFile('data/members.csv');
+  if(!text) return;
+  const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
+  const grid = document.getElementById('team-grid');
+  grid.innerHTML = '';
+
+  const order = ['Principal Investigator','Associate Professor','Assistant Professor','Postdoctoral','PhD Student','Master Student','Visiting','主任研究員','准教授','助教','博士研究員','博士課程','修士課程'];
+  const categories = [
+    { label:'Principal Investigator', match: r=>/Principal Investigator|主任研究員/i.test(r) },
+    { label:'Staff', match: r=>/(Associate Professor|Assistant Professor|准教授|助教|Research Staff|Staff)/i.test(r) },
+    { label:'Postdoc', match: r=>/(Postdoctoral|博士研究員)/i.test(r) },
+    { label:'PhD Students', match: r=>/(PhD Student|博士課程)/i.test(r) },
+    { label:'Master Students', match: r=>/(Master Student|修士課程)/i.test(r) },
+    { label:'Undergraduates', match: r=>/(Under|Bachelor|学部)/i.test(r) },
+    { label:'Visitors', match: r=>/Visiting/i.test(r) },
+    { label:'Other', match: r=>true }
+  ];
+
+  const rows = data.sort((a,b) => {
+    const ai = order.findIndex(r => (a.role||'').includes(r));
+    const bi = order.findIndex(r => (b.role||'').includes(r));
+    return (ai===-1?99:ai) - (bi===-1?99:bi);
+  });
+
+  let lastCategory = '';
+  let memberIdx = 0;
+  rows.forEach(row => {
+    const name  = row.name?.trim() || '';
+    const role  = (lang==='ja' && row.role_ja?.trim() ? row.role_ja : row.role)?.trim() || '';
+    const bio   = (lang==='ja' && row.bio_ja?.trim()  ? row.bio_ja  : row.bio)?.trim()  || '';
+    const photo = row.photo?.trim() || '';
+    const link  = row.link?.trim() || '';
+
+    const category = categories.find(c => c.match(role)) || categories[categories.length-1];
+    if(category.label !== lastCategory){
+      grid.innerHTML += `<div class="member-group-label">${category.label}</div>`;
+      lastCategory = category.label;
+    }
+
+    const delay = memberIdx < 4 ? `anim-delay-${(memberIdx%4)+1}` : '';
+    memberIdx += 1;
+
+    const photoHtml = photo ? `<img src="${photo}" alt="${name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : '';
+    const placeholderHtml = `<div class="member-placeholder" ${photo?'style="display:none"':''}>👤</div>`;
+    const inner = `<div class="member-photo-wrap">${photoHtml}${placeholderHtml}<div class="member-overlay"><span>🔗</span></div></div><div class="member-name">${name}</div><div class="member-role">${role}</div>${bio?`<div class="member-bio">${bio}</div>`:''}`;
+
+    grid.innerHTML += link
+      ? `<div class="member-card anim ${delay}"><a href="${link}" target="_blank">${inner}</a></div>`
+      : `<div class="member-card anim ${delay}">${inner}</div>`;
+  });
+
+  observeAnims();
+}
+
+async function switchLang(l){
+  if(l===lang) return;
+  lang = l;
+  localStorage.setItem('lang', lang);
+  applyUI();
+  await loadMembers();
+}
+
+async function boot(){
+  ui = JSON.parse(await fetchFile('data/ui.json') || '{}');
+  applyUI();
+  document.getElementById('year').textContent = new Date().getFullYear();
+  highlightActiveNav();
+  await loadMembers();
+}
+
+function highlightActiveNav() {
+  const path = window.location.pathname.split('/').pop();
+  const links = document.querySelectorAll('.nav-links a');
+  links.forEach(a => a.classList.remove('active'));
+  if(!path || path === '' || path === 'index.html' || path === '/') {
+    document.querySelector('.nav-links a[href="index.html"]').classList.add('active');
+  } else {
+    const target = document.querySelector(`.nav-links a[href$="${path}"]`);
+    if(target) target.classList.add('active');
+  }
+}
+
+boot();
+</script>
+</body>
+</html>

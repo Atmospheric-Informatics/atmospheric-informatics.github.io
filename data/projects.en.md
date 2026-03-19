@@ -1,15 +1,47 @@
-## Atmospheric Informatics
+## Urban AI Heat Forecasting
 
-Discovery of novel atmospheric sciences using artificial intelligence and data mining techniques. We develop machine learning frameworks to extract patterns from large observational and model datasets, uncovering mechanisms that traditional analysis methods cannot detect.
+**Overview:** Developing a machine-learning system for high-resolution urban heat forecasts using satellite data, weather models, and building footprint data.
 
-## Numerical Modeling
+## Image
 
-Development and application of numerical models for climate and weather prediction, with a focus on land-air interaction modeling. Our work includes high-resolution regional climate simulations and parameterization development for next-generation models.
+assets/research/ai.jpg
 
-## Extreme Weather & Climate
+- **Status:** Ongoing (2024–present)
+- **Key people:** Dr. Q.V. Doan, M1 Student A, PhD Student B
+- **Link:** https://github.com/AtmosInfoLab/urban-heat
 
-Investigation of extreme weather and climate mechanisms, particularly how they change under global climate change. We study heatwaves, heavy rainfall, and tropical cyclones using both dynamical and statistical approaches to improve risk assessment and early warning systems.
+## High-Resolution Regional Climate Modeling
 
-## Urban Climate
+**Overview:** Building and validating a regional climate model that resolves urban land–atmosphere processes at 1 km resolution.
 
-Investigation of urban climate change focusing on local urbanization impacts and global change effects. We identify urban climate risks and develop mitigation solutions — including urban heat island analysis, urban flood risk modeling, and green infrastructure assessment at city scales.
+## Image
+
+assets/research/modeling.jpg
+
+- **Status:** In development (2023–2025)
+- **Key people:** Prof. X, Dr. Y, Postdoc Z
+- **Link:** https://doi.org/10.1234/xyz
+
+## Extreme Weather Risk Assessment
+
+**Overview:** Combining AI and ensemble dynamical forecasts to estimate extreme rainfall and heat risk under climate change scenarios.
+
+## Image
+
+assets/research/extreme.jpg
+
+- **Status:** Data analysis phase (2024)
+- **Key people:** Dr. Q.V. Doan, M2 Student C
+- **Link:** https://atmos-info-lab.github.io/projects/extreme-weather
+
+## Urban Climate Resilience Toolkit
+
+**Overview:** Creating open-source tools to quantify urban cooling strategies (green roofs, tree planting) using observational data and numerical simulations.
+
+## Image
+
+assets/research/urban.jpg
+
+- **Status:** Prototype released
+- **Key people:** Team members across CCS and collaborators
+- **Link:** https://github.com/AtmosInfoLab/urban-resilience

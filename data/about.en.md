@@ -1,6 +1,6 @@
-The **Atmospheric Informatics Laboratory (AI Lab)** is part of the [Center for Computational Sciences](https://www.ccs.tsukuba.ac.jp/eng/) at the **University of Tsukuba**, Ibaraki, Japan.
+The **Atmospheric Informatics Laboratory (AI Lab)** operates under the [Center for Computational Sciences](https://www.ccs.tsukuba.ac.jp/eng/) at the **University of Tsukuba**, Japan.
 
-Our mission is to explore **the next paradigm of atmospheric science** by integrating data science, artificial intelligence, data mining, and numerical modeling to advance our understanding of atmospheric systems. We place particular emphasis on extreme weather and climate events at regional and city scales within the context of global climate change.
+Our mission is to explore **the next paradigm of atmospheric science** by integrating physical modeling, artificial intelligence, data mining, high-performance computing to advance the explanation and prediction of the atmospheric system. We place particular emphasis on extreme weather and climate events at regional and city scales within the context of global climate change.
 
 Dr. Doan Q.V. serves as a Lead Author for the **IPCC Special Report on Climate Change and Cities**, representing one of four lead authors from Japan among 100 global experts.
 
@@ -16,7 +16,7 @@ Dr. Doan Q.V. serves as a Lead Author for the **IPCC Special Report on Climate C
 
 **4+** – Core Research Areas
 **10+** – Active Projects
-**50+** – Publications
+**60+** – Publications
 
 ## Tagline
 

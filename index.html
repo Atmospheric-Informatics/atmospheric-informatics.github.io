@@ -205,13 +205,14 @@
   /* ════════════════════════════════════════════════════════════
      RESEARCH AREAS
   ════════════════════════════════════════════════════════════ */
-  #research{background:var(--gray-light)}
-  .research-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
-  .research-card{background:var(--white);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transition:all var(--trans)}
+  #research, .about-research{background:var(--gray-light)}
+  .about-research{margin-top:48px;padding:40px 0;border-radius:18px}
+  .research-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+  .research-card{background:var(--white);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transition:all var(--trans);border-top:4px solid var(--blue)}
   .research-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
-  .research-card-top{height:8px;background:linear-gradient(90deg,var(--blue),var(--blue-light))}
-  .research-card-body{padding:28px 26px}
-  .research-icon{width:52px;height:52px;background:var(--sky);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;margin-bottom:16px}
+  .research-card-body{padding:22px 20px 26px;display:flex;flex-direction:column;gap:14px}
+  .research-card-body img{width:100%;height:auto;max-height:200px;object-fit:cover;border-radius:8px;margin-bottom:16px;display:block}
+  .research-icon{width:52px;height:52px;background:var(--sky);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;margin-bottom:16px;display:none}
   .research-card h3{font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:10px}
   .research-card p{font-size:.9rem;color:var(--gray-text);line-height:1.75}
 
@@ -219,7 +220,7 @@
      NEWS
   ════════════════════════════════════════════════════════════ */
   #news{background:var(--white)}
-  .news-list{display:flex;flex-direction:column}
+  .news-list{display:flex;flex-direction:column;max-height:520px;overflow-y:auto;padding-right:10px;border:1px solid rgba(150,150,160,.2);border-radius:12px;background:rgba(250,250,252,.85)}
   .news-item{display:flex;gap:20px;align-items:flex-start;padding:20px 16px;border-bottom:1px solid var(--gray-mid);border-radius:8px;transition:all var(--trans)}
   .news-item:first-child{border-top:1px solid var(--gray-mid)}
   .news-item:hover{background:var(--sky);border-color:transparent}
@@ -229,16 +230,12 @@
   .news-title a{color:inherit}
   .news-title a:hover{color:var(--blue)}
   .news-badge{display:inline-block;background:var(--sky);color:var(--blue);font-size:.68rem;font-weight:700;padding:2px 9px;border-radius:12px;margin-right:7px;vertical-align:middle;letter-spacing:.04em}
+  .news-list::-webkit-scrollbar{width:10px}
+  .news-list::-webkit-scrollbar-thumb{background:rgba(58,143,199,.4);border-radius:10px}
+  .news-list::-webkit-scrollbar-track{background:rgba(0,0,0,.05);border-radius:10px}
 
-  /* ════════════════════════════════════════════════════════════
-     TEAM
-  ════════════════════════════════════════════════════════════ */
-  #team{background:var(--navy)}
-  #team .section-label{color:var(--blue-light)}
-  #team .section-label::before{background:var(--blue-light)}
-  #team .section-title{color:var(--white)}
-  #team .section-subtitle{color:rgba(255,255,255,.5)}
   .team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:24px}
+  .member-group-label{grid-column:1/-1;font-size:1.05rem;font-weight:700;color:var(--navy);margin-top:18px;margin-bottom:10px;border-bottom:1px solid rgba(0,0,0,.08);padding-bottom:6px}
   .member-card{text-align:center;transition:all var(--trans)}
   .member-card a{display:block;text-decoration:none}
   .member-photo-wrap{width:124px;height:124px;margin:0 auto 14px;position:relative}
@@ -375,14 +372,14 @@
 <nav>
   <div class="nav-brand">
     <div class="nav-logo">🌐</div>
-    <span>AI<sup style="font-size:.62em;opacity:.65">atmos</sup> Lab</span>
+    <span>A<sup style="font-size:.62em;opacity:.65">atmos</sup> I<sup style="font-size:.62em;opacity:.65">nformatics</sup> Lab</span>
   </div>
   <div class="nav-right">
     <div class="nav-links" id="navLinks">
-      <a href="#about"        data-i18n="nav_about">About</a>
-      <a href="#research"     data-i18n="nav_research">Research</a>
+      <a href="#about"        data-i18n="nav_home">Home</a>
+      <a href="members.html"  data-i18n="nav_members">Members</a>
+      <a href="projects.html" data-i18n="nav_projects">Projects</a>
       <a href="#news"         data-i18n="nav_news">News</a>
-      <a href="#team"         data-i18n="nav_team">Team</a>
       <a href="#publications" data-i18n="nav_publications">Publications</a>
       <a href="#gallery"      data-i18n="nav_gallery">Gallery</a>
       <a href="#join"         data-i18n="nav_join">Join Us</a>
@@ -416,7 +413,7 @@
           Exploring the next paradigm of atmospheric science through AI, data mining, and numerical modeling.
         </p>
         <div class="hero-cta">
-          <a href="#research" class="btn btn-primary" data-i18n="hero_cta_research">Our Research ↓</a>
+          <a href="#about" class="btn btn-primary" data-i18n="hero_cta_research">Our Research ↓</a>
           <a href="#publications" class="btn btn-outline" data-i18n="hero_cta_pubs">Publications</a>
         </div>
         <div class="hero-stats" id="hero-stats"></div>
@@ -434,7 +431,7 @@
 <div id="stats-bar">
   <div class="container">
     <div class="stats-bar-inner" id="stats-bar-inner">
-      <!-- populated from about.*.md Stats section -->
+      <!-- populated from data.json about stats -->
     </div>
   </div>
 </div>
@@ -460,6 +457,15 @@
         <h3 id="affiliations-heading" style="font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:18px" data-i18n="about_affiliations">Affiliations &amp; Initiatives</h3>
         <div class="aff-cards" id="affiliations"></div>
       </div>
+    </div>
+
+    <div class="about-research">
+      <div class="anim">
+        <div class="section-label" data-i18n="label_research">What We Do</div>
+        <h2 class="section-title" data-i18n-html="research_title">Research <span>Areas</span></h2>
+        <p class="section-subtitle" data-i18n="research_subtitle"></p>
+      </div>
+      <div class="research-grid" id="research-grid"></div>
     </div>
   </div>
 </section>
@@ -488,17 +494,6 @@
   </div>
 </section>
 
-<!-- ══ RESEARCH AREAS ════════════════════════════════════════ -->
-<section id="research">
-  <div class="container">
-    <div class="anim">
-      <div class="section-label" data-i18n="label_research">What We Do</div>
-      <h2 class="section-title" data-i18n-html="research_title">Research <span>Areas</span></h2>
-      <p class="section-subtitle" data-i18n="research_subtitle"></p>
-    </div>
-    <div class="research-grid" id="research-grid"></div>
-  </div>
-</section>
 
 <!-- ══ NEWS ══════════════════════════════════════════════════ -->
 <section id="news">
@@ -509,18 +504,6 @@
       <p class="section-subtitle" data-i18n="news_subtitle"></p>
     </div>
     <div class="news-list" id="news-list"></div>
-  </div>
-</section>
-
-<!-- ══ TEAM ═══════════════════════════════════════════════════ -->
-<section id="team">
-  <div class="container">
-    <div class="anim">
-      <div class="section-label" data-i18n="label_team">People</div>
-      <h2 class="section-title" data-i18n-html="team_title">Our <span>Team</span></h2>
-      <p class="section-subtitle" data-i18n="team_subtitle"></p>
-    </div>
-    <div class="team-grid" id="team-grid"></div>
   </div>
 </section>
 
@@ -585,10 +568,9 @@
       </div>
       <div class="footer-col">
         <h4 data-i18n="footer_navigate">Navigate</h4>
-        <a href="#about"        data-i18n="nav_about">About</a>
-        <a href="#research"     data-i18n="nav_research">Research</a>
+        <a href="#about"        data-i18n="nav_home">Home</a>
+        <a href="members.html"  data-i18n="nav_members">Members</a>
         <a href="#news"         data-i18n="nav_news">News</a>
-        <a href="#team"         data-i18n="nav_team">Team</a>
         <a href="#publications" data-i18n="nav_publications">Publications</a>
         <a href="#gallery"      data-i18n="nav_gallery">Gallery</a>
         <a href="#join"         data-i18n="nav_join">Join Us</a>
@@ -603,7 +585,7 @@
     </div>
     <div class="footer-bottom">
       <span>© <span id="year"></span> Atmospheric Informatics Laboratory, University of Tsukuba</span>
-      <span class="footer-badge">🌍 <span data-i18n="footer_badge">Content updated via Markdown &amp; CSV</span></span>
+      <span class="footer-badge">🌍 <span data-i18n="footer_badge">Content updated via JSON data</span></span>
     </div>
   </div>
 </footer>
@@ -723,7 +705,10 @@ async function switchLang(l) {
   document.getElementById('btn-en').classList.toggle('active', lang==='en');
   document.getElementById('btn-ja').classList.toggle('active', lang==='ja');
   applyUI();
-  await Promise.all([loadAbout(), loadResearch(), loadNews(), loadTeam(), loadHighlight(), loadPositions()]);
+  const tasks = [loadAbout(), loadResearch(), loadNews(), loadPublications(), loadGallery(), loadPositions()];
+  if(ui[lang]?.show_highlight !== false) tasks.push(loadHighlight());
+  else document.getElementById('highlight')?.remove();
+  await Promise.all(tasks);
   renderPubs(allPubs);
 }
 
@@ -816,16 +801,35 @@ async function loadAbout() {
 
 /* ── RESEARCH ───────────────────────────────────────────────── */
 async function loadResearch() {
-  const text = await fetchFile(`data/projects.${lang}.md`);
+  const text = await fetchFile(`data/research-areas.${lang}.md`);
   if(!text) return;
   const grid = document.getElementById('research-grid');
   grid.innerHTML = '';
-  text.split(/\n##\s+/).filter(Boolean).forEach((block, i) => {
+  // Split into research sections (but keep "## Image" inside a section)
+  text.split(/\n##\s+(?!Image\b)/).filter(Boolean).forEach((block, i) => {
     const lines = block.trim().split('\n');
     const title = lines[0].replace(/^#*\s*/,'').trim();
-    const desc  = lines.slice(1).join(' ').trim();
+    let desc = '', image = '';
+    let inDesc = true;
+    for(let j=1; j<lines.length; j++) {
+      if(lines[j].trim() === '## Image') {
+        inDesc = false;
+        // Allow blank line between the header and the path
+        for(let k=j+1;k<lines.length;k++) {
+          const candidate = lines[k]?.trim();
+          if(!candidate) continue;
+          image = candidate;
+          break;
+        }
+        break;
+      }
+      if(inDesc) desc += lines[j] + ' ';
+    }
+    desc = desc.trim();
     const delay = i < 4 ? `anim-delay-${i+1}` : '';
-    grid.innerHTML += `<div class="research-card anim ${delay}"><div class="research-card-top"></div><div class="research-card-body"><div class="research-icon">${RESEARCH_ICONS[i]||'🔬'}</div><h3>${title}</h3><p>${desc}</p></div></div>`;
+    const imgHtml = image ? `<img src="${image}" alt="${title}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">` : '';
+    const iconHtml = `<div class="research-icon">${RESEARCH_ICONS[i]||'🔬'}</div>`;
+    grid.innerHTML += `<div class="research-card anim ${delay}"><div class="research-card-body">${imgHtml}${iconHtml}<h3>${title}</h3><p>${desc}</p></div></div>`;
   });
   observeAnims();
 }
@@ -863,17 +867,39 @@ async function loadTeam() {
   const grid = document.getElementById('team-grid');
   grid.innerHTML = '';
   const order = ['Principal Investigator','Associate Professor','Assistant Professor','Postdoctoral','PhD Student','Master Student','Visiting','主任研究員','准教授','助教','博士研究員','博士課程','修士課程'];
-  data.sort((a,b) => {
+  const categories = [
+    { label:'Principal Investigator', match: r=>/Principal Investigator|主任研究員/i.test(r) },
+    { label:'Staff', match: r=>/(Associate Professor|Assistant Professor|准教授|助教|Research Staff|Staff)/i.test(r) },
+    { label:'Postdoc', match: r=>/(Postdoctoral|博士研究員)/i.test(r) },
+    { label:'PhD Students', match: r=>/(PhD Student|博士課程)/i.test(r) },
+    { label:'Master Students', match: r=>/(Master Student|修士課程)/i.test(r) },
+    { label:'Undergraduates', match: r=>/(Under|Bachelor|学部)/i.test(r) },
+    { label:'Visitors', match: r=>/Visiting/i.test(r) },
+    { label:'Other', match: r=>true }
+  ];
+  const rows = data.sort((a,b) => {
     const ai = order.findIndex(r=>(a.role||'').includes(r));
     const bi = order.findIndex(r=>(b.role||'').includes(r));
     return (ai===-1?99:ai)-(bi===-1?99:bi);
-  }).forEach((row,i) => {
+  });
+  let lastCategory = '';
+  let memberIdx = 0;
+  rows.forEach((row) => {
     const name  = row.name?.trim() || '';
     const role  = (lang==='ja' && row.role_ja?.trim() ? row.role_ja : row.role)?.trim() || '';
     const bio   = (lang==='ja' && row.bio_ja?.trim()  ? row.bio_ja  : row.bio)?.trim()  || '';
     const photo = row.photo?.trim() || '';
     const link  = row.link?.trim() || '';
-    const delay = i < 4 ? `anim-delay-${(i%4)+1}` : '';
+
+    const category = categories.find(c => c.match(role)) || categories[categories.length-1];
+    if(category.label !== lastCategory) {
+      grid.innerHTML += `<div class="member-group-label">${category.label}</div>`;
+      lastCategory = category.label;
+    }
+
+    const delay = memberIdx < 4 ? `anim-delay-${(memberIdx%4)+1}` : '';
+    memberIdx += 1;
+
     const photoHtml = photo ? `<img src="${photo}" alt="${name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : '';
     const placeholderHtml = `<div class="member-placeholder" ${photo?'style="display:none"':''}>👤</div>`;
     const inner = `<div class="member-photo-wrap">${photoHtml}${placeholderHtml}<div class="member-overlay"><span>🔗</span></div></div><div class="member-name">${name}</div><div class="member-role">${role}</div>${bio?`<div class="member-bio">${bio}</div>`:''}`;
@@ -919,63 +945,64 @@ function filterPubs(btn) {
 async function loadHighlight() {
   const text = await fetchFile(`data/highlight.${lang}.md`);
   if(!text) return;
-  const s = parseSections(text);
-  // Title (h1 in __main__)
-  const titleMatch = s['__main__'].join('\n').match(/^#\s+(.+)/m);
-  if(titleMatch) document.getElementById('highlight-title').textContent = titleMatch[1];
-  // Description
-  const descLines = s['__main__'].filter(l => l.trim() && !l.startsWith('#'));
-  if(descLines.length) document.getElementById('highlight-desc').textContent = descLines.join(' ').trim();
-  // Tags
-  const tagKey = Object.keys(s).find(k => /^tags?$/i.test(k));
-  if(tagKey) {
-    const metaEl = document.getElementById('highlight-meta');
-    metaEl.innerHTML = '';
-    s[tagKey].filter(l=>l.trim()).forEach(t => {
-      metaEl.innerHTML += `<span class="highlight-tag">${t.replace(/^[-*]\s*/,'').trim()}</span>`;
-    });
-  }
-  // Link
-  const linkKey = Object.keys(s).find(k => /^link$/i.test(k));
-  if(linkKey) {
-    const lnk = s[linkKey].find(l=>l.trim());
-    if(lnk) document.getElementById('highlight-link').href = lnk.trim();
-  }
-  // Image
-  const imgKey = Object.keys(s).find(k => /^image$/i.test(k));
-  if(imgKey) {
-    const src = s[imgKey].find(l=>l.trim());
-    if(src) {
-      const wrap = document.getElementById('highlight-img-wrap');
-      wrap.innerHTML = `<img src="${src.trim()}" alt="Research highlight" onerror="this.parentElement.innerHTML='<div class=highlight-placeholder><div class=highlight-placeholder-icon>🌍</div></div>'">`;
+  const lines = text.split('\n');
+  let title = '', desc = '', tags = [], link = '', image = '', stats = [];
+  let section = '';
+  lines.forEach(line => {
+    if(line.startsWith('## ')) {
+      section = line.slice(3).trim().toLowerCase();
+    } else if(line.trim()) {
+      switch(section) {
+        case 'title': title += line + '\n'; break;
+        case 'description': desc += line + '\n'; break;
+        case 'tags': tags = line.split(',').map(t=>t.trim()); break;
+        case 'link': link = line.trim(); break;
+        case 'image': image = line.trim(); break;
+        case 'stats': stats = JSON.parse(line); break;
+      }
     }
+  });
+  // Title
+  if(title.trim()) document.getElementById('highlight-title').textContent = title.trim();
+  // Description
+  if(desc.trim()) document.getElementById('highlight-desc').textContent = desc.trim();
+  // Tags
+  const metaEl = document.getElementById('highlight-meta');
+  metaEl.innerHTML = '';
+  tags.forEach(tag => {
+    metaEl.innerHTML += `<span class="highlight-tag">${tag}</span>`;
+  });
+  // Link
+  if(link) document.getElementById('highlight-link').href = link;
+  // Image
+  if(image) {
+    const wrap = document.getElementById('highlight-img-wrap');
+    wrap.innerHTML = `<img src="${image}" alt="Research highlight" onerror="this.parentElement.innerHTML='<div class=highlight-placeholder><div class=highlight-placeholder-icon>🌍</div></div>'">`;
   }
   // Stats strip
-  const statKey = Object.keys(s).find(k => /^stats?$/i.test(k));
   const strip = document.getElementById('highlight-stats');
   strip.innerHTML = '';
-  if(statKey) {
-    (s[statKey].join('\n').match(/\*\*(.+?)\*\*\s*[–—-]\s*(.+)/g) || []).forEach(line => {
-      const m = line.match(/\*\*(.+?)\*\*\s*[–—-]\s*(.+)/);
-      if(m) strip.innerHTML += `<div class="highlight-stat"><div class="highlight-stat-num">${m[1]}</div><div class="highlight-stat-label">${m[2]}</div></div>`;
-    });
-  }
+  stats.forEach(stat => {
+    strip.innerHTML += `<div class="highlight-stat"><div class="highlight-stat-num">${stat.value}</div><div class="highlight-stat-label">${stat.label}</div></div>`;
+  });
 }
 
 /* ── GALLERY ────────────────────────────────────────────────── */
 async function loadGallery() {
   const text = await fetchFile('data/gallery.csv');
-  const grid = document.getElementById('gallery-grid');
-  grid.innerHTML = '';
   if(!text) {
     // Show placeholder slots
+    const grid = document.getElementById('gallery-grid');
+    grid.innerHTML = '';
     for(let i=0;i<6;i++) {
       grid.innerHTML += `<div class="gallery-item anim anim-delay-${(i%3)+1}"><div class="gallery-placeholder"><div class="gallery-placeholder-icon">📷</div><div class="gallery-placeholder-text">[ Add photo to data/gallery.csv ]</div></div></div>`;
     }
     observeAnims(); return;
   }
-  const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
-  data.forEach((row,i) => {
+  const { data: gallery } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
+  const grid = document.getElementById('gallery-grid');
+  grid.innerHTML = '';
+  gallery.forEach((row,i) => {
     const photo   = row.photo?.trim() || '';
     const caption = (lang==='ja' && row.caption_ja?.trim() ? row.caption_ja : row.caption)?.trim() || '';
     const delay   = `anim-delay-${(i%3)+1}`;
@@ -991,17 +1018,21 @@ async function loadGallery() {
 /* ── JOIN US / POSITIONS ────────────────────────────────────── */
 async function loadPositions() {
   const text = await fetchFile('data/positions.csv');
+  if(!text) {
+    const wrap = document.getElementById('positions-wrap');
+    const contactLabel = ui[lang]?.positions_contact  || 'No open positions? Contact us to discuss opportunities.';
+    const emailEl = document.getElementById('footer-email');
+    const contactHref = emailEl?.href || 'mailto:lab@example.com';
+    wrap.innerHTML = `<div class="join-no-positions"><div style="font-size:2.2rem">🔬</div><p>${contactLabel} <a href="${contactHref}">${ui[lang]?.footer_contact||'Contact Us'}</a></p></div>`;
+    return;
+  }
+  const { data: positions } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
   const wrap = document.getElementById('positions-wrap');
   const applyLabel   = ui[lang]?.positions_apply   || 'Apply Now';
   const contactLabel = ui[lang]?.positions_contact  || 'No open positions? Contact us to discuss opportunities.';
   const emailEl = document.getElementById('footer-email');
   const contactHref = emailEl?.href || 'mailto:lab@example.com';
-  if(!text) {
-    wrap.innerHTML = `<div class="join-no-positions"><div style="font-size:2.2rem">🔬</div><p>${contactLabel} <a href="${contactHref}">${ui[lang]?.footer_contact||'Contact Us'}</a></p></div>`;
-    return;
-  }
-  const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
-  const open = data.filter(r => (r.status||'').trim().toLowerCase() !== 'closed');
+  const open = positions.filter(r => (r.status||'').trim().toLowerCase() !== 'closed');
   if(!open.length) {
     wrap.innerHTML = `<div class="join-no-positions"><div style="font-size:2.2rem">🔬</div><p>${contactLabel} <a href="${contactHref}">${ui[lang]?.footer_contact||'Contact Us'}</a></p></div>`;
     return;
@@ -1029,19 +1060,27 @@ async function loadPositions() {
 }
 
 /* ── BOOT ───────────────────────────────────────────────────── */
-(async () => {
-  const uiText = await fetchFile('data/ui.json');
-  if(uiText) { try { ui = JSON.parse(uiText); } catch(e) { console.warn('ui.json error',e); } }
+async function boot() {
+  ui = JSON.parse(await fetchFile('data/ui.json') || '{}');
   document.documentElement.lang = lang;
   document.getElementById('btn-en').classList.toggle('active', lang==='en');
   document.getElementById('btn-ja').classList.toggle('active', lang==='ja');
   applyUI();
+  const tasks = [
+    loadAbout(),
+    loadResearch(),
+    loadNews(),
+    loadTeam(),
+    loadPublications(),
+    loadGallery(),
+    loadPositions()
+  ];
+  if(ui[lang]?.show_highlight !== false) tasks.push(loadHighlight());
+  else document.getElementById('highlight')?.remove();
+  await Promise.all(tasks);
   observeAnims();
-  await Promise.all([
-    loadAbout(), loadResearch(), loadNews(), loadTeam(),
-    loadPublications(), loadGallery(), loadPositions(), loadHighlight()
-  ]);
-})();
+}
+boot();
 </script>
 </body>
 </html>
