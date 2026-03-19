@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- ── Primary Meta ─────────────────────────────────────────── -->
+  <title>Atmospheric Informatics Laboratory – University of Tsukuba</title>
+  <meta name="description" content="The Atmospheric Informatics Laboratory (AI Lab) at the Center for Computational Sciences, University of Tsukuba. We explore the next paradigm of atmospheric science through AI and data science.">
+  <meta name="keywords" content="atmospheric science, AI, machine learning, climate, urban climate, numerical modeling, University of Tsukuba">
+  <meta name="author" content="Atmospheric Informatics Laboratory">
+
+  <!-- ── Open Graph (social sharing) ──────────────────────────── -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://atmos-info-lab.github.io/">
+  <meta property="og:title"       content="Atmospheric Informatics Laboratory – University of Tsukuba">
+  <meta property="og:description" content="Exploring the next paradigm of atmospheric science through AI, data mining, and numerical modeling.">
+  <meta property="og:image"       content="assets/og-image.png">
+  <meta name="twitter:card"       content="summary_large_image">
+  <meta name="twitter:title"      content="Atmospheric Informatics Laboratory">
+  <meta name="twitter:description" content="AI-powered atmospheric science at University of Tsukuba, Japan.">
+  <meta name="twitter:image"      content="assets/og-image.png">
+
+  <!-- ── Favicon (inline SVG) ─────────────────────────────────── -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2312213d'/><text y='72' x='12' font-size='68'>🌐</text></svg>">
+
+  <!-- ── Fonts ─────────────────────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- ── Libraries ─────────────────────────────────────────────── -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+  <style>
+  /* ════════════════════════════════════════════════════════════
+     TOKENS & RESET
+  ════════════════════════════════════════════════════════════ */
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --navy:#12213d; --navy-mid:#1c3358; --navy-light:#264573;
+    --blue:#3a8fc7; --blue-light:#5aafe7; --sky:#e8f4fd;
+    --white:#fff; --gray-light:#f5f7fa; --gray-mid:#e1e6ed;
+    --gray-text:#64748b; --text:#1e293b; --accent:#f0a500;
+    --green:#22c55e;
+    --radius:10px; --shadow:0 4px 24px rgba(18,33,61,.10);
+    --shadow-lg:0 12px 48px rgba(18,33,61,.18);
+    --trans:.25s ease;
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter','Noto Sans JP',sans-serif;color:var(--text);background:var(--white);line-height:1.7;overflow-x:hidden}
+  html[lang=ja] body{font-family:'Noto Sans JP','Inter',sans-serif}
+  a{color:var(--blue);text-decoration:none;transition:color var(--trans)}
+  a:hover{color:var(--blue-light)}
+  img{max-width:100%;display:block}
+  section{padding:90px 0}
+  .container{max-width:1140px;margin:0 auto;padding:0 24px}
+  .section-label{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+  .section-label::before{content:'';width:24px;height:2px;background:var(--blue);border-radius:2px;flex-shrink:0}
+  .section-title{font-family:'Merriweather',serif;font-size:2.1rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:12px}
+  html[lang=ja] .section-title{font-family:'Noto Sans JP',sans-serif}
+  .section-title span{color:var(--blue)}
+  .section-subtitle{color:var(--gray-text);font-size:1.02rem;margin-bottom:52px;max-width:580px;line-height:1.75}
+
+  /* ════════════════════════════════════════════════════════════
+     SCROLL ANIMATIONS
+  ════════════════════════════════════════════════════════════ */
+  .anim{opacity:0;transform:translateY(36px);transition:opacity .65s ease,transform .65s ease}
+  .anim.anim-left{transform:translateX(-36px)}
+  .anim.anim-right{transform:translateX(36px)}
+  .anim.visible{opacity:1;transform:none}
+  .anim-delay-1{transition-delay:.1s}
+  .anim-delay-2{transition-delay:.2s}
+  .anim-delay-3{transition-delay:.3s}
+  .anim-delay-4{transition-delay:.4s}
+
+  /* ════════════════════════════════════════════════════════════
+     NAVIGATION
+  ════════════════════════════════════════════════════════════ */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:200;
+    background:rgba(18,33,61,.96);backdrop-filter:blur(10px);
+    height:64px;padding:0 28px;
+    display:flex;align-items:center;justify-content:space-between;
+    box-shadow:0 1px 0 rgba(255,255,255,.06),0 4px 20px rgba(0,0,0,.2);
+    transition:background var(--trans);
+  }
+  .nav-brand{display:flex;align-items:center;gap:11px;color:var(--white);font-weight:700;font-size:1rem;flex-shrink:0}
+  .nav-logo{width:34px;height:34px;background:linear-gradient(135deg,var(--blue),var(--blue-light));border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.15rem}
+  .nav-right{display:flex;align-items:center;gap:10px}
+  .nav-links{display:flex;gap:2px}
+  .nav-links a{color:rgba(255,255,255,.72);padding:6px 13px;border-radius:7px;font-size:.89rem;font-weight:500;transition:all var(--trans)}
+  .nav-links a:hover,.nav-links a.active{color:var(--white);background:rgba(255,255,255,.1)}
+  .lang-switcher{display:flex;gap:2px;background:rgba(255,255,255,.07);border-radius:8px;padding:3px}
+  .lang-btn{padding:5px 11px;border-radius:6px;background:transparent;border:none;color:rgba(255,255,255,.5);font-size:.76rem;font-weight:700;cursor:pointer;transition:all var(--trans);letter-spacing:.04em}
+  .lang-btn.active{background:var(--blue);color:var(--white);box-shadow:0 2px 8px rgba(58,143,199,.4)}
+  .lang-btn:hover:not(.active){color:var(--white);background:rgba(255,255,255,.1)}
+  .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+  .nav-toggle span{width:22px;height:2px;background:rgba(255,255,255,.8);border-radius:2px;transition:all var(--trans)}
+
+  /* ════════════════════════════════════════════════════════════
+     HERO
+  ════════════════════════════════════════════════════════════ */
+  #hero{
+    min-height:100vh;position:relative;overflow:hidden;
+    background:var(--navy);
+    display:flex;align-items:center;padding:80px 0 60px;
+  }
+  #hero-canvas{position:absolute;inset:0;z-index:0}
+  .hero-orbs{position:absolute;inset:0;z-index:1;pointer-events:none}
+  .orb{position:absolute;border-radius:50%;filter:blur(90px);animation:orbFloat var(--d,12s) ease-in-out infinite alternate}
+  .orb-1{width:500px;height:500px;background:rgba(58,143,199,.12);top:-10%;right:5%;--d:11s}
+  .orb-2{width:350px;height:350px;background:rgba(90,175,231,.09);bottom:10%;left:5%;--d:14s;animation-delay:-4s}
+  .orb-3{width:250px;height:250px;background:rgba(240,165,0,.05);top:60%;right:30%;--d:9s;animation-delay:-7s}
+  @keyframes orbFloat{from{transform:translate(0,0) scale(1)}to{transform:translate(25px,-30px) scale(1.08)}}
+  /* subtle grid lines */
+  #hero::after{content:'';position:absolute;inset:0;z-index:1;background-image:linear-gradient(rgba(90,175,231,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(90,175,231,.04) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center;width:100%}
+  .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(58,143,199,.15);color:var(--blue-light);font-size:.78rem;font-weight:600;letter-spacing:.1em;padding:6px 15px;border-radius:20px;border:1px solid rgba(58,143,199,.28);margin-bottom:24px}
+  .hero-title{font-family:'Merriweather',serif;font-size:clamp(2rem,4.5vw,3.2rem);font-weight:700;line-height:1.2;color:var(--white);margin-bottom:22px}
+  html[lang=ja] .hero-title{font-family:'Noto Sans JP',sans-serif;font-size:clamp(1.7rem,4vw,2.8rem)}
+  .hero-title span{color:var(--blue-light)}
+  .hero-tagline{font-size:1.05rem;color:rgba(255,255,255,.72);margin-bottom:36px;line-height:1.85;max-width:500px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:9px;font-weight:600;font-size:.93rem;transition:all var(--trans);cursor:pointer;border:none;text-decoration:none}
+  .btn-primary{background:var(--blue);color:var(--white);box-shadow:0 4px 18px rgba(58,143,199,.38)}
+  .btn-primary:hover{background:var(--blue-light);color:var(--white);transform:translateY(-2px);box-shadow:0 6px 22px rgba(58,143,199,.48)}
+  .btn-outline{background:transparent;color:rgba(255,255,255,.85);border:1.5px solid rgba(255,255,255,.28)}
+  .btn-outline:hover{background:rgba(255,255,255,.08);color:var(--white);transform:translateY(-2px)}
+  .hero-stats{display:flex;gap:36px;margin-top:44px;padding-top:36px;border-top:1px solid rgba(255,255,255,.1);flex-wrap:wrap}
+  .stat-num{font-size:2rem;font-weight:700;color:var(--white);line-height:1;font-variant-numeric:tabular-nums}
+  .stat-label{font-size:.79rem;color:rgba(255,255,255,.5);margin-top:4px}
+  /* Hero right panel */
+  .hero-panel{display:flex;flex-direction:column;gap:14px}
+  .hero-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:20px 22px;backdrop-filter:blur(8px);transition:all var(--trans)}
+  .hero-card:hover{background:rgba(255,255,255,.08);border-color:rgba(58,143,199,.3)}
+  .hero-card-label{font-size:.7rem;color:var(--blue-light);font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:7px}
+  .hero-card-text{color:rgba(255,255,255,.8);font-size:.9rem;line-height:1.5}
+  .hero-card-more{margin-top:8px;font-size:.8rem}
+  .hero-card-more a{color:var(--blue-light)}
+  .hero-scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,.4);font-size:.72rem;letter-spacing:.08em;animation:bounce 2s ease-in-out infinite}
+  .hero-scroll-dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.3)}
+  @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+
+  /* ════════════════════════════════════════════════════════════
+     STATS BAR
+  ════════════════════════════════════════════════════════════ */
+  #stats-bar{
+    background:var(--navy-mid);padding:36px 0;
+    border-top:1px solid rgba(255,255,255,.06);
+    border-bottom:1px solid rgba(255,255,255,.06);
+  }
+  .stats-bar-inner{display:flex;justify-content:center;align-items:center;gap:0;flex-wrap:wrap}
+  .stats-bar-item{text-align:center;padding:12px 48px;position:relative}
+  .stats-bar-item:not(:last-child)::after{content:'';position:absolute;right:0;top:20%;height:60%;width:1px;background:rgba(255,255,255,.1)}
+  .stats-bar-num{font-size:2.2rem;font-weight:700;color:var(--white);line-height:1;font-variant-numeric:tabular-nums}
+  .stats-bar-label{font-size:.78rem;color:rgba(255,255,255,.45);margin-top:5px;letter-spacing:.03em}
+
+  /* ════════════════════════════════════════════════════════════
+     ABOUT
+  ════════════════════════════════════════════════════════════ */
+  #about{background:var(--white)}
+  .about-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:start}
+  .about-prose{font-size:1.02rem;line-height:1.9;color:#374151}
+  .about-prose h2{font-family:'Merriweather',serif;font-size:1.2rem;color:var(--navy);margin:24px 0 8px}
+  html[lang=ja] .about-prose h2{font-family:'Noto Sans JP',sans-serif}
+  .about-prose p{margin-bottom:16px}
+  .about-prose ul{padding-left:20px;margin-bottom:16px}
+  .about-prose li{margin-bottom:6px}
+  .about-prose a{color:var(--blue)}
+  .aff-cards{display:flex;flex-direction:column;gap:12px}
+  .aff-card{background:var(--gray-light);border-left:4px solid var(--blue);border-radius:0 var(--radius) var(--radius) 0;padding:14px 18px;transition:all var(--trans)}
+  .aff-card:hover{background:var(--sky);border-left-color:var(--blue-light)}
+  .aff-card strong{display:block;color:var(--navy);font-size:.93rem;margin-bottom:2px}
+  .aff-card span{color:var(--gray-text);font-size:.83rem}
+  .scholar-link{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:12px 20px;border-radius:9px;background:var(--gray-light);border:1.5px solid var(--gray-mid);color:var(--navy);font-size:.88rem;font-weight:600;transition:all var(--trans)}
+  .scholar-link:hover{background:var(--sky);border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+
+  /* ════════════════════════════════════════════════════════════
+     FEATURED HIGHLIGHT
+  ════════════════════════════════════════════════════════════ */
+  #highlight{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);padding:90px 0;overflow:hidden}
+  .highlight-inner{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .highlight-label{color:var(--blue-light);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+  .highlight-label::before{content:'';width:20px;height:2px;background:var(--blue-light)}
+  .highlight-title{font-family:'Merriweather',serif;font-size:clamp(1.4rem,2.5vw,1.9rem);font-weight:700;color:var(--white);line-height:1.3;margin-bottom:18px}
+  html[lang=ja] .highlight-title{font-family:'Noto Sans JP',sans-serif}
+  .highlight-desc{color:rgba(255,255,255,.72);font-size:.97rem;line-height:1.85;margin-bottom:28px}
+  .highlight-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+  .highlight-tag{background:rgba(58,143,199,.2);color:var(--blue-light);font-size:.73rem;font-weight:600;padding:4px 12px;border-radius:20px;border:1px solid rgba(58,143,199,.3)}
+  .highlight-link{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:var(--white);padding:12px 24px;border-radius:8px;font-weight:600;font-size:.9rem;transition:all var(--trans)}
+  .highlight-link:hover{background:var(--blue-light);color:var(--white);transform:translateY(-2px)}
+  .highlight-visual{position:relative}
+  .highlight-img-wrap{border-radius:16px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4);aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy-light) 0%,#1a3f6f 100%);display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.08)}
+  .highlight-img-wrap img{width:100%;height:100%;object-fit:cover}
+  .highlight-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:40px;text-align:center}
+  .highlight-placeholder-icon{font-size:4rem;opacity:.4}
+  .highlight-placeholder-text{color:rgba(255,255,255,.3);font-size:.85rem}
+  .highlight-stat-strip{display:flex;gap:0;margin-top:20px;background:rgba(255,255,255,.05);border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+  .highlight-stat{flex:1;padding:14px 10px;text-align:center;border-right:1px solid rgba(255,255,255,.08)}
+  .highlight-stat:last-child{border-right:none}
+  .highlight-stat-num{font-size:1.2rem;font-weight:700;color:var(--white)}
+  .highlight-stat-label{font-size:.7rem;color:rgba(255,255,255,.4);margin-top:2px}
+
+  /* ════════════════════════════════════════════════════════════
+     RESEARCH AREAS
+  ════════════════════════════════════════════════════════════ */
+  #research{background:var(--gray-light)}
+  .research-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+  .research-card{background:var(--white);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transition:all var(--trans)}
+  .research-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+  .research-card-top{height:8px;background:linear-gradient(90deg,var(--blue),var(--blue-light))}
+  .research-card-body{padding:28px 26px}
+  .research-icon{width:52px;height:52px;background:var(--sky);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;margin-bottom:16px}
+  .research-card h3{font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:10px}
+  .research-card p{font-size:.9rem;color:var(--gray-text);line-height:1.75}
+
+  /* ════════════════════════════════════════════════════════════
+     NEWS
+  ════════════════════════════════════════════════════════════ */
+  #news{background:var(--white)}
+  .news-list{display:flex;flex-direction:column}
+  .news-item{display:flex;gap:20px;align-items:flex-start;padding:20px 16px;border-bottom:1px solid var(--gray-mid);border-radius:8px;transition:all var(--trans)}
+  .news-item:first-child{border-top:1px solid var(--gray-mid)}
+  .news-item:hover{background:var(--sky);border-color:transparent}
+  .news-date{min-width:96px;font-size:.78rem;color:var(--blue);font-weight:600;padding-top:3px;flex-shrink:0}
+  .news-body{flex:1}
+  .news-title{font-size:.96rem;color:var(--text);font-weight:500;line-height:1.5}
+  .news-title a{color:inherit}
+  .news-title a:hover{color:var(--blue)}
+  .news-badge{display:inline-block;background:var(--sky);color:var(--blue);font-size:.68rem;font-weight:700;padding:2px 9px;border-radius:12px;margin-right:7px;vertical-align:middle;letter-spacing:.04em}
+
+  /* ════════════════════════════════════════════════════════════
+     TEAM
+  ════════════════════════════════════════════════════════════ */
+  #team{background:var(--navy)}
+  #team .section-label{color:var(--blue-light)}
+  #team .section-label::before{background:var(--blue-light)}
+  #team .section-title{color:var(--white)}
+  #team .section-subtitle{color:rgba(255,255,255,.5)}
+  .team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:24px}
+  .member-card{text-align:center;transition:all var(--trans)}
+  .member-card a{display:block;text-decoration:none}
+  .member-photo-wrap{width:124px;height:124px;margin:0 auto 14px;position:relative}
+  .member-photo-wrap img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid rgba(58,143,199,.35);transition:all var(--trans);background:var(--navy-light)}
+  .member-card:hover .member-photo-wrap img{border-color:var(--blue-light);box-shadow:0 0 0 5px rgba(58,143,199,.18),0 8px 20px rgba(0,0,0,.3)}
+  .member-overlay{position:absolute;inset:0;border-radius:50%;background:rgba(58,143,199,0);display:flex;align-items:center;justify-content:center;transition:all var(--trans)}
+  .member-card:hover .member-overlay{background:rgba(58,143,199,.18)}
+  .member-overlay span{color:white;font-size:1.1rem;opacity:0;transition:opacity var(--trans)}
+  .member-card:hover .member-overlay span{opacity:1}
+  .member-placeholder{width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,var(--navy-light),var(--navy-mid));display:flex;align-items:center;justify-content:center;font-size:2rem;color:rgba(255,255,255,.35);border:3px solid rgba(58,143,199,.35)}
+  .member-name{font-size:.95rem;font-weight:600;color:var(--white);margin-bottom:4px}
+  .member-role{font-size:.8rem;color:var(--blue-light);font-weight:500}
+  .member-bio{font-size:.75rem;color:rgba(255,255,255,.38);margin-top:5px;line-height:1.5}
+
+  /* ════════════════════════════════════════════════════════════
+     PUBLICATIONS
+  ════════════════════════════════════════════════════════════ */
+  #publications{background:var(--gray-light)}
+  .pub-filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:32px}
+  .pub-filter{padding:6px 17px;border-radius:20px;border:1.5px solid var(--gray-mid);background:var(--white);color:var(--gray-text);font-size:.84rem;font-weight:500;cursor:pointer;transition:all var(--trans)}
+  .pub-filter:hover,.pub-filter.active{background:var(--blue);border-color:var(--blue);color:var(--white)}
+  .pub-list{display:flex;flex-direction:column;gap:14px}
+  .pub-item{background:var(--white);border-radius:12px;padding:18px 22px;box-shadow:0 2px 10px rgba(18,33,61,.06);transition:all var(--trans);display:flex;gap:18px;align-items:flex-start}
+  .pub-item:hover{box-shadow:var(--shadow);transform:translateX(5px)}
+  .pub-year-badge{min-width:52px;background:var(--sky);color:var(--blue);font-size:.8rem;font-weight:700;padding:4px 8px;border-radius:7px;text-align:center;margin-top:2px;flex-shrink:0}
+  .pub-content{flex:1}
+  .pub-title{font-weight:600;color:var(--navy);font-size:.95rem;line-height:1.5;margin-bottom:4px}
+  .pub-title a{color:inherit}
+  .pub-title a:hover{color:var(--blue)}
+  .pub-authors{font-size:.82rem;color:var(--gray-text);margin-bottom:3px}
+  .pub-journal{font-size:.82rem;color:var(--blue);font-style:italic}
+  .pub-tag{display:inline-block;background:var(--gray-light);color:var(--gray-text);font-size:.68rem;font-weight:600;padding:2px 7px;border-radius:8px;margin-left:7px;vertical-align:middle}
+
+  /* ════════════════════════════════════════════════════════════
+     GALLERY
+  ════════════════════════════════════════════════════════════ */
+  #gallery{background:var(--white)}
+  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .gallery-item{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,var(--gray-light),var(--gray-mid));cursor:pointer;transition:all var(--trans)}
+  .gallery-item:hover{transform:scale(1.02);box-shadow:var(--shadow-lg)}
+  .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform var(--trans)}
+  .gallery-item:hover img{transform:scale(1.05)}
+  .gallery-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--gray-text)}
+  .gallery-placeholder-icon{font-size:2.2rem;opacity:.35}
+  .gallery-placeholder-text{font-size:.78rem;opacity:.5}
+  .gallery-caption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(18,33,61,.85));color:var(--white);padding:28px 14px 14px;font-size:.82rem;transform:translateY(100%);transition:transform var(--trans)}
+  .gallery-item:hover .gallery-caption{transform:none}
+
+  /* ════════════════════════════════════════════════════════════
+     JOIN US
+  ════════════════════════════════════════════════════════════ */
+  #join{background:var(--gray-light)}
+  .positions-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+  .position-card{background:var(--white);border-radius:14px;padding:28px 26px;box-shadow:var(--shadow);transition:all var(--trans);display:flex;flex-direction:column;gap:14px;border-top:4px solid var(--blue)}
+  .position-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .position-type{display:inline-flex;align-items:center;gap:6px;background:var(--sky);color:var(--blue);font-size:.74rem;font-weight:700;padding:4px 12px;border-radius:20px;align-self:flex-start}
+  .position-title{font-size:1.05rem;font-weight:700;color:var(--navy);line-height:1.35}
+  .position-desc{font-size:.88rem;color:var(--gray-text);line-height:1.7;flex:1}
+  .position-footer{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+  .position-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:8px;font-size:.84rem;font-weight:600;transition:all var(--trans)}
+  .position-btn-primary{background:var(--blue);color:var(--white)}
+  .position-btn-primary:hover{background:var(--blue-light);color:var(--white)}
+  .position-btn-outline{border:1.5px solid var(--gray-mid);color:var(--gray-text)}
+  .position-btn-outline:hover{border-color:var(--blue);color:var(--blue)}
+  .join-no-positions{text-align:center;padding:48px 24px;background:var(--white);border-radius:14px;border:2px dashed var(--gray-mid)}
+  .join-no-positions p{color:var(--gray-text);margin-top:10px;font-size:.95rem}
+  .join-no-positions a{color:var(--blue)}
+
+  /* ════════════════════════════════════════════════════════════
+     LINKS
+  ════════════════════════════════════════════════════════════ */
+  #links{background:var(--white)}
+  .links-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+  .link-card{border:1.5px solid var(--gray-mid);border-radius:12px;padding:18px 20px;transition:all var(--trans);display:flex;align-items:center;gap:14px}
+  .link-card:hover{border-color:var(--blue);background:var(--sky);transform:translateY(-3px);box-shadow:var(--shadow)}
+  .link-icon{font-size:1.7rem}
+  .link-card strong{display:block;color:var(--navy);font-size:.91rem;line-height:1.3}
+  .link-card span{font-size:.78rem;color:var(--gray-text)}
+
+  /* ════════════════════════════════════════════════════════════
+     FOOTER
+  ════════════════════════════════════════════════════════════ */
+  footer{background:var(--navy);color:rgba(255,255,255,.5);padding:56px 0 32px}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:44px}
+  .footer-brand{color:var(--white);font-weight:700;font-size:1.05rem;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+  .footer-desc{font-size:.86rem;line-height:1.75;max-width:300px}
+  .footer-col h4{color:var(--white);font-size:.82rem;font-weight:700;margin-bottom:14px;letter-spacing:.07em;text-transform:uppercase}
+  .footer-col a{display:block;color:rgba(255,255,255,.5);font-size:.86rem;margin-bottom:9px;transition:color var(--trans)}
+  .footer-col a:hover{color:var(--blue-light)}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.8rem}
+  .footer-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border-radius:6px;padding:4px 10px;font-size:.76rem;border:1px solid rgba(255,255,255,.08)}
+
+  /* ════════════════════════════════════════════════════════════
+     SCROLL TOP
+  ════════════════════════════════════════════════════════════ */
+  #scroll-top{position:fixed;bottom:28px;right:28px;z-index:99;width:44px;height:44px;background:var(--blue);color:white;border:none;border-radius:50%;font-size:1.1rem;cursor:pointer;box-shadow:0 4px 16px rgba(58,143,199,.4);opacity:0;pointer-events:none;transition:all var(--trans);display:flex;align-items:center;justify-content:center}
+  #scroll-top.visible{opacity:1;pointer-events:auto}
+  #scroll-top:hover{background:var(--blue-light);transform:translateY(-3px)}
+
+  /* ════════════════════════════════════════════════════════════
+     SKELETON
+  ════════════════════════════════════════════════════════════ */
+  .skeleton{background:linear-gradient(90deg,#e8ecf0 25%,#f0f3f6 50%,#e8ecf0 75%);background-size:200% 100%;animation:shimmer 1.4s infinite;border-radius:6px;height:18px;margin-bottom:10px}
+  @keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+
+  /* ════════════════════════════════════════════════════════════
+     RESPONSIVE
+  ════════════════════════════════════════════════════════════ */
+  @media(max-width:960px){
+    .hero-inner{grid-template-columns:1fr}
+    .hero-panel{display:none}
+    .about-grid{grid-template-columns:1fr}
+    .highlight-inner{grid-template-columns:1fr}
+    .highlight-visual{order:-1}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:680px){
+    .nav-links{display:none}
+    .nav-toggle{display:flex}
+    .nav-links.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--navy);padding:14px 20px;gap:3px;z-index:99;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+    section{padding:64px 0}
+    .section-title{font-size:1.7rem}
+    .hero-stats{gap:20px}
+    .stats-bar-item{padding:10px 20px}
+    .stats-bar-num{font-size:1.7rem}
+    .footer-grid{grid-template-columns:1fr;gap:28px}
+    .highlight-stat-strip{flex-wrap:wrap}
+  }
+  </style>
+</head>
+<body>
+
+<!-- ══ NAVIGATION ════════════════════════════════════════════ -->
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">🌐</div>
+    <span>AI<sup style="font-size:.62em;opacity:.65">atmos</sup> Lab</span>
+  </div>
+  <div class="nav-right">
+    <div class="nav-links" id="navLinks">
+      <a href="#about"        data-i18n="nav_about">About</a>
+      <a href="#research"     data-i18n="nav_research">Research</a>
+      <a href="#news"         data-i18n="nav_news">News</a>
+      <a href="#team"         data-i18n="nav_team">Team</a>
+      <a href="#publications" data-i18n="nav_publications">Publications</a>
+      <a href="#gallery"      data-i18n="nav_gallery">Gallery</a>
+      <a href="#join"         data-i18n="nav_join">Join Us</a>
+    </div>
+    <div class="lang-switcher">
+      <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+      <button class="lang-btn"        id="btn-ja" onclick="switchLang('ja')">日本語</button>
+    </div>
+    <div class="nav-toggle" onclick="toggleNav()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ══════════════════════════════════════════════════ -->
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-eyebrow" id="hero-eyebrow">🎓 University of Tsukuba · CCS</div>
+        <h1 class="hero-title" id="hero-title">
+          Atmospheric<br><span>Informatics</span><br>Laboratory
+        </h1>
+        <p class="hero-tagline" id="hero-tagline">
+          Exploring the next paradigm of atmospheric science through AI, data mining, and numerical modeling.
+        </p>
+        <div class="hero-cta">
+          <a href="#research" class="btn btn-primary" data-i18n="hero_cta_research">Our Research ↓</a>
+          <a href="#publications" class="btn btn-outline" data-i18n="hero_cta_pubs">Publications</a>
+        </div>
+        <div class="hero-stats" id="hero-stats"></div>
+      </div>
+      <div class="hero-panel" id="hero-panel"></div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-dot"></div>
+    <span>SCROLL</span>
+  </div>
+</section>
+
+<!-- ══ STATS BAR ══════════════════════════════════════════════ -->
+<div id="stats-bar">
+  <div class="container">
+    <div class="stats-bar-inner" id="stats-bar-inner">
+      <!-- populated from about.*.md Stats section -->
+    </div>
+  </div>
+</div>
+
+<!-- ══ ABOUT ═════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="anim">
+        <div class="section-label" data-i18n="label_about">Our Story</div>
+        <h2 class="section-title" data-i18n-html="about_title">About the <span>Lab</span></h2>
+        <div class="about-prose" id="about-content">
+          <div class="skeleton" style="width:92%"></div>
+          <div class="skeleton" style="width:78%"></div>
+          <div class="skeleton" style="width:85%"></div>
+          <div class="skeleton" style="width:60%"></div>
+        </div>
+        <a class="scholar-link anim anim-delay-1" id="scholar-link" href="https://scholar.google.com" target="_blank">
+          🎓 <span data-i18n="scholar_link">View full publication list on Google Scholar</span>
+        </a>
+      </div>
+      <div class="anim anim-right">
+        <h3 id="affiliations-heading" style="font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:18px" data-i18n="about_affiliations">Affiliations &amp; Initiatives</h3>
+        <div class="aff-cards" id="affiliations"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURED HIGHLIGHT ════════════════════════════════════ -->
+<section id="highlight">
+  <div class="container">
+    <div class="highlight-inner">
+      <div class="anim anim-left">
+        <div class="highlight-label" data-i18n="highlight_label">Featured Research</div>
+        <h2 class="highlight-title" id="highlight-title">[ Replace with your featured research title ]</h2>
+        <p class="highlight-desc" id="highlight-desc">[ Add a short description of your most impactful work in data/highlight.en.md ]</p>
+        <div class="highlight-meta" id="highlight-meta"></div>
+        <a class="highlight-link" id="highlight-link" href="#" target="_blank" data-i18n="highlight_read_more">Read the paper →</a>
+      </div>
+      <div class="highlight-visual anim anim-right">
+        <div class="highlight-img-wrap" id="highlight-img-wrap">
+          <div class="highlight-placeholder">
+            <div class="highlight-placeholder-icon">🌍</div>
+            <div class="highlight-placeholder-text">[ Add research figure to assets/research/highlight.jpg ]</div>
+          </div>
+        </div>
+        <div class="highlight-stat-strip" id="highlight-stats"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ RESEARCH AREAS ════════════════════════════════════════ -->
+<section id="research">
+  <div class="container">
+    <div class="anim">
+      <div class="section-label" data-i18n="label_research">What We Do</div>
+      <h2 class="section-title" data-i18n-html="research_title">Research <span>Areas</span></h2>
+      <p class="section-subtitle" data-i18n="research_subtitle"></p>
+    </div>
+    <div class="research-grid" id="research-grid"></div>
+  </div>
+</section>
+
+<!-- ══ NEWS ══════════════════════════════════════════════════ -->
+<section id="news">
+  <div class="container">
+    <div class="anim">
+      <div class="section-label" data-i18n="label_news">Latest</div>
+      <h2 class="section-title" data-i18n-html="news_title">News &amp; <span>Announcements</span></h2>
+      <p class="section-subtitle" data-i18n="news_subtitle"></p>
+    </div>
+    <div class="news-list" id="news-list"></div>
+  </div>
+</section>
+
+<!-- ══ TEAM ═══════════════════════════════════════════════════ -->
+<section id="team">
+  <div class="container">
+    <div class="anim">
+      <div class="section-label" data-i18n="label_team">People</div>
+      <h2 class="section-title" data-i18n-html="team_title">Our <span>Team</span></h2>
+      <p class="section-subtitle" data-i18n="team_subtitle"></p>
+    </div>
+    <div class="team-grid" id="team-grid"></div>
+  </div>
+</section>
+
+<!-- ══ PUBLICATIONS ══════════════════════════════════════════ -->
+<section id="publications">
+  <div class="container">
+    <div class="anim">
+      <div class="section-label" data-i18n="label_pubs">Research Output</div>
+      <h2 class="section-title" data-i18n-html="pub_title">Selected <span>Publications</span></h2>
+      <p class="section-subtitle" data-i18n="pub_subtitle"></p>
+    </div>
+    <div class="pub-filters" id="pub-filters">
+      <button class="pub-filter active" data-year="all" onclick="filterPubs(this)" data-i18n="pub_all_years">All Years</button>
+    </div>
+    <div class="pub-list" id="pub-list"></div>
+  </div>
+</section>
+
+<!-- ══ GALLERY ════════════════════════════════════════════════ -->
+<section id="gallery">
+  <div class="container">
+    <div class="anim">
+      <div class="section-label" data-i18n="label_gallery">Lab Life</div>
+      <h2 class="section-title" data-i18n-html="gallery_title">Lab <span>Gallery</span></h2>
+      <p class="section-subtitle" data-i18n="gallery_subtitle"></p>
+    </div>
+    <div class="gallery-grid" id="gallery-grid"></div>
+  </div>
+</section>
+
+<!-- ══ JOIN US ════════════════════════════════════════════════ -->
+<section id="join">
+  <div class="container">
+    <div class="anim">
+      <div class="section-label" data-i18n="label_join">Opportunities</div>
+      <h2 class="section-title" data-i18n-html="join_title">Join <span>Us</span></h2>
+      <p class="section-subtitle" data-i18n="join_subtitle"></p>
+    </div>
+    <div id="positions-wrap"></div>
+  </div>
+</section>
+
+<!-- ══ LINKS ══════════════════════════════════════════════════ -->
+<section id="links">
+  <div class="container">
+    <div class="anim">
+      <div class="section-label" data-i18n="label_links">Network</div>
+      <h2 class="section-title" data-i18n-html="links_title">Links &amp; <span>Partners</span></h2>
+      <p class="section-subtitle" data-i18n="links_subtitle"></p>
+    </div>
+    <div class="links-grid" id="links-grid"></div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span>🌐</span><span>Atmospheric Informatics Laboratory</span></div>
+        <p class="footer-desc" data-i18n="footer_desc">Center for Computational Sciences, University of Tsukuba, Ibaraki, Japan.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_navigate">Navigate</h4>
+        <a href="#about"        data-i18n="nav_about">About</a>
+        <a href="#research"     data-i18n="nav_research">Research</a>
+        <a href="#news"         data-i18n="nav_news">News</a>
+        <a href="#team"         data-i18n="nav_team">Team</a>
+        <a href="#publications" data-i18n="nav_publications">Publications</a>
+        <a href="#gallery"      data-i18n="nav_gallery">Gallery</a>
+        <a href="#join"         data-i18n="nav_join">Join Us</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_connect">Connect</h4>
+        <a href="https://github.com/AtmosSciTools" target="_blank">GitHub (AtmosSciTools)</a>
+        <a href="https://www.ccs.tsukuba.ac.jp/eng/" target="_blank">CCS Tsukuba</a>
+        <a href="https://scholar.google.com" target="_blank" data-i18n="footer_scholar">Google Scholar</a>
+        <a href="mailto:lab@example.com" id="footer-email" data-i18n="footer_contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Atmospheric Informatics Laboratory, University of Tsukuba</span>
+      <span class="footer-badge">🌍 <span data-i18n="footer_badge">Content updated via Markdown &amp; CSV</span></span>
+    </div>
+  </div>
+</footer>
+
+<button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Top">↑</button>
+
+<!-- ══════════════════════════════════════════════════════════
+     JAVASCRIPT
+════════════════════════════════════════════════════════════ -->
+<script>
+/* ── State ──────────────────────────────────────────────────── */
+let lang = localStorage.getItem('lang') || 'en';
+let ui   = {};
+let allPubs = [];
+const RESEARCH_ICONS = ['🤖','🖥️','⛈️','🏙️','🌊','📡','🌱','📊'];
+const LINK_ICONS = {'WMO':'🌍','CORDEX':'🌐','Tsukuba':'🎓','筑波':'🎓','GitHub':'🐙','IPCC':'📋','CCS':'💻','Meteorolog':'🌪️','気象':'🌪️'};
+
+/* ── Init ───────────────────────────────────────────────────── */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ── Particle canvas ────────────────────────────────────────── */
+(function initCanvas() {
+  const canvas = document.getElementById('hero-canvas');
+  const ctx = canvas.getContext('2d');
+  function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+  resize();
+  window.addEventListener('resize', resize);
+  const N = 55;
+  const pts = Array.from({length:N}, () => ({
+    x: Math.random()*canvas.width, y: Math.random()*canvas.height,
+    vx:(Math.random()-.5)*.28, vy:(Math.random()-.5)*.28,
+    r: Math.random()*1.8+.6, a: Math.random()*.35+.08
+  }));
+  function draw() {
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    pts.forEach((p,i)=>{
+      pts.slice(i+1).forEach(q=>{
+        const d = Math.hypot(p.x-q.x,p.y-q.y);
+        if(d<160){
+          ctx.strokeStyle=`rgba(90,175,231,${.1*(1-d/160)})`;
+          ctx.lineWidth=.6; ctx.beginPath();
+          ctx.moveTo(p.x,p.y); ctx.lineTo(q.x,q.y); ctx.stroke();
+        }
+      });
+      ctx.fillStyle=`rgba(90,175,231,${p.a})`;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2); ctx.fill();
+      p.x+=p.vx; p.y+=p.vy;
+      if(p.x<0||p.x>canvas.width)  p.vx*=-1;
+      if(p.y<0||p.y>canvas.height) p.vy*=-1;
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+/* ── Scroll animations (IntersectionObserver) ───────────────── */
+const animObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, {threshold:.12});
+function observeAnims() {
+  document.querySelectorAll('.anim').forEach(el => animObs.observe(el));
+}
+
+/* ── Animated counter ───────────────────────────────────────── */
+function animateCounter(el, target, suffix='') {
+  let start = null;
+  const duration = 1400;
+  function step(ts) {
+    if(!start) start = ts;
+    const progress = Math.min((ts-start)/duration, 1);
+    const ease = 1 - Math.pow(1-progress, 3);
+    el.textContent = Math.floor(ease * target) + suffix;
+    if(progress < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+const counterObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting) {
+      e.target.querySelectorAll('[data-count]').forEach(el => {
+        animateCounter(el, +el.dataset.count, el.dataset.suffix||'');
+      });
+      counterObs.unobserve(e.target);
+    }
+  });
+}, {threshold:.3});
+
+/* ── Nav scroll highlight ───────────────────────────────────── */
+window.addEventListener('scroll', () => {
+  document.getElementById('scroll-top').classList.toggle('visible', window.scrollY > 400);
+  const scrollY = window.scrollY + 80;
+  document.querySelectorAll('section[id]').forEach(s => {
+    const link = document.querySelector(`.nav-links a[href="#${s.id}"]`);
+    if(!link) return;
+    const active = s.offsetTop <= scrollY && s.offsetTop + s.offsetHeight > scrollY;
+    link.classList.toggle('active', active);
+  });
+});
+
+function toggleNav() { document.getElementById('navLinks').classList.toggle('open'); }
+
+/* ── Fetch helper ───────────────────────────────────────────── */
+async function fetchFile(path) {
+  try {
+    const res = await fetch(path);
+    if(!res.ok) throw new Error(res.status);
+    return await res.text();
+  } catch(e) { console.warn(`Could not load ${path}:`, e.message); return null; }
+}
+
+/* ── Language switch ────────────────────────────────────────── */
+async function switchLang(l) {
+  if(l === lang) return;
+  lang = l;
+  localStorage.setItem('lang', lang);
+  document.documentElement.lang = lang;
+  document.getElementById('btn-en').classList.toggle('active', lang==='en');
+  document.getElementById('btn-ja').classList.toggle('active', lang==='ja');
+  applyUI();
+  await Promise.all([loadAbout(), loadResearch(), loadNews(), loadTeam(), loadHighlight(), loadPositions()]);
+  renderPubs(allPubs);
+}
+
+/* ── Apply UI strings ───────────────────────────────────────── */
+function applyUI() {
+  const t = ui[lang]; if(!t) return;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    if(t[el.dataset.i18n] !== undefined) el.textContent = t[el.dataset.i18n];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    if(t[el.dataset.i18nHtml] !== undefined) el.innerHTML = t[el.dataset.i18nHtml];
+  });
+  if(t.hero_eyebrow) document.getElementById('hero-eyebrow').textContent = '🎓 '+t.hero_eyebrow;
+  if(t.hero_title_html) document.getElementById('hero-title').innerHTML = t.hero_title_html;
+  const allBtn = document.querySelector('.pub-filter[data-year="all"]');
+  if(allBtn && t.pub_all_years) allBtn.textContent = t.pub_all_years;
+  // Affiliations heading font
+  const ah = document.getElementById('affiliations-heading');
+  if(ah) ah.style.fontFamily = lang==='ja' ? "'Noto Sans JP',sans-serif" : "'Merriweather',serif";
+}
+
+/* ── Parse markdown sections ────────────────────────────────── */
+function parseSections(text) {
+  const sections = {}; let current = '__main__'; sections[current] = [];
+  text.split('\n').forEach(line => {
+    const h2 = line.match(/^##\s+(.+)/);
+    if(h2) { current = h2[1].trim(); sections[current] = []; }
+    else sections[current].push(line);
+  });
+  return sections;
+}
+
+/* ── ABOUT ──────────────────────────────────────────────────── */
+async function loadAbout() {
+  const text = await fetchFile(`data/about.${lang}.md`);
+  if(!text) return;
+  const s = parseSections(text);
+  // Main prose
+  const mainMd = s['__main__'].join('\n').trim();
+  if(mainMd) document.getElementById('about-content').innerHTML = marked.parse(mainMd);
+  // Affiliations
+  const affKey = Object.keys(s).find(k => /affil|所属/i.test(k));
+  const affMd  = affKey ? s[affKey] : [];
+  const affEl  = document.getElementById('affiliations');
+  affEl.innerHTML = '';
+  const matches = affMd.join('\n').match(/\*\*(.+?)\*\*\s*[–—-]\s*(.+)/g) || [];
+  if(matches.length) {
+    matches.forEach(line => {
+      const m = line.match(/\*\*(.+?)\*\*\s*[–—-]\s*(.+)/);
+      if(m) affEl.innerHTML += `<div class="aff-card"><strong>${m[1]}</strong><span>${m[2]}</span></div>`;
+    });
+  } else { affEl.innerHTML = `<div class="about-prose">${marked.parse(affMd.join('\n'))}</div>`; }
+  // Hero tagline
+  const tagSec = Object.keys(s).find(k => /tagline/i.test(k));
+  if(tagSec){ const t=s[tagSec].join(' ').trim(); if(t) document.getElementById('hero-tagline').textContent=t; }
+  // Stats (hero + stats bar)
+  const statSec = Object.keys(s).find(k => /^stats?$/i.test(k));
+  if(statSec) {
+    const heroStat = document.getElementById('hero-stats');
+    const barInner = document.getElementById('stats-bar-inner');
+    heroStat.innerHTML = ''; barInner.innerHTML = '';
+    const items = (s[statSec].join('\n').match(/\*\*(.+?)\*\*\s*[–—-]\s*(.+)/g) || []);
+    items.forEach(line => {
+      const m = line.match(/\*\*(.+?)\*\*\s*[–—-]\s*(.+)/);
+      if(!m) return;
+      const raw = m[1].replace(/\+/g,'').trim();
+      const suffix = m[1].includes('+') ? '+' : '';
+      const num = parseInt(raw) || 0;
+      heroStat.innerHTML += `<div class="stat"><div class="stat-num" data-count="${num}" data-suffix="${suffix}">${m[1]}</div><div class="stat-label">${m[2]}</div></div>`;
+      barInner.innerHTML += `<div class="stats-bar-item"><div class="stats-bar-num" data-count="${num}" data-suffix="${suffix}">${m[1]}</div><div class="stats-bar-label">${m[2]}</div></div>`;
+    });
+    // Counter animation
+    counterObs.observe(document.getElementById('stats-bar'));
+    counterObs.observe(document.getElementById('hero-stats'));
+  }
+  // Links section
+  const linkKey = Object.keys(s).find(k => /^links?$|^partners?$/i.test(k));
+  const linkSec = linkKey ? s[linkKey] : [];
+  const linksEl = document.getElementById('links-grid');
+  linksEl.innerHTML = '';
+  (linkSec.join('\n').match(/\[(.+?)\]\((.+?)\)\s*[–—-]?\s*(.*)/g) || []).forEach(line => {
+    const m = line.match(/\[(.+?)\]\((.+?)\)\s*[–—-]?\s*(.*)/);
+    if(m) {
+      const icon = Object.entries(LINK_ICONS).find(([k])=>m[1].includes(k))?.[1] || '🔗';
+      linksEl.innerHTML += `<a class="link-card anim" href="${m[2]}" target="_blank"><div class="link-icon">${icon}</div><div><strong>${m[1]}</strong><span>${m[3]||''}</span></div></a>`;
+    }
+  });
+  observeAnims();
+}
+
+/* ── RESEARCH ───────────────────────────────────────────────── */
+async function loadResearch() {
+  const text = await fetchFile(`data/projects.${lang}.md`);
+  if(!text) return;
+  const grid = document.getElementById('research-grid');
+  grid.innerHTML = '';
+  text.split(/\n##\s+/).filter(Boolean).forEach((block, i) => {
+    const lines = block.trim().split('\n');
+    const title = lines[0].replace(/^#*\s*/,'').trim();
+    const desc  = lines.slice(1).join(' ').trim();
+    const delay = i < 4 ? `anim-delay-${i+1}` : '';
+    grid.innerHTML += `<div class="research-card anim ${delay}"><div class="research-card-top"></div><div class="research-card-body"><div class="research-icon">${RESEARCH_ICONS[i]||'🔬'}</div><h3>${title}</h3><p>${desc}</p></div></div>`;
+  });
+  observeAnims();
+}
+
+/* ── NEWS ───────────────────────────────────────────────────── */
+async function loadNews() {
+  const text = await fetchFile('data/news.csv');
+  if(!text) return;
+  const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
+  const list = document.getElementById('news-list');
+  const panel = document.getElementById('hero-panel');
+  list.innerHTML = ''; panel.innerHTML = '';
+  const locale   = lang==='ja' ? 'ja-JP' : 'en-US';
+  const readMore = ui[lang]?.read_more || 'Read more →';
+  const sorted   = data.sort((a,b) => new Date(b.date)-new Date(a.date));
+  sorted.forEach((row, i) => {
+    const date  = row.date?.trim() || '';
+    const title = (lang==='ja' && row.title_ja?.trim() ? row.title_ja : row.title)?.trim() || '';
+    const tag   = (lang==='ja' && row.tag_ja?.trim()   ? row.tag_ja   : row.tag)?.trim()   || '';
+    const link  = row.link?.trim() || '';
+    const fmt   = date ? new Date(date).toLocaleDateString(locale,{year:'numeric',month:'short',day:'numeric'}) : '';
+    const titleHtml = link ? `<a href="${link}" target="_blank">${title}</a>` : title;
+    const tagHtml   = tag  ? `<span class="news-badge">${tag}</span>` : '';
+    list.innerHTML += `<div class="news-item anim anim-delay-${(i%3)+1}"><div class="news-date">${fmt}</div><div class="news-body"><div class="news-title">${tagHtml}${titleHtml}</div></div></div>`;
+    if(i < 3) panel.innerHTML += `<div class="hero-card"><div class="hero-card-label">📰 ${fmt}</div><div class="hero-card-text">${title}</div>${link?`<div class="hero-card-more"><a href="${link}" target="_blank">${readMore}</a></div>`:''}</div>`;
+  });
+  observeAnims();
+}
+
+/* ── TEAM ───────────────────────────────────────────────────── */
+async function loadTeam() {
+  const text = await fetchFile('data/members.csv');
+  if(!text) return;
+  const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
+  const grid = document.getElementById('team-grid');
+  grid.innerHTML = '';
+  const order = ['Principal Investigator','Associate Professor','Assistant Professor','Postdoctoral','PhD Student','Master Student','Visiting','主任研究員','准教授','助教','博士研究員','博士課程','修士課程'];
+  data.sort((a,b) => {
+    const ai = order.findIndex(r=>(a.role||'').includes(r));
+    const bi = order.findIndex(r=>(b.role||'').includes(r));
+    return (ai===-1?99:ai)-(bi===-1?99:bi);
+  }).forEach((row,i) => {
+    const name  = row.name?.trim() || '';
+    const role  = (lang==='ja' && row.role_ja?.trim() ? row.role_ja : row.role)?.trim() || '';
+    const bio   = (lang==='ja' && row.bio_ja?.trim()  ? row.bio_ja  : row.bio)?.trim()  || '';
+    const photo = row.photo?.trim() || '';
+    const link  = row.link?.trim() || '';
+    const delay = i < 4 ? `anim-delay-${(i%4)+1}` : '';
+    const photoHtml = photo ? `<img src="${photo}" alt="${name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : '';
+    const placeholderHtml = `<div class="member-placeholder" ${photo?'style="display:none"':''}>👤</div>`;
+    const inner = `<div class="member-photo-wrap">${photoHtml}${placeholderHtml}<div class="member-overlay"><span>🔗</span></div></div><div class="member-name">${name}</div><div class="member-role">${role}</div>${bio?`<div class="member-bio">${bio}</div>`:''}`;
+    grid.innerHTML += link
+      ? `<div class="member-card anim ${delay}"><a href="${link}" target="_blank">${inner}</a></div>`
+      : `<div class="member-card anim ${delay}">${inner}</div>`;
+  });
+  observeAnims();
+}
+
+/* ── PUBLICATIONS ───────────────────────────────────────────── */
+async function loadPublications() {
+  const text = await fetchFile('data/publications.csv');
+  if(!text) return;
+  const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
+  allPubs = data.sort((a,b) => (b.year||0)-(a.year||0));
+  const years = [...new Set(allPubs.map(p=>p.year).filter(Boolean))].sort((a,b)=>b-a);
+  const fil = document.getElementById('pub-filters');
+  fil.querySelectorAll('[data-year]:not([data-year="all"])').forEach(b=>b.remove());
+  years.forEach(y => { fil.innerHTML += `<button class="pub-filter" data-year="${y}" onclick="filterPubs(this)">${y}</button>`; });
+  renderPubs(allPubs);
+}
+function renderPubs(pubs) {
+  const list = document.getElementById('pub-list');
+  const none = ui[lang]?.pub_none || 'No publications found.';
+  list.innerHTML = '';
+  pubs.forEach(row => {
+    const { year='', title='', authors='', journal='', doi='', tag='' } = Object.fromEntries(Object.entries(row).map(([k,v])=>[k,(v||'').trim()]));
+    const titleHtml = doi ? `<a href="https://doi.org/${doi}" target="_blank">${title}</a>` : title;
+    list.innerHTML += `<div class="pub-item anim"><div class="pub-year-badge">${year}</div><div class="pub-content"><div class="pub-title">${titleHtml}${tag?`<span class="pub-tag">${tag}</span>`:''}</div><div class="pub-authors">${authors}</div><div class="pub-journal">${journal}</div></div></div>`;
+  });
+  if(!pubs.length) list.innerHTML = `<p style="color:var(--gray-text);text-align:center;padding:48px 0">${none}</p>`;
+  observeAnims();
+}
+function filterPubs(btn) {
+  document.querySelectorAll('.pub-filter').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const y = btn.dataset.year;
+  renderPubs(y==='all' ? allPubs : allPubs.filter(p=>p.year===y));
+}
+
+/* ── HIGHLIGHT ──────────────────────────────────────────────── */
+async function loadHighlight() {
+  const text = await fetchFile(`data/highlight.${lang}.md`);
+  if(!text) return;
+  const s = parseSections(text);
+  // Title (h1 in __main__)
+  const titleMatch = s['__main__'].join('\n').match(/^#\s+(.+)/m);
+  if(titleMatch) document.getElementById('highlight-title').textContent = titleMatch[1];
+  // Description
+  const descLines = s['__main__'].filter(l => l.trim() && !l.startsWith('#'));
+  if(descLines.length) document.getElementById('highlight-desc').textContent = descLines.join(' ').trim();
+  // Tags
+  const tagKey = Object.keys(s).find(k => /^tags?$/i.test(k));
+  if(tagKey) {
+    const metaEl = document.getElementById('highlight-meta');
+    metaEl.innerHTML = '';
+    s[tagKey].filter(l=>l.trim()).forEach(t => {
+      metaEl.innerHTML += `<span class="highlight-tag">${t.replace(/^[-*]\s*/,'').trim()}</span>`;
+    });
+  }
+  // Link
+  const linkKey = Object.keys(s).find(k => /^link$/i.test(k));
+  if(linkKey) {
+    const lnk = s[linkKey].find(l=>l.trim());
+    if(lnk) document.getElementById('highlight-link').href = lnk.trim();
+  }
+  // Image
+  const imgKey = Object.keys(s).find(k => /^image$/i.test(k));
+  if(imgKey) {
+    const src = s[imgKey].find(l=>l.trim());
+    if(src) {
+      const wrap = document.getElementById('highlight-img-wrap');
+      wrap.innerHTML = `<img src="${src.trim()}" alt="Research highlight" onerror="this.parentElement.innerHTML='<div class=highlight-placeholder><div class=highlight-placeholder-icon>🌍</div></div>'">`;
+    }
+  }
+  // Stats strip
+  const statKey = Object.keys(s).find(k => /^stats?$/i.test(k));
+  const strip = document.getElementById('highlight-stats');
+  strip.innerHTML = '';
+  if(statKey) {
+    (s[statKey].join('\n').match(/\*\*(.+?)\*\*\s*[–—-]\s*(.+)/g) || []).forEach(line => {
+      const m = line.match(/\*\*(.+?)\*\*\s*[–—-]\s*(.+)/);
+      if(m) strip.innerHTML += `<div class="highlight-stat"><div class="highlight-stat-num">${m[1]}</div><div class="highlight-stat-label">${m[2]}</div></div>`;
+    });
+  }
+}
+
+/* ── GALLERY ────────────────────────────────────────────────── */
+async function loadGallery() {
+  const text = await fetchFile('data/gallery.csv');
+  const grid = document.getElementById('gallery-grid');
+  grid.innerHTML = '';
+  if(!text) {
+    // Show placeholder slots
+    for(let i=0;i<6;i++) {
+      grid.innerHTML += `<div class="gallery-item anim anim-delay-${(i%3)+1}"><div class="gallery-placeholder"><div class="gallery-placeholder-icon">📷</div><div class="gallery-placeholder-text">[ Add photo to data/gallery.csv ]</div></div></div>`;
+    }
+    observeAnims(); return;
+  }
+  const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
+  data.forEach((row,i) => {
+    const photo   = row.photo?.trim() || '';
+    const caption = (lang==='ja' && row.caption_ja?.trim() ? row.caption_ja : row.caption)?.trim() || '';
+    const delay   = `anim-delay-${(i%3)+1}`;
+    if(photo) {
+      grid.innerHTML += `<div class="gallery-item anim ${delay}"><img src="${photo}" alt="${caption}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=gallery-placeholder><div class=gallery-placeholder-icon>📷</div></div>'"><div class="gallery-caption">${caption}</div></div>`;
+    } else {
+      grid.innerHTML += `<div class="gallery-item anim ${delay}"><div class="gallery-placeholder"><div class="gallery-placeholder-icon">📷</div><div class="gallery-placeholder-text">${caption||'Photo coming soon'}</div></div></div>`;
+    }
+  });
+  observeAnims();
+}
+
+/* ── JOIN US / POSITIONS ────────────────────────────────────── */
+async function loadPositions() {
+  const text = await fetchFile('data/positions.csv');
+  const wrap = document.getElementById('positions-wrap');
+  const applyLabel   = ui[lang]?.positions_apply   || 'Apply Now';
+  const contactLabel = ui[lang]?.positions_contact  || 'No open positions? Contact us to discuss opportunities.';
+  const emailEl = document.getElementById('footer-email');
+  const contactHref = emailEl?.href || 'mailto:lab@example.com';
+  if(!text) {
+    wrap.innerHTML = `<div class="join-no-positions"><div style="font-size:2.2rem">🔬</div><p>${contactLabel} <a href="${contactHref}">${ui[lang]?.footer_contact||'Contact Us'}</a></p></div>`;
+    return;
+  }
+  const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
+  const open = data.filter(r => (r.status||'').trim().toLowerCase() !== 'closed');
+  if(!open.length) {
+    wrap.innerHTML = `<div class="join-no-positions"><div style="font-size:2.2rem">🔬</div><p>${contactLabel} <a href="${contactHref}">${ui[lang]?.footer_contact||'Contact Us'}</a></p></div>`;
+    return;
+  }
+  let html = '<div class="positions-grid">';
+  open.forEach((row,i) => {
+    const title = (lang==='ja' && row.title_ja?.trim() ? row.title_ja : row.title)?.trim() || '';
+    const type  = (lang==='ja' && row.type_ja?.trim()  ? row.type_ja  : row.type)?.trim()  || '';
+    const desc  = (lang==='ja' && row.desc_ja?.trim()  ? row.desc_ja  : row.desc)?.trim()  || '';
+    const link  = row.link?.trim() || '';
+    const delay = `anim-delay-${(i%3)+1}`;
+    html += `<div class="position-card anim ${delay}">
+      <div class="position-type">🎓 ${type}</div>
+      <div class="position-title">${title}</div>
+      <div class="position-desc">${desc}</div>
+      <div class="position-footer">
+        ${link ? `<a class="position-btn position-btn-primary" href="${link}" target="_blank">${applyLabel}</a>` : ''}
+        <a class="position-btn position-btn-outline" href="${contactHref}">${ui[lang]?.footer_contact||'Contact'}</a>
+      </div>
+    </div>`;
+  });
+  html += '</div>';
+  wrap.innerHTML = html;
+  observeAnims();
+}
+
+/* ── BOOT ───────────────────────────────────────────────────── */
+(async () => {
+  const uiText = await fetchFile('data/ui.json');
+  if(uiText) { try { ui = JSON.parse(uiText); } catch(e) { console.warn('ui.json error',e); } }
+  document.documentElement.lang = lang;
+  document.getElementById('btn-en').classList.toggle('active', lang==='en');
+  document.getElementById('btn-ja').classList.toggle('active', lang==='ja');
+  applyUI();
+  observeAnims();
+  await Promise.all([
+    loadAbout(), loadResearch(), loadNews(), loadTeam(),
+    loadPublications(), loadGallery(), loadPositions(), loadHighlight()
+  ]);
+})();
+</script>
+</body>
+</html>
