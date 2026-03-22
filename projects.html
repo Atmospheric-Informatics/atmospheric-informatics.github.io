@@ -50,6 +50,9 @@
   .project-card p{font-size:.95rem;color:var(--gray-text);line-height:1.8}
   .project-card img{width:100%;height:auto;max-height:240px;object-fit:cover;border-radius:12px;margin-bottom:18px;display:block}
 
+  .project-category{margin-bottom:60px}
+  .category-title{font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:20px;border-bottom:2px solid var(--blue);padding-bottom:10px}
+
   @media(max-width:680px){
     .nav-links{display:none}
     .nav-toggle{display:flex}
@@ -109,24 +112,55 @@ async function fetchFile(path){try{const r=await fetch(path);if(!r.ok) throw new
 
 function applyUI(){const t=ui[lang];if(!t) return;document.querySelectorAll('[data-i18n]').forEach(el=>{if(t[el.dataset.i18n]!==undefined) el.textContent=t[el.dataset.i18n]});document.querySelectorAll('[data-i18n-html]').forEach(el=>{if(t[el.dataset.i18nHtml]!==undefined) el.innerHTML=t[el.dataset.i18nHtml]});document.documentElement.lang=lang;document.getElementById('btn-en').classList.toggle('active',lang==='en');document.getElementById('btn-ja').classList.toggle('active',lang==='ja');}
 
-function parseSections(text){const sections={};let current='__main__';sections[current]=[];text.split('\n').forEach(line=>{const h2=line.match(/^##\s+(.+)/);if(h2){current=h2[1].trim();sections[current]=[]} else sections[current].push(line);});return sections;}
+function parseSections(text){
+  const categories = {};
+  let currentCategory = null;
+  let currentProject = null;
+  text.split('\n').forEach(line => {
+    const h1 = line.match(/^#\s+(.+)/);
+    const h2 = line.match(/^##\s+(.+)/);
+    if (h1) {
+      currentCategory = h1[1].trim();
+      categories[currentCategory] = {};
+      currentProject = null;
+    } else if (h2 && currentCategory) {
+      currentProject = h2[1].trim();
+      categories[currentCategory][currentProject] = [];
+    } else if (currentProject && currentCategory) {
+      categories[currentCategory][currentProject].push(line);
+    }
+  });
+  return categories;
+}
 
 async function switchLang(l){if(l===lang) return;lang=l;localStorage.setItem('lang',lang);applyUI();loadProjects();}
 
 async function loadProjects(){
-  const text=await fetchFile(`data/projects.${lang}.md`);if(!text)return;
-  const sections=parseSections(text);
-  const grid=document.getElementById('project-grid');grid.innerHTML='';
-  Object.entries(sections).forEach(([title,lines])=>{
-    if(title==='__main__') return;
-    const content=lines.join('\n').trim();
-    if(!content) return;
-    const imageMatch=content.match(/##\s*Image\s*\n([\s\S]*)$/i);
-    let image='';
-    let body=content;
-    if(imageMatch){image=imageMatch[1].trim().split('\n')[0].trim(); body=content.replace(/##\s*Image[\s\S]*$/i,'').trim();}
-    const imgHtml=image?`<img src="${image}" alt="${title}" loading="lazy" onerror="this.style.display='none'">` : '';
-    grid.innerHTML += `<div class="project-card anim"><div class="project-card-body">${imgHtml}<h3>${title}</h3><div>${marked.parse(body)}</div></div></div>`;
+  const text = await fetchFile(`data/projects.${lang}.md`);
+  if (!text) return;
+  const categories = parseSections(text);
+  const container = document.querySelector('.container');
+  const originalGrid = document.getElementById('project-grid');
+  if (originalGrid) originalGrid.remove();
+  Object.entries(categories).forEach(([catTitle, projects]) => {
+    const catDiv = document.createElement('div');
+    catDiv.className = 'project-category';
+    catDiv.innerHTML = `<h3 class="category-title">${catTitle}</h3><div class="project-grid"></div>`;
+    const grid = catDiv.querySelector('.project-grid');
+    Object.entries(projects).forEach(([title, lines]) => {
+      const content = lines.join('\n').trim();
+      if (!content) return;
+      const imageMatch = content.match(/##\s*Image\s*\n([\s\S]*)$/i);
+      let image = '';
+      let body = content;
+      if (imageMatch) {
+        image = imageMatch[1].trim().split('\n')[0].trim();
+        body = content.replace(/##\s*Image[\s\S]*$/i, '').trim();
+      }
+      const imgHtml = image ? `<img src="${image}" alt="${title}" loading="lazy" onerror="this.style.display='none'">` : '';
+      grid.innerHTML += `<div class="project-card anim"><div class="project-card-body">${imgHtml}<h3>${title}</h3><div>${marked.parse(body)}</div></div></div>`;
+    });
+    container.appendChild(catDiv);
   });
 }
 

@@ -1,3 +1,14 @@
+# Permanent Projects Hosted by AI Lab
+
+<!-- Add permanent projects here -->
+
+## Urban AI Heat Forecasting
+
+**Overview:** Developing a machine-learning system for high-resolution urban heat forecasts using satellite data, weather models, and building footprint data.
+
+
+# Ongoing Projects
+
 ## Urban AI Heat Forecasting
 
 **Overview:** Developing a machine-learning system for high-resolution urban heat forecasts using satellite data, weather models, and building footprint data.
@@ -33,6 +44,8 @@ assets/research/extreme.jpg
 - **Status:** Data analysis phase (2024)
 - **Key people:** Dr. Q.V. Doan, M2 Student C
 - **Link:** https://atmos-info-lab.github.io/projects/extreme-weather
+
+# Finished Projects
 
 ## Urban Climate Resilience Toolkit
 
