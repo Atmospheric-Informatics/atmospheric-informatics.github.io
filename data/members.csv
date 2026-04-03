@@ -1,14 +1,19 @@
-name,role,role_ja,photo,link,bio,bio_ja
-Doan Q.V.,Principal Investigator,主任研究員,assets/photos/doan.jpg,https://sites.google.com/view/atmos-info-lab/home,IPCC Lead Author · CCS University of Tsukuba,IPCC特別報告書筆頭著者 · 筑波大学CCS
-Member Name,Postdoctoral researcher,博士課程学生,assets/photos/placeholder.jpg,,Research area: Extreme weather & AI,研究分野：極端気象・AI
-Member Name,PhD Student,博士課程学生,assets/photos/placeholder.jpg,,Research area: Urban climate modeling,研究分野：都市気候モデリング
-Member Name,Master Student,修士課程学生,assets/photos/placeholder.jpg,,Research area: Numerical modeling,研究分野：数値モデリング
-Member Name,Master Student,修士課程学生,assets/photos/placeholder.jpg,,Research area: Atmospheric informatics,研究分野：大気情報学
-Member Name,PhD Student,博士課程学生,assets/photos/placeholder.jpg,,Research area: Extreme weather & AI,研究分野：極端気象・AI
-Member Name,PhD Student,博士課程学生,assets/photos/placeholder.jpg,,Research area: Urban climate modeling,研究分野：都市気候モデリング
-Member Name,Master Student,修士課程学生,assets/photos/placeholder.jpg,,Research area: Numerical modeling,研究分野：数値モデリング
-Member Name,Master Student,修士課程学生,assets/photos/placeholder.jpg,,Research area: Atmospheric informatics,研究分野：大気情報学
-Member Name,PhD Student,博士課程学生,assets/photos/placeholder.jpg,,Research area: Extreme weather & AI,研究分野：極端気象・AI
-Member Name,PhD Student,博士課程学生,assets/photos/placeholder.jpg,,Research area: Urban climate modeling,研究分野：都市気候モデリング
-Member Name,Master Student,修士課程学生,assets/photos/placeholder.jpg,,Research area: Numerical modeling,研究分野：数値モデリング
-Member Name,Master Student,修士課程学生,assets/photos/placeholder.jpg,,Research area: Atmospheric informatics,研究分野：大気情報学
+﻿name_en,name_ja,role_en,role_ja,sub_role_en,sub_role_ja,grade_en,grade_ja,photo,research_area_en,research_area_ja,thesis_phd_en,thesis_phd_ja,thesis_master_en,thesis_master_ja,thesis_ug_en,thesis_ug_ja,personal_desc_en,personal_desc_ja,personal_page,category,sort_order,active
+Doan Quang Van,Doan Quang Van,Principal Investigator,主任研究者,Associate Professor,准教授,,,assets/photos/doan.png,Atmospheric informatics; numerical modeling; extreme events; climate change,大気情報学・都市気候AI,,,,,,,Integrating AI and physics for climate-risk science.,AIと物理に基づく気候リスク研究に取り組んでいます。,https://sites.google.com/view/atmos-info-lab/home,pi,1,TRUE
+Hashizume Hiroe,橋爪 浩枝,Administrative Staff,事務補佐員,,,,,assets/photos/placeholder.jpg,,,,,,,,,,,,as,10,TRUE
+Vitanova Lidia,Vitanova Lidia,Visiting Researcher,客員研究員,,,,,assets/photos/placeholder.jpg,Urban digital twins,Urban digital twins,,,,,,,,,,visit,50,TRUE
+Xue Lingbo,Xue Lingbo,Postdoctoral Researcher,博士研究員,,,,,assets/photos/placeholder.jpg,"WRF, HRLDAS","WRF, HRLDAS",,,,,,,,,,postdoc,20,TRUE
+Nguyen Vinh Binh,Nguyen Vinh Binh,PhD Student,博士課程学生,,,D1,D1,assets/photos/placeholder.jpg,"Complex network, heatwaves",複雑ネットワーク、熱波,To be decided,To be decided,Complex network to understand atmospheric teleconnection of heatwave events in the tropics.,Complex network to understand atmospheric teleconnection of heatwave events in the tropics.,Attribution of rainfall to synoptic weather patterns using Structural Self-organizing Map (S-SOM) .,Attribution of rainfall to synoptic weather patterns using Structural Self-organizing Map (S-SOM) .,,,,phd,30,TRUE
+HARRINGTON-TSUNOGAI John,ハリントン 角替 穣恩,Master Student,修士課程学生,,,M2,M2,assets/photos/placeholder.jpg,,,,,,,Development of Visualization in Climate Change Through Global Climate Analogues.,気候アナログを用いた全球的な気候変動の可視化手法,,,,master,40,TRUE
+NAKAMURA Koki,中村 洸貴,Master Student,修士課程学生,,,M2,M2,assets/photos/placeholder.jpg,,,,,,,Exploring the Technological Possibility of AI-Based Climate Downscaling Using Convolutional Neural Networks.,畳み込みニューラルネットワークによる気候ダウンスケーリング手法の開拓,,,,master,41,TRUE
+SASAGAWA Yusuke,笹川 由佑,Master Student,修士課程学生,,,M2,M2,assets/photos/placeholder.jpg,,,,,,,Research of uncertainty of Intensity -Duration-Frequency (IDF) curves in Japan. ,Research of uncertainty of Intensity -Duration-Frequency (IDF) curves in Japan. ,,,,master,42,TRUE
+YUASA Mamoru,湯浅 衛,Master Student,修士課程学生,,,M2,M2,assets/photos/placeholder.jpg,,,,,,,Estimation of Land Surface Conditions Using Land Surface Models and Institutional Verification.,地表面物理モデルを用いた陸面状態の推定と精度評価,,,,master,43,TRUE
+PAUDEL Achyut,PAUDEL Achyut,Master Student,修士課程学生,,,M2,M2,assets/photos/placeholder.jpg,,,,,,,Projected Shifts in Köppen Climate Zones over South Asia: An Elevation-Sensitive Analysis,Projected Shifts in Köppen Climate Zones over South Asia: An Elevation-Sensitive Analysis,,,,master,44,TRUE
+NISHIWAKI Minoru,西脇稔,Master Student,修士課程学生,,,M1,M1,assets/photos/placeholder.jpg,,,,,,,,,,,,master,45,TRUE
+,,Master Student,修士課程学生,,,M1,M1,assets/photos/placeholder.jpg,,,,,,,,,,,,master,46,TRUE
+,,Master Student,修士課程学生,,,M1,M1,assets/photos/placeholder.jpg,,,,,,,,,,,,master,47,TRUE
+,,Master Student,修士課程学生,,,M1,M1,assets/photos/placeholder.jpg,,,,,,,,,,,,master,48,TRUE
+AZHARI Sakina Fadiya,AZHARI Sakina Fadiya,Undergraduate Student,学部生,,,B4,B4,assets/photos/placeholder.jpg,,,,,,,,,,,,ug,50,TRUE
+,,Undergraduate Student,学部生,,,B4,B4,assets/photos/placeholder.jpg,,,,,,,,,,,,ug,51,TRUE
+,,Undergraduate Student,学部生,,,B4,B4,assets/photos/placeholder.jpg,,,,,,,,,,,,ug,52,TRUE
+,,Undergraduate Student,学部生,,,B4,B4,assets/photos/placeholder.jpg,,,,,,,,,,,,ug,53,TRUE

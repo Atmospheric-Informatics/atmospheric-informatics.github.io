@@ -85,8 +85,12 @@
     box-shadow:0 1px 0 rgba(255,255,255,.06),0 4px 20px rgba(0,0,0,.2);
     transition:background var(--trans);
   }
-  .nav-brand{display:flex;align-items:center;gap:11px;color:var(--white);font-weight:700;font-size:1rem;flex-shrink:0}
-  .nav-logo{width:34px;height:34px;background:linear-gradient(135deg,var(--blue),var(--blue-light));border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.15rem}
+  .nav-brand{display:flex;align-items:center;gap:12px;color:var(--white);flex-shrink:0}
+  .nav-logo{width:36px;height:36px;background:linear-gradient(135deg,#58b0ea,#3a8fc7);border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:1.12rem;box-shadow:0 4px 14px rgba(58,143,199,.35)}
+  .brand-text{display:inline-flex;align-items:baseline;gap:2px;font-size:.88rem;font-weight:560;letter-spacing:.01em;color:rgba(255,255,255,.9);line-height:1}
+  .brand-initial{font-size:clamp(1.26rem,1.7vw,1.5rem);font-weight:760;line-height:1;color:rgba(255,255,255,.98)}
+  .brand-word{color:rgba(255,255,255,.72)}
+  .brand-gap{display:inline-block;width:.22em}
   .nav-right{display:flex;align-items:center;gap:10px}
   .nav-links{display:flex;gap:2px}
   .nav-links a{color:rgba(255,255,255,.72);padding:6px 13px;border-radius:7px;font-size:.89rem;font-weight:500;transition:all var(--trans)}
@@ -245,10 +249,18 @@
   .member-card:hover .member-overlay{background:rgba(58,143,199,.18)}
   .member-overlay span{color:white;font-size:1.1rem;opacity:0;transition:opacity var(--trans)}
   .member-card:hover .member-overlay span{opacity:1}
-  .member-placeholder{width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,var(--navy-light),var(--navy-mid));display:flex;align-items:center;justify-content:center;font-size:2rem;color:rgba(255,255,255,.35);border:3px solid rgba(58,143,199,.35)}
+  .member-placeholder{width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,#eaf4ff,#d6e9fb);display:flex;align-items:center;justify-content:center;font-size:2rem;color:rgba(38,69,115,.42);border:3px solid rgba(58,143,199,.28)}
   .member-name{font-size:.95rem;font-weight:600;color:var(--white);margin-bottom:4px}
   .member-role{font-size:.8rem;color:var(--blue-light);font-weight:500}
+  .member-subrole{font-size:.76rem;color:rgba(141,204,255,.95);font-weight:600;margin-top:3px}
   .member-bio{font-size:.75rem;color:rgba(255,255,255,.38);margin-top:5px;line-height:1.5}
+  .member-meta{margin-top:7px;text-align:left;display:flex;flex-direction:column;gap:4px}
+  .member-meta-line{font-size:.73rem;color:rgba(255,255,255,.52);line-height:1.45}
+  .member-meta-label{color:rgba(141,204,255,.88);font-weight:600;margin-right:4px}
+  .member-personal{font-size:.73rem;color:rgba(255,255,255,.56);margin-top:7px;line-height:1.45;text-align:left}
+  .member-links{margin-top:8px;text-align:left}
+  .member-link{font-size:.74rem;color:var(--blue-light);text-decoration:none;border-bottom:1px dashed rgba(141,204,255,.55)}
+  .member-link:hover{color:var(--white);border-bottom-color:rgba(255,255,255,.65)}
 
   /* ════════════════════════════════════════════════════════════
      PUBLICATIONS
@@ -372,7 +384,7 @@
 <nav>
   <div class="nav-brand">
     <div class="nav-logo">🌐</div>
-    <span>A<sup style="font-size:.62em;opacity:.65">atmos</sup> I<sup style="font-size:.62em;opacity:.65">nformatics</sup> Lab</span>
+    <span class="brand-text"><span class="brand-initial">A</span><span class="brand-word">tmospheric</span><span class="brand-gap"></span><span class="brand-initial">I</span><span class="brand-word">nformatics Lab</span></span>
   </div>
   <div class="nav-right">
     <div class="nav-links" id="navLinks">
@@ -743,8 +755,10 @@ function parseSections(text) {
 
 /* ── ABOUT ──────────────────────────────────────────────────── */
 async function loadAbout() {
-  const text = await fetchFile(`data/about.${lang}.md`);
-  if(!text) return;
+  const fullText = await fetchFile('data/about.md');
+  if(!fullText) return;
+  const langBlockMatch = fullText.match(new RegExp(`# ${lang}\n([\\s\\S]*?)(?=\n# \\w|$)`));
+  const text = langBlockMatch ? langBlockMatch[1] : fullText;
   const s = parseSections(text);
   // Main prose
   const mainMd = s['__main__'].join('\n').trim();
@@ -801,8 +815,10 @@ async function loadAbout() {
 
 /* ── RESEARCH ───────────────────────────────────────────────── */
 async function loadResearch() {
-  const text = await fetchFile(`data/research-areas.${lang}.md`);
-  if(!text) return;
+  const fullText = await fetchFile('data/research-areas.md');
+  if(!fullText) return;
+  const langBlockMatch = fullText.match(new RegExp(`# ${lang}\n([\\s\\S]*?)(?=\n# \\w|$)`));
+  const text = langBlockMatch ? langBlockMatch[1] : fullText;
   const grid = document.getElementById('research-grid');
   grid.innerHTML = '';
   // Split into research sections (but keep "## Image" inside a section)
@@ -854,7 +870,7 @@ async function loadNews() {
     const titleHtml = link ? `<a href="${link}" target="_blank">${title}</a>` : title;
     const tagHtml   = tag  ? `<span class="news-badge">${tag}</span>` : '';
     list.innerHTML += `<div class="news-item anim anim-delay-${(i%3)+1}"><div class="news-date">${fmt}</div><div class="news-body"><div class="news-title">${tagHtml}${titleHtml}</div></div></div>`;
-    if(i < 3) panel.innerHTML += `<div class="hero-card"><div class="hero-card-label">📰 ${fmt}</div><div class="hero-card-text">${title}</div>${link?`<div class="hero-card-more"><a href="${link}" target="_blank">${readMore}</a></div>`:''}</div>`;
+    if(row.highlight?.trim().toLowerCase() === 'true') panel.innerHTML += `<div class="hero-card"><div class="hero-card-label">📰 ${fmt}</div><div class="hero-card-text">${title}</div>${link?`<div class="hero-card-more"><a href="${link}" target="_blank">${readMore}</a></div>`:''}</div>`;
   });
   observeAnims();
 }
@@ -866,46 +882,112 @@ async function loadTeam() {
   const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
   const grid = document.getElementById('team-grid');
   grid.innerHTML = '';
-  const order = ['Principal Investigator','Associate Professor','Assistant Professor','Postdoctoral','PhD Student','Master Student','Visiting','主任研究員','准教授','助教','博士研究員','博士課程','修士課程'];
-  const categories = [
-    { label:'Principal Investigator', match: r=>/Principal Investigator|主任研究員/i.test(r) },
-    { label:'Staff', match: r=>/(Associate Professor|Assistant Professor|准教授|助教|Research Staff|Staff)/i.test(r) },
-    { label:'Postdoc', match: r=>/(Postdoctoral|博士研究員)/i.test(r) },
-    { label:'PhD Students', match: r=>/(PhD Student|博士課程)/i.test(r) },
-    { label:'Master Students', match: r=>/(Master Student|修士課程)/i.test(r) },
-    { label:'Undergraduates', match: r=>/(Under|Bachelor|学部)/i.test(r) },
-    { label:'Visitors', match: r=>/Visiting/i.test(r) },
-    { label:'Other', match: r=>true }
-  ];
-  const rows = data.sort((a,b) => {
-    const ai = order.findIndex(r=>(a.role||'').includes(r));
-    const bi = order.findIndex(r=>(b.role||'').includes(r));
-    return (ai===-1?99:ai)-(bi===-1?99:bi);
+  const rows = data
+    .map((row, idx) => {
+      const pickLocalized = (baseKey) => {
+        const en = (row[`${baseKey}_en`] || '').trim();
+        const ja = (row[`${baseKey}_ja`] || '').trim();
+        return lang === 'ja' ? (ja || en) : (en || ja);
+      };
+      const name = (lang==='ja' && row.name_ja?.trim() ? row.name_ja : row.name_en)?.trim() || row.name?.trim() || row.name_en?.trim() || row.name_ja?.trim() || '';
+      const roleEn = row.role_en?.trim() || row.role?.trim() || '';
+      const roleJa = row.role_ja?.trim() || row.role?.trim() || '';
+      const role = (lang==='ja' && roleJa ? roleJa : roleEn) || roleEn || roleJa || '';
+      const subRole = (lang==='ja' && row.sub_role_ja?.trim() ? row.sub_role_ja : row.sub_role_en)?.trim() || row.sub_role?.trim() || row.sub_role_en?.trim() || row.sub_role_ja?.trim() || '';
+      const grade = (lang==='ja' && row.grade_ja?.trim() ? row.grade_ja : row.grade_en)?.trim() || row.grade?.trim() || row.grade_en?.trim() || row.grade_ja?.trim() || '';
+      const researchArea = (lang==='ja' && row.research_area_ja?.trim() ? row.research_area_ja : row.research_area_en)?.trim() || row.research_area?.trim() || row.research_area_en?.trim() || row.research_area_ja?.trim() || '';
+      const thesisUg = pickLocalized('thesis_ug');
+      const thesisMaster = pickLocalized('thesis_master');
+      const thesisPhd = pickLocalized('thesis_phd');
+      const personalDesc = (lang==='ja' && row.personal_desc_ja?.trim() ? row.personal_desc_ja : row.personal_desc_en)?.trim() || row.personal_desc?.trim() || row.personal_desc_en?.trim() || row.personal_desc_ja?.trim() || '';
+      const photo = row.photo?.trim() || '';
+      const link  = row.personal_page?.trim() || row.link?.trim() || '';
+      const category = (row.category || '').trim().toLowerCase() || 'other';
+      const categoryLabelEn = row.category_en?.trim() || '';
+      const categoryLabelJa = row.category_ja?.trim() || '';
+      const categoryOrderStr = (row.category_order || '').trim();
+      const categoryOrderRaw = categoryOrderStr === '' ? NaN : Number(categoryOrderStr);
+      const sortOrderStr = (row.sort_order || '').trim();
+      const sortOrder = sortOrderStr === '' ? NaN : Number(sortOrderStr);
+      const showRoleRaw = (row.show_role || '').trim().toLowerCase();
+      const showRole = showRoleRaw ? (showRoleRaw === 'true') : false;
+      const active = ((row.active || 'true').trim().toLowerCase() !== 'false');
+      return {
+        name, role, roleEn, roleJa, subRole, grade, photo, link, category, categoryLabelEn, categoryLabelJa,
+        researchArea, thesisUg, thesisMaster, thesisPhd, personalDesc,
+        categoryOrder: Number.isFinite(categoryOrderRaw) ? categoryOrderRaw : 999,
+        sortOrder: Number.isFinite(sortOrder) ? sortOrder : (idx + 1),
+        showRole,
+        active
+      };
+    })
+    .filter(row => row.active);
+
+  const categoryInfo = {};
+  rows.forEach(row => {
+    if(!categoryInfo[row.category]) {
+      categoryInfo[row.category] = { order: 999, en: '', ja: '' };
+    }
+    if(Number.isFinite(row.categoryOrder) && row.categoryOrder < categoryInfo[row.category].order) {
+      categoryInfo[row.category].order = row.categoryOrder;
+    }
+    if(!Number.isFinite(categoryInfo[row.category].minSort) || row.sortOrder < categoryInfo[row.category].minSort) {
+      categoryInfo[row.category].minSort = row.sortOrder;
+    }
+    if(!categoryInfo[row.category].en && row.categoryLabelEn) categoryInfo[row.category].en = row.categoryLabelEn;
+    if(!categoryInfo[row.category].ja && row.categoryLabelJa) categoryInfo[row.category].ja = row.categoryLabelJa;
+    if(!categoryInfo[row.category].en && row.roleEn) categoryInfo[row.category].en = row.roleEn;
+    if(!categoryInfo[row.category].ja && row.roleJa) categoryInfo[row.category].ja = row.roleJa;
   });
+
+  Object.keys(categoryInfo).forEach(key => {
+    if(categoryInfo[key].order === 999 && Number.isFinite(categoryInfo[key].minSort)) {
+      categoryInfo[key].order = categoryInfo[key].minSort;
+    }
+  });
+
+  rows.sort((a,b) => {
+    const ao = categoryInfo[a.category]?.order ?? 999;
+    const bo = categoryInfo[b.category]?.order ?? 999;
+    if(ao !== bo) return ao - bo;
+    const al = (lang==='ja' ? categoryInfo[a.category]?.ja : categoryInfo[a.category]?.en) || categoryInfo[a.category]?.en || categoryInfo[a.category]?.ja || a.category;
+    const bl = (lang==='ja' ? categoryInfo[b.category]?.ja : categoryInfo[b.category]?.en) || categoryInfo[b.category]?.en || categoryInfo[b.category]?.ja || b.category;
+    if(al !== bl) return al.localeCompare(bl);
+    if(a.sortOrder !== b.sortOrder) return a.sortOrder - b.sortOrder;
+    return a.name.localeCompare(b.name);
+  });
+
   let lastCategory = '';
   let memberIdx = 0;
   rows.forEach((row) => {
-    const name  = row.name?.trim() || '';
-    const role  = (lang==='ja' && row.role_ja?.trim() ? row.role_ja : row.role)?.trim() || '';
-    const bio   = (lang==='ja' && row.bio_ja?.trim()  ? row.bio_ja  : row.bio)?.trim()  || '';
-    const photo = row.photo?.trim() || '';
-    const link  = row.link?.trim() || '';
-
-    const category = categories.find(c => c.match(role)) || categories[categories.length-1];
-    if(category.label !== lastCategory) {
-      grid.innerHTML += `<div class="member-group-label">${category.label}</div>`;
-      lastCategory = category.label;
+    const sectionLabel = (lang==='ja' ? categoryInfo[row.category]?.ja : categoryInfo[row.category]?.en) || categoryInfo[row.category]?.en || categoryInfo[row.category]?.ja || row.category;
+    if(sectionLabel !== lastCategory) {
+      grid.innerHTML += `<div class="member-group-label">${sectionLabel}</div>`;
+      lastCategory = sectionLabel;
     }
 
     const delay = memberIdx < 4 ? `anim-delay-${(memberIdx%4)+1}` : '';
     memberIdx += 1;
 
-    const photoHtml = photo ? `<img src="${photo}" alt="${name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : '';
-    const placeholderHtml = `<div class="member-placeholder" ${photo?'style="display:none"':''}>👤</div>`;
-    const inner = `<div class="member-photo-wrap">${photoHtml}${placeholderHtml}<div class="member-overlay"><span>🔗</span></div></div><div class="member-name">${name}</div><div class="member-role">${role}</div>${bio?`<div class="member-bio">${bio}</div>`:''}`;
-    grid.innerHTML += link
-      ? `<div class="member-card anim ${delay}"><a href="${link}" target="_blank">${inner}</a></div>`
-      : `<div class="member-card anim ${delay}">${inner}</div>`;
+    const photoHtml = row.photo ? `<img src="${row.photo}" alt="${row.name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">` : '';
+    const placeholderHtml = `<div class="member-placeholder" ${row.photo?'style="display:none"':''}>👤</div>`;
+    const overlay = row.link ? `<div class="member-overlay"><span>🔗</span></div>` : '';
+    const nameLine = row.grade ? `${row.name} (${row.grade})` : row.name;
+    const roleHtml = (row.showRole && row.role) ? `<div class="member-role">${row.role}</div>` : '';
+    const subRoleHtml = row.subRole ? `<div class="member-subrole">${row.subRole}</div>` : '';
+    const labels = lang==='ja'
+      ? { area:'研究分野', ug:'学士論文', ms:'修士論文', phd:'博士論文', profile:'自己紹介', page:'個人ページ' }
+      : { area:'Research Area', ug:'UG Thesis', ms:'Master Thesis', phd:'Doctoral Thesis', profile:'Profile', page:'Personal Page' };
+    const metaLines = [];
+    if(row.researchArea) metaLines.push(`<div class="member-meta-line"><span class="member-meta-label">${labels.area}:</span>${row.researchArea}</div>`);
+    if(row.thesisPhd) metaLines.push(`<div class="member-meta-line"><span class="member-meta-label">${labels.phd}:</span>${row.thesisPhd}</div>`);
+    if(row.thesisMaster) metaLines.push(`<div class="member-meta-line"><span class="member-meta-label">${labels.ms}:</span>${row.thesisMaster}</div>`);
+    if(row.thesisUg) metaLines.push(`<div class="member-meta-line"><span class="member-meta-label">${labels.ug}:</span>${row.thesisUg}</div>`);
+    const metaHtml = metaLines.length ? `<div class="member-meta">${metaLines.join('')}</div>` : '';
+    const personalHtml = row.personalDesc ? `<div class="member-personal"><span class="member-meta-label">${labels.profile}:</span>${row.personalDesc}</div>` : '';
+    const linksHtml = row.link ? `<div class="member-links"><a class="member-link" href="${row.link}" target="_blank" rel="noopener noreferrer">${labels.page}</a></div>` : '';
+    const inner = `<div class="member-photo-wrap">${photoHtml}${placeholderHtml}${overlay}</div><div class="member-name">${nameLine}</div>${roleHtml}${subRoleHtml}${metaHtml}${personalHtml}${linksHtml}`;
+    grid.innerHTML += `<div class="member-card anim ${delay}">${inner}</div>`;
   });
   observeAnims();
 }
@@ -928,7 +1010,8 @@ function renderPubs(pubs) {
   list.innerHTML = '';
   pubs.forEach(row => {
     const { year='', title='', authors='', journal='', doi='', tag='' } = Object.fromEntries(Object.entries(row).map(([k,v])=>[k,(v||'').trim()]));
-    const titleHtml = doi ? `<a href="https://doi.org/${doi}" target="_blank">${title}</a>` : title;
+    const doiHref = /^https?:\/\//i.test(doi) ? doi : (doi ? `https://doi.org/${doi}` : '');
+    const titleHtml = doiHref ? `<a href="${doiHref}" target="_blank">${title}</a>` : title;
     list.innerHTML += `<div class="pub-item anim"><div class="pub-year-badge">${year}</div><div class="pub-content"><div class="pub-title">${titleHtml}${tag?`<span class="pub-tag">${tag}</span>`:''}</div><div class="pub-authors">${authors}</div><div class="pub-journal">${journal}</div></div></div>`;
   });
   if(!pubs.length) list.innerHTML = `<p style="color:var(--gray-text);text-align:center;padding:48px 0">${none}</p>`;
@@ -943,8 +1026,10 @@ function filterPubs(btn) {
 
 /* ── HIGHLIGHT ──────────────────────────────────────────────── */
 async function loadHighlight() {
-  const text = await fetchFile(`data/highlight.${lang}.md`);
-  if(!text) return;
+  const fullText = await fetchFile('data/highlight.md');
+  if(!fullText) return;
+  const langBlockMatch = fullText.match(new RegExp(`# ${lang}\n([\\s\\S]*?)(?=\n# \\w|$)`));
+  const text = langBlockMatch ? langBlockMatch[1] : fullText;
   const lines = text.split('\n');
   let title = '', desc = '', tags = [], link = '', image = '', stats = [];
   let section = '';
@@ -1017,39 +1102,52 @@ async function loadGallery() {
 
 /* ── JOIN US / POSITIONS ────────────────────────────────────── */
 async function loadPositions() {
-  const text = await fetchFile('data/positions.csv');
-  if(!text) {
-    const wrap = document.getElementById('positions-wrap');
-    const contactLabel = ui[lang]?.positions_contact  || 'No open positions? Contact us to discuss opportunities.';
-    const emailEl = document.getElementById('footer-email');
-    const contactHref = emailEl?.href || 'mailto:lab@example.com';
+  const wrap = document.getElementById('positions-wrap');
+  const contactLabel = ui[lang]?.positions_contact || 'No open positions? Contact us to discuss opportunities.';
+  const emailEl = document.getElementById('footer-email');
+  const contactHref = emailEl?.href || 'mailto:lab@example.com';
+  const fullText = await fetchFile('data/positions.md');
+  if(!fullText) {
     wrap.innerHTML = `<div class="join-no-positions"><div style="font-size:2.2rem">🔬</div><p>${contactLabel} <a href="${contactHref}">${ui[lang]?.footer_contact||'Contact Us'}</a></p></div>`;
     return;
   }
-  const { data: positions } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
-  const wrap = document.getElementById('positions-wrap');
-  const applyLabel   = ui[lang]?.positions_apply   || 'Apply Now';
-  const contactLabel = ui[lang]?.positions_contact  || 'No open positions? Contact us to discuss opportunities.';
-  const emailEl = document.getElementById('footer-email');
-  const contactHref = emailEl?.href || 'mailto:lab@example.com';
-  const open = positions.filter(r => (r.status||'').trim().toLowerCase() !== 'closed');
+  // Extract only the block matching the current language (# en / # ja)
+  const langBlockMatch = fullText.match(new RegExp(`# ${lang}\n([\\s\\S]*?)(?=\n# \\w|$)`));
+  const text = langBlockMatch ? langBlockMatch[1] : fullText;
+  const positions = [];
+  let current = null;
+  text.split('\n').forEach(line => {
+    const h2 = line.match(/^##\s+(.+)/);
+    if(h2) {
+      if(current) positions.push(current);
+      current = { title: h2[1].trim(), type:'', link:'', status:'open', bodyLines:[] };
+    } else if(current) {
+      const typeM   = line.match(/^\*\*Type:\*\*\s*(.+)/i);
+      const linkM   = line.match(/^\*\*Link:\*\*\s*(.+)/i);
+      const statusM = line.match(/^\*\*Status:\*\*\s*(.+)/i);
+      if(typeM)        current.type   = typeM[1].trim();
+      else if(linkM)   current.link   = linkM[1].trim();
+      else if(statusM) current.status = statusM[1].trim();
+      else             current.bodyLines.push(line);
+    }
+  });
+  if(current) positions.push(current);
+  const open = positions.filter(p => p.status.toLowerCase() !== 'closed');
   if(!open.length) {
     wrap.innerHTML = `<div class="join-no-positions"><div style="font-size:2.2rem">🔬</div><p>${contactLabel} <a href="${contactHref}">${ui[lang]?.footer_contact||'Contact Us'}</a></p></div>`;
     return;
   }
+  const applyLabel = ui[lang]?.positions_apply || 'Apply Now';
   let html = '<div class="positions-grid">';
-  open.forEach((row,i) => {
-    const title = (lang==='ja' && row.title_ja?.trim() ? row.title_ja : row.title)?.trim() || '';
-    const type  = (lang==='ja' && row.type_ja?.trim()  ? row.type_ja  : row.type)?.trim()  || '';
-    const desc  = (lang==='ja' && row.desc_ja?.trim()  ? row.desc_ja  : row.desc)?.trim()  || '';
-    const link  = row.link?.trim() || '';
+  open.forEach((p, i) => {
+    const desc  = p.bodyLines.join('\n').trim();
     const delay = `anim-delay-${(i%3)+1}`;
     html += `<div class="position-card anim ${delay}">
-      <div class="position-type">🎓 ${type}</div>
-      <div class="position-title">${title}</div>
+      <div class="position-type">🎓 ${p.type}</div>
+      <div class="position-title">${p.title}</div>
       <div class="position-desc">${desc}</div>
       <div class="position-footer">
-        ${link ? `<a class="position-btn position-btn-primary" href="${link}" target="_blank">${applyLabel}</a>` : ''}
+        ${p.link ? `<a class="position-btn position-btn-primary" href="${p.link}" target="_blank">${applyLabel}</a>` : ''}
         <a class="position-btn position-btn-outline" href="${contactHref}">${ui[lang]?.footer_contact||'Contact'}</a>
       </div>
     </div>`;
