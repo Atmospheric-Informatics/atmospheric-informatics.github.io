@@ -305,13 +305,15 @@
   .position-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
   .position-type{display:inline-flex;align-items:center;gap:6px;background:var(--sky);color:var(--blue);font-size:.74rem;font-weight:700;padding:4px 12px;border-radius:20px;align-self:flex-start}
   .position-title{font-size:1.05rem;font-weight:700;color:var(--navy);line-height:1.35}
-  .position-desc{font-size:.88rem;color:var(--gray-text);line-height:1.7;flex:1}
+  .position-desc{font-size:.88rem;color:var(--gray-text);line-height:1.7;flex:1}.position-desc p{margin-bottom:.6em}.position-desc p:last-child{margin-bottom:0}.position-desc a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
   .position-footer{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
   .position-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:8px;font-size:.84rem;font-weight:600;transition:all var(--trans)}
   .position-btn-primary{background:var(--blue);color:var(--white)}
   .position-btn-primary:hover{background:var(--blue-light);color:var(--white)}
   .position-btn-outline{border:1.5px solid var(--gray-mid);color:var(--gray-text)}
   .position-btn-outline:hover{border-color:var(--blue);color:var(--blue)}
+  .position-btn-email{font-size:.82rem;color:var(--blue);font-weight:500;padding:6px 0;text-decoration:none;word-break:break-all}
+  .position-btn-email:hover{color:var(--navy);text-decoration:underline}
   .join-no-positions{text-align:center;padding:48px 24px;background:var(--white);border-radius:14px;border:2px dashed var(--gray-mid)}
   .join-no-positions p{color:var(--gray-text);margin-top:10px;font-size:.95rem}
   .join-no-positions a{color:var(--blue)}
@@ -592,7 +594,7 @@
         <a href="https://github.com/AtmosSciTools" target="_blank">GitHub (AtmosSciTools)</a>
         <a href="https://www.ccs.tsukuba.ac.jp/eng/" target="_blank">CCS Tsukuba</a>
         <a href="https://scholar.google.com" target="_blank" data-i18n="footer_scholar">Google Scholar</a>
-        <a href="mailto:lab@example.com" id="footer-email" data-i18n="footer_contact">Contact Us</a>
+        <a href="mailto:doan.van.gb@u.tsukuba.ac.jp" id="footer-email" data-i18n="footer_contact">Contact Us</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -1120,14 +1122,16 @@ async function loadPositions() {
     const h2 = line.match(/^##\s+(.+)/);
     if(h2) {
       if(current) positions.push(current);
-      current = { title: h2[1].trim(), type:'', link:'', status:'open', bodyLines:[] };
+      current = { title: h2[1].trim(), type:'', link:'', email:'', status:'open', bodyLines:[] };
     } else if(current) {
       const typeM   = line.match(/^\*\*Type:\*\*\s*(.+)/i);
       const linkM   = line.match(/^\*\*Link:\*\*\s*(.+)/i);
       const statusM = line.match(/^\*\*Status:\*\*\s*(.+)/i);
+      const emailM  = line.match(/^\*\*Email:\*\*\s*(.+)/i);
       if(typeM)        current.type   = typeM[1].trim();
       else if(linkM)   current.link   = linkM[1].trim();
       else if(statusM) current.status = statusM[1].trim();
+      else if(emailM)  current.email  = emailM[1].trim();
       else             current.bodyLines.push(line);
     }
   });
@@ -1137,18 +1141,20 @@ async function loadPositions() {
     wrap.innerHTML = `<div class="join-no-positions"><div style="font-size:2.2rem">🔬</div><p>${contactLabel} <a href="${contactHref}">${ui[lang]?.footer_contact||'Contact Us'}</a></p></div>`;
     return;
   }
-  const applyLabel = ui[lang]?.positions_apply || 'Apply Now';
+  const moreInfoLabel = lang==='ja' ? '詳細情報' : 'More Info';
   let html = '<div class="positions-grid">';
   open.forEach((p, i) => {
-    const desc  = p.bodyLines.join('\n').trim();
+    const desc  = marked.parse(p.bodyLines.join('\n').trim());
     const delay = `anim-delay-${(i%3)+1}`;
+    const emailHref = p.email ? `mailto:${p.email}` : contactHref;
+    const emailLabel = lang==='ja' ? '✉ 興味があればPIへメール' : '✉ Email';
     html += `<div class="position-card anim ${delay}">
       <div class="position-type">🎓 ${p.type}</div>
       <div class="position-title">${p.title}</div>
       <div class="position-desc">${desc}</div>
       <div class="position-footer">
-        ${p.link ? `<a class="position-btn position-btn-primary" href="${p.link}" target="_blank">${applyLabel}</a>` : ''}
-        <a class="position-btn position-btn-outline" href="${contactHref}">${ui[lang]?.footer_contact||'Contact'}</a>
+        ${p.link ? `<a class="position-btn position-btn-outline" href="${p.link}" target="_blank" rel="noopener noreferrer">${moreInfoLabel}</a>` : ''}
+        <a class="position-btn position-btn-email" href="${emailHref}">${emailLabel}</a>
       </div>
     </div>`;
   });

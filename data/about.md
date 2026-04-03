@@ -9,7 +9,6 @@ Dr. Doan Q.V. serves as a Lead Author for the **IPCC Special Report on Climate C
 ## Affiliations
 
 **University of Tsukuba** – Center for Computational Sciences, Ibaraki, Japan
-**World Meteorological Organization** – Host and member of WMO working groups
 **CORDEX Task Force on Machine Learning** – Active contributors and participants
 **CORDEX Flagship Pilot Studies** – URB-RCC and CORDEX SEA initiatives
 **IPCC Special Report on Climate Change and Cities** – Lead author representation
@@ -45,7 +44,6 @@ Doan Q.V.博士は、**IPCC「気候変動と都市」特別報告書**の筆頭
 ## Affiliations
 
 **筑波大学** – 計算科学研究センター、茨城県、日本
-**世界気象機関** – WMOワーキンググループのホストおよびメンバー
 **CORDEX機械学習タスクフォース** – 積極的な貢献者および参加者
 **CORDEX旗艦パイロット研究** – URB-RCCおよびCORDEX SEAイニシアチブ
 **IPCC「気候変動と都市」特別報告書** – 筆頭著者代表
