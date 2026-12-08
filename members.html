@@ -189,7 +189,7 @@ let lang = (localStorage.getItem('lang') || navigator.language || 'en').startsWi
 let ui = {};
 
 function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}
-async function fetchFile(path){if(location.protocol==='file:'){const t=window.OFFLINE_DATA?.[path];if(t==null) console.warn('Missing offline data for',path,'- run scripts/build-offline.py');return t??null}try{const r=await fetch(path);if(!r.ok) throw new Error(r.status);return await r.text()}catch(e){console.warn('Could not load',path,e.message);return null}}
+async function fetchFile(path){if(location.protocol==='file:'){const t=window.OFFLINE_DATA?.[path];if(t==null) console.warn('Missing offline data for',path,'- run scripts/build-offline.py');return t??null}try{const r=await fetch(path, { cache: 'no-cache' });if(!r.ok) throw new Error(r.status);return await r.text()}catch(e){console.warn('Could not load',path,e.message);return null}}
 
 function applyUI(){
   const t = ui[lang];
@@ -322,7 +322,8 @@ async function loadMembers(){
       const now = pickLocalized('now');
       const photoRaw = row.photo?.trim() || '';
       // Photos are shown only with the person's consent; otherwise their initials are used.
-      const consent = (row.photo_consent || '').trim().toUpperCase() === 'TRUE';
+      // Older data without the consent column: keep showing the photo as before.
+      const consent = row.photo_consent === undefined || (row.photo_consent || '').trim().toUpperCase() === 'TRUE';
       const photo = !consent ? '' : (photoRaw && !photoRaw.includes('/') ? `assets/photos/${photoRaw}` : photoRaw);  // file name only -> assets/photos/
       const link  = row.personal_page?.trim() || row.link?.trim() || '';
       const category = (row.category || '').trim().toLowerCase() || 'other';
@@ -348,7 +349,7 @@ async function loadMembers(){
 
   // Head-count strip (computed from the data, after students who finished moved to Alumni)
   const count = cats => rows.filter(r => cats.includes(r.category)).length;
-  const T = k => ui[lang]?.[k] ?? ui.en?.[k] ?? k;
+  const T = k => ui[lang]?.[k] ?? ui.en?.[k] ?? '';
   const stats = [
     [rows.filter(r => r.category !== 'alumni').length, 'stat_members'],
     [count(['pi', 'postdoc', 'visit']), 'stat_researchers'],

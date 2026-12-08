@@ -591,7 +591,7 @@ async function fetchFile(path) {
   // Opened by double-click (file://): browsers block fetch(), so use data/generated/offline.js.
   if(location.protocol==='file:'){const t=window.OFFLINE_DATA?.[path];if(t==null) console.warn('Missing offline data for',path,'- run scripts/build-offline.py');return t??null}
   try {
-    const res = await fetch(path);
+    const res = await fetch(path, { cache: 'no-cache' });
     if(!res.ok) throw new Error(res.status);
     return await res.text();
   } catch(e) { console.warn(`Could not load ${path}:`, e.message); return null; }
