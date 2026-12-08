@@ -1,0 +1,2885 @@
+{
+ "source": {
+  "papers": "https://researchmap.jp/doanquangvan",
+  "conferences": "Google Scholar export (data/scholar.csv)"
+ },
+ "papers": [
+  {
+   "type": "journal",
+   "date": "2026-10-01",
+   "title": {
+    "en": "Assessing urban heat islands in Southeast Asia megacities: An integrated study of land use, climate change and heatwave occurrences",
+    "ja": "Assessing urban heat islands in Southeast Asia megacities: An integrated study of land use, climate change and heatwave occurrences"
+   },
+   "authors": {
+    "en": [
+     "Wan Shafrina Wan Mohd Jaafar",
+     "Nurul Asyiqin Abu Bakar",
+     "Maggie Chel Gee Ooi",
+     "Tran Anh Quan",
+     "Parwati Sofan",
+     "Trinah Wati",
+     "Thi Tuyet Nguyen",
+     "Natsumi Kawano",
+     "Thanh Nguyen-Xuan",
+     "Quang Van Doan",
+     "Gatot Nugroho",
+     "Ba Kien Truong",
+     "Lingbo Xue"
+    ],
+    "ja": [
+     "Wan Shafrina",
+     "Wan Mohd Jaafar",
+     "Nurul Asyiqin Abu Bakar",
+     "Maggie Chel Gee Ooi",
+     "Tran Anh Quan",
+     "Parwati Sofan",
+     "Trinah Wati",
+     "Thi Tuyet Nguyen",
+     "Natsumi Kawano",
+     "Thanh Nguyen-Xuan",
+     "Quang Van Doan",
+     "Gatot Nugroho",
+     "Ba Kien Truong",
+     "Lingbo Xue"
+    ]
+   },
+   "venue": {
+    "en": "APN Science Bulletin",
+    "ja": "APN Science Bulletin"
+   },
+   "volume": "16",
+   "number": "1",
+   "pages": "107",
+   "doi": "10.30852/sb.16.3191",
+   "url": "https://doi.org/10.30852/sb.16.3191",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2026-09-29",
+   "title": {
+    "en": "Future Building Energy Atlas of Sofia City",
+    "ja": "Future Building Energy Atlas of Sofia City"
+   },
+   "authors": {
+    "en": [
+     "Lidia Lazarova Vitanova",
+     "Darin Pavlov",
+     "Tereza K. Trendafilova",
+     "Ryota Karube",
+     "Koki Nakamura",
+     "Agata Zabuska",
+     "Quang-Van Doan",
+     "Dessislava Petrova-Antonova",
+     "Sylvia Ilieva"
+    ],
+    "ja": [
+     "Lidia Lazarova Vitanova",
+     "Darin Pavlov",
+     "Tereza K. Trendafilova",
+     "Ryota Karube",
+     "Koki Nakamura",
+     "Agata Zabuska",
+     "Quang-Van Doan",
+     "Dessislava Petrova-Antonova",
+     "Sylvia Ilieva"
+    ]
+   },
+   "venue": {
+    "en": "ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+    "ja": "ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences"
+   },
+   "volume": "XII-4/W2-2026",
+   "number": "",
+   "pages": "211–218",
+   "doi": "10.5194/isprs-annals-xii-4-w2-2026-211-2026",
+   "url": "https://doi.org/10.5194/isprs-annals-xii-4-w2-2026-211-2026",
+   "open_access": false
+  },
+  {
+   "type": "proceedings",
+   "date": "2026-09-28",
+   "title": {
+    "en": "AI-Based Framework for Urban Climate Downscaling: A Case Study of Sofia",
+    "ja": "AI-Based Framework for Urban Climate Downscaling: A Case Study of Sofia"
+   },
+   "authors": {
+    "en": [
+     "Koki Nakamura",
+     "Lidia Lazarova Vitanova",
+     "Quang-Van Doan",
+     "Dessislava Petrova-Antonova"
+    ],
+    "ja": [
+     "Koki Nakamura",
+     "Lidia Lazarova Vitanova",
+     "Quang-Van Doan",
+     "Dessislava Petrova-Antonova"
+    ]
+   },
+   "venue": {
+    "en": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+    "ja": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences"
+   },
+   "volume": "L-4/W2-2026",
+   "number": "",
+   "pages": "139–146",
+   "doi": "10.5194/isprs-archives-l-4-w2-2026-139-2026",
+   "url": "https://doi.org/10.5194/isprs-archives-l-4-w2-2026-139-2026",
+   "open_access": false
+  },
+  {
+   "type": "proceedings",
+   "date": "2026-09-28",
+   "title": {
+    "en": "Evaluating High-Resolution Geospatial Data for Urban Microclimate Simulations: A Comparative Study Using Official Local and Open Global Datasets in Sofia",
+    "ja": "Evaluating High-Resolution Geospatial Data for Urban Microclimate Simulations: A Comparative Study Using Official Local and Open Global Datasets in Sofia"
+   },
+   "authors": {
+    "en": [
+     "Lidia Lazarova Vitanova",
+     "Kunihiko Fujiwara",
+     "Ryota Karube",
+     "Evgeny Shirinyan",
+     "Yasuhiko Azegami",
+     "Quang-Van Doan",
+     "Hiroyuki Kusaka",
+     "Dessislava Petrova-Antonova",
+     "Sylvia Ilieva"
+    ],
+    "ja": [
+     "Lidia Lazarova Vitanova",
+     "Kunihiko Fujiwara",
+     "Ryota Karube",
+     "Evgeny Shirinyan",
+     "Yasuhiko Azegami",
+     "Quang-Van Doan",
+     "Hiroyuki Kusaka",
+     "Dessislava Petrova-Antonova",
+     "Sylvia Ilieva"
+    ]
+   },
+   "venue": {
+    "en": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+    "ja": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences"
+   },
+   "volume": "L-4/W2-2026",
+   "number": "",
+   "pages": "245–252",
+   "doi": "10.5194/isprs-archives-l-4-w2-2026-245-2026",
+   "url": "https://doi.org/10.5194/isprs-archives-l-4-w2-2026-245-2026",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2026-05-07",
+   "title": {
+    "en": "More than just emissions: urbanisation scenarios as a significant source of climate projection uncertainty",
+    "ja": "More than just emissions: urbanisation scenarios as a significant source of climate projection uncertainty"
+   },
+   "authors": {
+    "en": [
+     "Lidia Lazarova Vitanova",
+     "Thanh-Hung Nguyen",
+     "Nguyen-Xuan Thanh",
+     "Do Ngoc Khanh",
+     "Quang-Van Doan"
+    ],
+    "ja": [
+     "Lidia Lazarova Vitanova",
+     "Thanh-Hung Nguyen",
+     "Nguyen-Xuan Thanh",
+     "Do Ngoc Khanh",
+     "Quang-Van Doan"
+    ]
+   },
+   "venue": {
+    "en": "Theoretical and Applied Climatology",
+    "ja": "Theoretical and Applied Climatology"
+   },
+   "volume": "157",
+   "number": "6",
+   "pages": "",
+   "doi": "10.1007/s00704-026-06230-x",
+   "url": "https://doi.org/10.1007/s00704-026-06230-x",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2026-05-06",
+   "title": {
+    "en": "Fusing urban informatics and weather modelling in digital twins for city-scale heat-health mapping",
+    "ja": "Fusing urban informatics and weather modelling in digital twins for city-scale heat-health mapping"
+   },
+   "authors": {
+    "en": [
+     "L. L. Vitanova",
+     "D. Petrova-Antonova",
+     "E. Shirinyan",
+     "D. N. Khanh",
+     "T. K. Trendafilova",
+     "S. Subasinghe",
+     "A. Khan",
+     "Q. V. Doan"
+    ],
+    "ja": [
+     "L. L. Vitanova",
+     "D. Petrova-Antonova",
+     "E. Shirinyan",
+     "D. N. Khanh",
+     "T. K. Trendafilova",
+     "S. Subasinghe",
+     "A. Khan",
+     "Q. V. Doan"
+    ]
+   },
+   "venue": {
+    "en": "Computational Urban Science",
+    "ja": "Computational Urban Science"
+   },
+   "volume": "6",
+   "number": "1",
+   "pages": "",
+   "doi": "10.1007/s43762-026-00268-3",
+   "url": "https://doi.org/10.1007/s43762-026-00268-3",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2025-12",
+   "title": {
+    "en": "Regional Patterns of Winter Temperature Anomalies in Japan and Their Teleconnection Drivers",
+    "ja": "日本における冬季気温変動の地域性を規定するテレコネクション"
+   },
+   "authors": {
+    "en": [
+     "Reina SAKAMOTO",
+     "Quang-Van DOAN",
+     "Tomoshige INOUE",
+     "Hiroaki UEDA"
+    ],
+    "ja": [
+     "坂本玲奈",
+     "ドアン グアン ヴァン",
+     "井上知栄",
+     "植田宏昭"
+    ]
+   },
+   "venue": {
+    "en": "Geographical Review of Japan Series A",
+    "ja": "地理学評論"
+   },
+   "volume": "98",
+   "number": "",
+   "pages": "378–393",
+   "doi": "",
+   "url": "",
+   "open_access": false
+  },
+  {
+   "type": "chapter",
+   "date": "2025-10-19",
+   "title": {
+    "en": "A New Railway-Driven Urban Expansion: A Numerical Study of Thermal Conditions in Neighborhood Environments",
+    "ja": "A New Railway-Driven Urban Expansion: A Numerical Study of Thermal Conditions in Neighborhood Environments"
+   },
+   "authors": {
+    "en": [
+     "Lidia L. Vitanova",
+     "Shinji Yamamura",
+     "Hiroyuki Kusaka",
+     "Quang-Van Doan"
+    ],
+    "ja": [
+     "Lidia L. Vitanova",
+     "Shinji Yamamura",
+     "Hiroyuki Kusaka",
+     "Quang-Van Doan"
+    ]
+   },
+   "venue": {
+    "en": "Environmental Science and Engineering",
+    "ja": "Environmental Science and Engineering"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "199–212",
+   "doi": "10.1007/978-981-96-6657-7_16",
+   "url": "https://doi.org/10.1007/978-981-96-6657-7_16",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2025-09-29",
+   "title": {
+    "en": "A district-level ensemble model to enhance dengue prediction and control for the Mekong Delta Region of Vietnam",
+    "ja": "A district-level ensemble model to enhance dengue prediction and control for the Mekong Delta Region of Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Wala Draidi Areed",
+     "Thi Thanh Thao Nguyen",
+     "Kien Quoc Do",
+     "Thinh Nguyen",
+     "Vinh Bui",
+     "Elisabeth Nelson",
+     "Joshua L. Warren",
+     "Quang-Van Doan",
+     "Nam Vu Sinh",
+     "Nicholas John Osborne",
+     "Russell Richards",
+     "Nu Quy Linh Tran",
+     "Hong Le",
+     "Tuan Pham",
+     "Trinh Manh Hung",
+     "Son Nghiem",
+     "Hai Phung",
+     "Cordia Chu",
+     "Robert Dubrow",
+     "Daniel M. Weinberger",
+     "Dung Phung"
+    ],
+    "ja": [
+     "Wala Draidi Areed",
+     "Thi Thanh Thao Nguyen",
+     "Kien Quoc Do",
+     "Thinh Nguyen",
+     "Vinh Bui",
+     "Elisabeth Nelson",
+     "Joshua L. Warren",
+     "Quang-Van Doan",
+     "Nam Vu Sinh",
+     "Nicholas John Osborne",
+     "Russell Richards",
+     "Nu Quy Linh Tran",
+     "Hong Le",
+     "Tuan Pham",
+     "Trinh Manh Hung",
+     "Son Nghiem",
+     "Hai Phung",
+     "Cordia Chu",
+     "Robert Dubrow",
+     "Daniel M. Weinberger",
+     "Dung Phung"
+    ]
+   },
+   "venue": {
+    "en": "PLOS Neglected Tropical Diseases",
+    "ja": "PLOS Neglected Tropical Diseases"
+   },
+   "volume": "19",
+   "number": "9",
+   "pages": "e0013571",
+   "doi": "10.1371/journal.pntd.0013571",
+   "url": "https://doi.org/10.1371/journal.pntd.0013571",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2025-06",
+   "title": {
+    "en": "Quantifying outdoor heat stress potential due to city-wide installation of rooftop photovoltaic solar panels",
+    "ja": "Quantifying outdoor heat stress potential due to city-wide installation of rooftop photovoltaic solar panels"
+   },
+   "authors": {
+    "en": [
+     "Samiran Khorat",
+     "Rupali Khatun",
+     "Debashish Das",
+     "Asfa Siddiqui",
+     "Ansar Khan",
+     "Nilabhra Mondal",
+     "Sk Mohammad Aziz",
+     "Prashant Anand",
+     "Quang Van Doan",
+     "Dev Niyogi",
+     "Mattheos Santamouris"
+    ],
+    "ja": [
+     "Samiran Khora",
+     "Rupali Khatun",
+     "Debashish Das",
+     "Asfa Siddiqui",
+     "Ansar Khan",
+     "Nilabhra Mondal",
+     "Sk Mohammad Aziz",
+     "Prashant Anand",
+     "Quang Van Doan",
+     "Dev Niyogi",
+     "Mattheos Santamouris"
+    ]
+   },
+   "venue": {
+    "en": "Energy and Buildings",
+    "ja": "Energy and Buildings"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "115996",
+   "doi": "10.1016/j.enbuild.2025.115996",
+   "url": "https://doi.org/10.1016/j.enbuild.2025.115996",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2025-06",
+   "title": {
+    "en": "Advancing Subseasonal Extreme Rainfall Forecasting in Vietnam Using Machine Learning",
+    "ja": "Advancing Subseasonal Extreme Rainfall Forecasting in Vietnam Using Machine Learning"
+   },
+   "authors": {
+    "en": [
+     "Thanh Cong",
+     "Thi-Hương-Giang Ha",
+     "Gia-Linh Vu",
+     "Huong-Nam Bui",
+     "Nguyen-Quynh-Hoa Dao",
+     "Mai-Huong Le",
+     "Cong-Minh Dinh",
+     "Minh-Phu Cong",
+     "Quang-Van Doan"
+    ],
+    "ja": [
+     "Thanh Cong",
+     "Thi-Hương-Giang Ha",
+     "Gia-Linh Vu",
+     "Huong-Nam Bui",
+     "Nguyen-Quynh-Hoa Dao",
+     "Mai-Huong Le",
+     "Cong-Minh Dinh",
+     "Minh-Phu Cong",
+     "Quang-Van Doan"
+    ]
+   },
+   "venue": {
+    "en": "SOLA",
+    "ja": "SOLA"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.2151/sola.2025-034",
+   "url": "https://doi.org/10.2151/sola.2025-034",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2025-05-27",
+   "title": {
+    "en": "Bridging climate science, policy, and communities: collaborative pathways for climate resilience in the Indo-Pacific",
+    "ja": "Bridging climate science, policy, and communities: collaborative pathways for climate resilience in the Indo-Pacific"
+   },
+   "authors": {
+    "en": [
+     "Aditi Modi",
+     "Mathew Koll Roxy",
+     "Shipra Jain",
+     "Chi Huyen Truong",
+     "Quang-Van Doan",
+     "Christopher Jack",
+     "Svetlana Jevrejeva",
+     "Arvind Singh",
+     "Chirag Dhara",
+     "Sahana Ghosh"
+    ],
+    "ja": [
+     "Aditi Modi",
+     "Mathew Koll Roxy",
+     "Shipra Jain",
+     "Chi Huyen Truong",
+     "Quang-Van Doan",
+     "Christopher Jack",
+     "Svetlana Jevrejeva",
+     "Arvind Singh",
+     "Chirag Dhara",
+     "Sahana Ghosh"
+    ]
+   },
+   "venue": {
+    "en": "Frontiers in Climate",
+    "ja": "Frontiers in Climate"
+   },
+   "volume": "7",
+   "number": "",
+   "pages": "",
+   "doi": "10.3389/fclim.2025.1538123",
+   "url": "https://doi.org/10.3389/fclim.2025.1538123",
+   "open_access": true
+  },
+  {
+   "type": "proceedings",
+   "date": "2025-05-01",
+   "title": {
+    "en": "Landslide susceptibility mapping in tropical cyclone-affected areas of Central Vietnam using bivariate statistical models",
+    "ja": "Landslide susceptibility mapping in tropical cyclone-affected areas of Central Vietnam using bivariate statistical models"
+   },
+   "authors": {
+    "en": [
+     "Tran Anh Tuan",
+     "Tran Thi Tam",
+     "Pham Viet Hong",
+     "Nguyen Thi Anh Nguyet",
+     "Quang-Van Doan"
+    ],
+    "ja": [
+     "Tran Anh Tuan",
+     "Tran Thi Tam",
+     "Pham Viet Hong",
+     "Nguyen Thi Anh Nguye",
+     "Quang-Van Doan"
+    ]
+   },
+   "venue": {
+    "en": "IOP Conference Series: Earth and Environmental Science",
+    "ja": "IOP Conference Series: Earth and Environmental Science"
+   },
+   "volume": "1501",
+   "number": "1",
+   "pages": "012008",
+   "doi": "10.1088/1755-1315/1501/1/012008",
+   "url": "https://doi.org/10.1088/1755-1315/1501/1/012008",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2025-04-03",
+   "title": {
+    "en": "Evaluating the seasonal impact of urbanisation on surface air temperature in Beijing over three decades: 1990s, 2010s, and 2030s",
+    "ja": "Evaluating the seasonal impact of urbanisation on surface air temperature in Beijing over three decades: 1990s, 2010s, and 2030s"
+   },
+   "authors": {
+    "en": [
+     "Lidia Lazarova Vitanova",
+     "Hiroyuki Kusaka",
+     "Quang-Van Doan",
+     "Fei Chen",
+     "Dessislava Petrova-Antonova",
+     "Shyamantha Subasinghe"
+    ],
+    "ja": [
+     "Lidia Lazarova Vitanova",
+     "Hiroyuki Kusaka",
+     "Quang-Van Doan",
+     "Fei Chen",
+     "Dessislava Petrova-Antonova",
+     "Shyamantha Subasinghe"
+    ]
+   },
+   "venue": {
+    "en": "Environmental Research Communications",
+    "ja": "Environmental Research Communications"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1088/2515-7620/adc908",
+   "url": "https://doi.org/10.1088/2515-7620/adc908",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2025-02-14",
+   "title": {
+    "en": "Advancing adoptability and sustainability of digital prediction tools for climate-sensitive infectious disease prevention and control",
+    "ja": "Advancing adoptability and sustainability of digital prediction tools for climate-sensitive infectious disease prevention and control"
+   },
+   "authors": {
+    "en": [
+     "Dung Phung",
+     "Felipe J. Colón-González",
+     "Daniel M. Weinberger",
+     "Vinh Bui",
+     "Son Nghiem",
+     "Cordia Chu",
+     "Hai Phung",
+     "Nam Sinh Vu",
+     "Quang-Van Doan",
+     "Masahiro Hashizume",
+     "Colleen L. Lau",
+     "Simon Reid",
+     "Lan Trong Phan",
+     "Duong Nhu Tran",
+     "Cong Tuan Pham",
+     "Kien Quoc Do",
+     "Robert Dubrow"
+    ],
+    "ja": [
+     "Dung Phung",
+     "Felipe J. Colón-González",
+     "Daniel M. Weinberger",
+     "Vinh Bui",
+     "Son Nghiem",
+     "Cordia Chu",
+     "Hai Phung",
+     "Nam Sinh Vu",
+     "Quang-Van Doan",
+     "Masahiro Hashizume",
+     "Colleen L. Lau",
+     "Simon Reid",
+     "Lan Trong Phan",
+     "Duong Nhu Tran",
+     "Cong Tuan Pham",
+     "Kien Quoc Do",
+     "Robert Dubrow"
+    ]
+   },
+   "venue": {
+    "en": "Nature Communications",
+    "ja": "Nature Communications"
+   },
+   "volume": "16",
+   "number": "1",
+   "pages": "",
+   "doi": "10.1038/s41467-025-56826-6",
+   "url": "https://doi.org/10.1038/s41467-025-56826-6",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2025-02",
+   "title": {
+    "en": "Land-surface-physics-based downscaling versus conventional dynamical downscaling for high-resolution urban climate change information: The case study of two cities",
+    "ja": "Land-surface-physics-based downscaling versus conventional dynamical downscaling for high-resolution urban climate change information: The case study of two cities"
+   },
+   "authors": {
+    "en": [
+     "Lingbo Xue",
+     "Quang-Van Doan",
+     "Hiroyuki Kusaka",
+     "Cenlin He",
+     "Fei Chen"
+    ],
+    "ja": [
+     "Lingbo Xue",
+     "Quang-Van Doan",
+     "Hiroyuki Kusaka",
+     "Cenlin He",
+     "Fei Chen"
+    ]
+   },
+   "venue": {
+    "en": "Urban Climate",
+    "ja": "Urban Climate"
+   },
+   "volume": "59",
+   "number": "",
+   "pages": "102228",
+   "doi": "10.1016/j.uclim.2024.102228",
+   "url": "https://doi.org/10.1016/j.uclim.2024.102228",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2024-11",
+   "title": {
+    "en": "An application of cluster analysis in investigating characteristics of the South and Southeast Asian monsoon onset in ENSO years",
+    "ja": "An application of cluster analysis in investigating characteristics of the South and Southeast Asian monsoon onset in ENSO years"
+   },
+   "authors": {
+    "en": [
+     "Tuan Bui-Minh",
+     "Kim-Cuong Nguyen",
+     "Doan-Quang Van",
+     "Tan Phan-Van",
+     "Thanh Cong",
+     "Ngoc Trinh-Minh"
+    ],
+    "ja": [
+     "Tuan Bui-Minh",
+     "Kim-Cuong Nguyen",
+     "Quang-Van Doan",
+     "Tan Phan-Van",
+     "Thanh Cong",
+     "Ngoc Trinh-Minh"
+    ]
+   },
+   "venue": {
+    "en": "SOLA",
+    "ja": "SOLA"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.2151/sola.2024-051",
+   "url": "https://doi.org/10.2151/sola.2024-051",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2024-11",
+   "title": {
+    "en": "Towards better understanding the urban environment and its interactions with regional climate change - The WCRP CORDEX Flagship Pilot Study URB-RCC",
+    "ja": "Towards better understanding the urban environment and its interactions with regional climate change - The WCRP CORDEX Flagship Pilot Study URB-RCC"
+   },
+   "authors": {
+    "en": [
+     "Gaby S. Langendijk",
+     "Tomas Halenka",
+     "Peter Hoffmann",
+     "Marianna Adinolfi",
+     "Aitor Aldama Campino",
+     "Olivier Asselin",
+     "Sophie Bastin",
+     "Benjamin Bechtel",
+     "Michal Belda",
+     "Angelina Bushenkova",
+     "Angelo Campanale",
+     "Kwok Pan Chun",
+     "Katiana Constantinidou",
+     "Erika Coppola",
+     "Matthias Demuzere",
+     "Quang-Van Doan",
+     "Jason Evans",
+     "Hendrik Feldmann",
+     "Jesus Fernandez",
+     "Lluís Fita",
+     "Panos Hadjinicolaou",
+     "Rafiq Hamdi",
+     "Marie Hundhausen",
+     "David Grawe",
+     "Frederico Johannsen",
+     "Josipa Milovac",
+     "Eleni Katragkou",
+     "Nour El Islam Kerroumi",
+     "Sven Kotlarski",
+     "Benjamin Le Roy",
+     "Aude Lemonsu",
+     "Christopher Lennard",
+     "Mathew Lipson",
+     "Shailendra Mandal",
+     "Luís E. Muñoz Pabón",
+     "Vassileios Pavlidis",
+     "Joni-Pekka Pietikäinen",
+     "Mario Raffa",
+     "Eloisa Raluy-López",
+     "Diana Rechid",
+     "Rui Ito",
+     "Jan-Peter Schulz",
+     "Pedro M.M. Soares",
+     "Yuya Takane",
+     "Claas Teichmann",
+     "Marcus Thatcher",
+     "Sara Top",
+     "Bert Van Schaeybroeck",
+     "Fuxing Wang",
+     "Jiacan Yuan"
+    ],
+    "ja": [
+     "Gaby S. Langendijk",
+     "Tomas Halenka",
+     "Peter Hoffmann",
+     "Marianna Adinolfi",
+     "Aitor Aldama Campino",
+     "Olivier Asselin",
+     "Sophie Bastin",
+     "Benjamin Bechtel",
+     "Michal Belda",
+     "Angelina Bushenkova",
+     "Angelo Campanale",
+     "Kwok Pan Chun",
+     "Katiana Constantinidou",
+     "Erika Coppola",
+     "Matthias Demuzere",
+     "Quang-Van Doan",
+     "Jason Evans",
+     "Hendrik Feldmann",
+     "Jesus Fernandez",
+     "Lluís Fita",
+     "Panos Hadjinicolaou",
+     "Rafiq Hamdi",
+     "Marie Hundhausen",
+     "David Grawe",
+     "Frederico Johannsen",
+     "Josipa Milovac",
+     "Eleni Katragkou",
+     "Nour El Islam Kerroumi",
+     "Sven Kotlarski",
+     "Benjamin Le Roy",
+     "Aude Lemonsu",
+     "Christopher Lennard",
+     "Mathew Lipson",
+     "Shailendra Mandal",
+     "Luís E. Muñoz Pabón",
+     "Vassileios Pavlidis",
+     "Joni-Pekka Pietikäinen",
+     "Mario Raffa",
+     "Eloisa Raluy-López",
+     "Diana Rechid",
+     "Rui Ito",
+     "Jan-Peter Schulz",
+     "Pedro M.M. Soares",
+     "Yuya Takane",
+     "Claas Teichmann",
+     "Marcus Thatcher",
+     "Sara Top",
+     "Bert Van Schaeybroeck",
+     "Fuxing Wang",
+     "Jiacan Yuan"
+    ]
+   },
+   "venue": {
+    "en": "Urban Climate",
+    "ja": "Urban Climate"
+   },
+   "volume": "58",
+   "number": "",
+   "pages": "102165",
+   "doi": "10.1016/j.uclim.2024.102165",
+   "url": "https://doi.org/10.1016/j.uclim.2024.102165",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2024-08-27",
+   "title": {
+    "en": "Determining the onset of summer rainfall over Vietnam using self-organizing maps",
+    "ja": "Determining the onset of summer rainfall over Vietnam using self-organizing maps"
+   },
+   "authors": {
+    "en": [
+     "Tuan Bui-Minh",
+     "Quang-Van Doan",
+     "Kim-Cuong Nguyen",
+     "Tan Phan-Van",
+     "Long Trinh-Tuan",
+     "Thanh Cong",
+     "Ngoc Trinh-Minh"
+    ],
+    "ja": [
+     "Tuan Bui-Minh",
+     "Quang-Van Doan",
+     "Kim-Cuong Nguyen",
+     "Tan Phan-Van",
+     "Long Trinh-Tuan",
+     "Thanh Cong",
+     "Ngoc Trinh-Minh"
+    ]
+   },
+   "venue": {
+    "en": "Climate Dynamics",
+    "ja": "Climate Dynamics"
+   },
+   "volume": "62",
+   "number": "9",
+   "pages": "9189–9206",
+   "doi": "10.1007/s00382-024-07385-x",
+   "url": "https://doi.org/10.1007/s00382-024-07385-x",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2024-07-03",
+   "title": {
+    "en": "Insights Into Urban Heat Island and Heat Waves Synergies Revealed by a Land‐Surface‐Physics‐Based Downscaling Method",
+    "ja": "Insights Into Urban Heat Island and Heat Waves Synergies Revealed by a Land‐Surface‐Physics‐Based Downscaling Method"
+   },
+   "authors": {
+    "en": [
+     "Lingbo Xue",
+     "Quang‐Van Doan",
+     "Hiroyuki Kusaka",
+     "Cenlin He",
+     "Fei Chen"
+    ],
+    "ja": [
+     "Lingbo Xue",
+     "Quang‐Van Doan",
+     "Hiroyuki Kusaka",
+     "Cenlin He",
+     "Fei Chen"
+    ]
+   },
+   "venue": {
+    "en": "Journal of Geophysical Research: Atmospheres",
+    "ja": "Journal of Geophysical Research: Atmospheres"
+   },
+   "volume": "129",
+   "number": "13",
+   "pages": "",
+   "doi": "10.1029/2023jd040531",
+   "url": "https://doi.org/10.1029/2023jd040531",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2024-07",
+   "title": {
+    "en": "The potential of agricultural and livestock wastes as a source of biogas in Vietnam: Energetic, economic and environmental evaluation",
+    "ja": "The potential of agricultural and livestock wastes as a source of biogas in Vietnam: Energetic, economic and environmental evaluation"
+   },
+   "authors": {
+    "en": [
+     "Thanh Hung Nguyen",
+     "Quang-Van Doan",
+     "Ansar Khan",
+     "Ahmed Derdouri",
+     "Prashant Anand",
+     "Dev Niyogi"
+    ],
+    "ja": [
+     "Thanh Hung Nguyen",
+     "Quang-Van Doan",
+     "Ansar Khan",
+     "Ahmed Derdouri",
+     "Prashant Anand",
+     "Dev Niyogi"
+    ]
+   },
+   "venue": {
+    "en": "Renewable and Sustainable Energy Reviews",
+    "ja": "Renewable and Sustainable Energy Reviews"
+   },
+   "volume": "199",
+   "number": "",
+   "pages": "114440",
+   "doi": "10.1016/j.rser.2024.114440",
+   "url": "https://doi.org/10.1016/j.rser.2024.114440",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2024-06-02",
+   "title": {
+    "en": "Organized precipitation and associated large‐scale circulation patterns over the Kingdom of Saudi Arabia",
+    "ja": "Organized precipitation and associated large‐scale circulation patterns over the Kingdom of Saudi Arabia"
+   },
+   "authors": {
+    "en": [
+     "Thang M. Luong",
+     "Hari P. Dasari",
+     "Quang‐Van Doan",
+     "Abdulilah K. Alduwais",
+     "Ibrahim Hoteit"
+    ],
+    "ja": [
+     "Thang M. Luong",
+     "Hari P. Dasari",
+     "Quang‐Van Doan",
+     "Abdulilah K. Alduwais",
+     "Ibrahim Hotei"
+    ]
+   },
+   "venue": {
+    "en": "International Journal of Climatology",
+    "ja": "International Journal of Climatology"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1002/joc.8524",
+   "url": "https://doi.org/10.1002/joc.8524",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2024-02-22",
+   "title": {
+    "en": "Influence of foehn winds of Truong Son Mountains on the high temperatures observed in North-Central Vietnam during May 31-June 5, 2017",
+    "ja": "Influence of foehn winds of Truong Son Mountains on the high temperatures observed in North-Central Vietnam during May 31-June 5, 2017"
+   },
+   "authors": {
+    "en": [
+     "Hiroyuki Kusaka",
+     "Yuma Imai",
+     "Hiroki Kobayashi",
+     "Quang-Van Doan",
+     "Thanh Ngo-Duc"
+    ],
+    "ja": [
+     "Hiroyuki Kusaka",
+     "Yuma Imai",
+     "Hiroki Kobayashi",
+     "Quang-Van Doan",
+     "Thanh Ngo-Duc"
+    ]
+   },
+   "venue": {
+    "en": "Journal of Applied Meteorology and Climatology",
+    "ja": "Journal of Applied Meteorology and Climatology"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1175/jamc-d-23-0010.1",
+   "url": "https://doi.org/10.1175/jamc-d-23-0010.1",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2023-11",
+   "title": {
+    "en": "Land surface physics-based downscaling approach for agricultural meteorological prediction: Applicability for tropical-monsoon region, the Red River Delta, Vietnam",
+    "ja": "Land surface physics-based downscaling approach for agricultural meteorological prediction: Applicability for tropical-monsoon region, the Red River Delta, Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Mau Nguyen-Dang",
+     "Quang-Van Doan",
+     "Duong-Trịnh Hoang",
+     "Thanh-Hung Nguyen",
+     "Do Ngoc Khanh",
+     "Duong Cao Phan",
+     "Tam Tran-Thi",
+     "Hieu-Nguyen Van",
+     "Tuan Bui-Minh"
+    ],
+    "ja": [
+     "Mau Nguyen-Dang",
+     "Quang-Van Doan",
+     "Duong-Trịnh Hoang",
+     "Thanh-Hung Nguyen",
+     "Do Ngoc Khanh",
+     "Duong Cao Phan",
+     "Tam Tran-Thi",
+     "Hieu-Nguyen Van",
+     "Tuan Bui-Minh"
+    ]
+   },
+   "venue": {
+    "en": "SOLA",
+    "ja": "SOLA"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.2151/sola.2023-039",
+   "url": "https://doi.org/10.2151/sola.2023-039",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2023-11",
+   "title": {
+    "en": "Climate change and human health in Vietnam: a systematic review and additional analyses on current impacts, future risk, and adaptation",
+    "ja": "Climate change and human health in Vietnam: a systematic review and additional analyses on current impacts, future risk, and adaptation"
+   },
+   "authors": {
+    "en": [
+     "Nu Quy Linh Tran",
+     "Huynh Thi Cam Hong Le",
+     "Cong Tuan Pham",
+     "Xuan Huong Nguyen",
+     "Ngoc Dang Tran",
+     "Tuyet-Hanh Thi Tran",
+     "Son Nghiem",
+     "Thi Mai Ly Luong",
+     "Vinh Bui",
+     "Thong Nguyen-Huy",
+     "Van Quang Doan",
+     "Kim Anh Dang",
+     "Thi Hoai Thuong Do",
+     "Hieu Kim Thi Ngo",
+     "Truong Vien Nguyen",
+     "Ngoc Huy Nguyen",
+     "Manh Cuong Do",
+     "Tuan Nghia Ton",
+     "Thi Anh Thu Dang",
+     "Kien Nguyen",
+     "Xuan Bach Tran",
+     "Phong Thai",
+     "Dung Phung"
+    ],
+    "ja": [
+     "Nu Quy Linh Tran",
+     "Huynh Thi Cam Hong Le",
+     "Cong Tuan Pham",
+     "Xuan Huong Nguyen",
+     "Ngoc Dang Tran",
+     "Tuyet-Hanh Thi Tran",
+     "Son Nghiem",
+     "Thi Mai Ly Luong",
+     "Vinh Bui",
+     "Thong Nguyen-Huy",
+     "Van Quang Doan",
+     "Kim Anh Dang",
+     "Thi Hoai Thuong Do",
+     "Hieu Kim Thi Ngo",
+     "Truong Vien Nguyen",
+     "Ngoc Huy Nguyen",
+     "Manh Cuong Do",
+     "Tuan Nghia Ton",
+     "Thi Anh Thu Dang",
+     "Kien Nguyen",
+     "Xuan Bach Tran",
+     "Phong Thai",
+     "Dung Phung"
+    ]
+   },
+   "venue": {
+    "en": "The Lancet Regional Health - Western Pacific",
+    "ja": "The Lancet Regional Health - Western Pacific"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "100943",
+   "doi": "10.1016/j.lanwpc.2023.100943",
+   "url": "https://doi.org/10.1016/j.lanwpc.2023.100943",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2023-10",
+   "title": {
+    "en": "The effects of diurnal temperature range on mortality and emergency department presentations in Victoria state of Australia: A time-series analysis",
+    "ja": "The effects of diurnal temperature range on mortality and emergency department presentations in Victoria state of Australia: A time-series analysis"
+   },
+   "authors": {
+    "en": [
+     "Patrick Amoatey",
+     "Nicholas J. Osborne",
+     "Darsy Darssan",
+     "Zhiwei Xu",
+     "Quang-Van Doan",
+     "Dung Phung"
+    ],
+    "ja": [
+     "Patrick Amoatey",
+     "Nicholas J. Osborne",
+     "Darsy Darssan",
+     "Zhiwei Xu",
+     "Quang-Van Doan",
+     "Dung Phung"
+    ]
+   },
+   "venue": {
+    "en": "Environmental Research",
+    "ja": "Environmental Research"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "117397",
+   "doi": "10.1016/j.envres.2023.117397",
+   "url": "https://doi.org/10.1016/j.envres.2023.117397",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2023-08-04",
+   "title": {
+    "en": "Urban cooling potential and cost comparison of heat mitigation techniques for their impact on the lower atmosphere",
+    "ja": "Urban cooling potential and cost comparison of heat mitigation techniques for their impact on the lower atmosphere"
+   },
+   "authors": {
+    "en": [
+     "Ansar Khan",
+     "Laura Carlosena",
+     "Samiran Khorat",
+     "Rupali Khatun",
+     "Debashish Das",
+     "Quang-Van Doan",
+     "Rafiq Hamdi",
+     "Sk Mohammad Aziz",
+     "Hashem Akbari",
+     "Mattheos Santamouris",
+     "Dev Niyogi"
+    ],
+    "ja": [
+     "Ansar Khan",
+     "Laura Carlosena",
+     "Samiran Khora",
+     "Rupali Khatun",
+     "Debashish Das",
+     "Quang-Van Doan",
+     "Rafiq Hamdi",
+     "Sk Mohammad Aziz",
+     "Hashem Akbari",
+     "Mattheos Santamouris",
+     "Dev Niyogi"
+    ]
+   },
+   "venue": {
+    "en": "Computational Urban Science",
+    "ja": "Computational Urban Science"
+   },
+   "volume": "3",
+   "number": "1",
+   "pages": "",
+   "doi": "10.1007/s43762-023-00101-1",
+   "url": "https://doi.org/10.1007/s43762-023-00101-1",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2023-04-24",
+   "title": {
+    "en": "Structural <i>k</i>-means (S <i>k</i>-means) and clustering uncertainty evaluation framework (CUEF) for mining climate data",
+    "ja": "Structural <i>k</i>-means (S <i>k</i>-means) and clustering uncertainty evaluation framework (CUEF) for mining climate data"
+   },
+   "authors": {
+    "en": [
+     "Quang-Van Doan",
+     "Toshiyuki Amagasa",
+     "Thanh-Ha Pham",
+     "Takuto Sato",
+     "Fei Chen",
+     "Hiroyuki Kusaka"
+    ],
+    "ja": [
+     "Quang-Van Doan",
+     "Toshiyuki Amagasa",
+     "Thanh-Ha Pham",
+     "Takuto Sato",
+     "Fei Chen",
+     "Hiroyuki Kusaka"
+    ]
+   },
+   "venue": {
+    "en": "Geoscientific Model Development",
+    "ja": "Geoscientific Model Development"
+   },
+   "volume": "16",
+   "number": "8",
+   "pages": "2215–2233",
+   "doi": "10.5194/gmd-16-2215-2023",
+   "url": "https://doi.org/10.5194/gmd-16-2215-2023",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2023-04",
+   "title": {
+    "en": "Source apportionment of PM2.5 and the impact of future PM2.5 changes on human health in the monsoon-influenced humid subtropical climate",
+    "ja": "Source apportionment of PM2.5 and the impact of future PM2.5 changes on human health in the monsoon-influenced humid subtropical climate"
+   },
+   "authors": {
+    "en": [
+     "Thanh Hung Nguyen",
+     "Tatsuya Nagashima",
+     "Quang-Van Doan",
+     "Ansar Khan",
+     "Dev Niyogi"
+    ],
+    "ja": [
+     "Thanh Hung Nguyen",
+     "Tatsuya Nagashima",
+     "Quang-Van Doan",
+     "Ansar Khan",
+     "Dev Niyogi"
+    ]
+   },
+   "venue": {
+    "en": "Atmospheric Pollution Research",
+    "ja": "Atmospheric Pollution Research"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "101777",
+   "doi": "10.1016/j.apr.2023.101777",
+   "url": "https://doi.org/10.1016/j.apr.2023.101777",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2023-03-11",
+   "title": {
+    "en": "Orographic Effect and the Opposite Trend of Rainfall in Central Vietnam",
+    "ja": "Orographic Effect and the Opposite Trend of Rainfall in Central Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Thang Nguyen Van",
+     "Mau Nguyen Dang",
+     "Van Doan Quang",
+     "Tuan Bui Minh",
+     "Khiem Mai Van",
+     "Kham Duong Van",
+     "Thuy Tran Thanh",
+     "Duong Trinh Hoang",
+     "Tam Tran Thi",
+     "Quyen Nguyen Huu",
+     "Thai Luong Xuan",
+     "Hien Tran Duy"
+    ],
+    "ja": [
+     "Thang Nguyen Van",
+     "Mau Nguyen Dang",
+     "Van Doan Quang",
+     "Tuan Bui Minh",
+     "Khiem Mai Van",
+     "Kham Duong Van",
+     "Thuy Tran Thanh",
+     "Duong Trinh Hoang",
+     "Tam Tran Thi",
+     "Quyen Nguyen Huu",
+     "Thai Luong Xuan",
+     "Hien Tran Duy"
+    ]
+   },
+   "venue": {
+    "en": "Advances in Meteorology",
+    "ja": "Advances in Meteorology"
+   },
+   "volume": "2023",
+   "number": "",
+   "pages": "1–12",
+   "doi": "10.1155/2023/7256634",
+   "url": "https://doi.org/10.1155/2023/7256634",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2023-03-03",
+   "title": {
+    "en": "Quantifying the impacts of high‐resolution urban information on the urban thermal environment",
+    "ja": "Quantifying the impacts of high‐resolution urban information on the urban thermal environment"
+   },
+   "authors": {
+    "en": [
+     "Jie Wang",
+     "Shiguang Miao",
+     "Quang‐Van Doan",
+     "Fei Chen",
+     "Ronnie Abolafia‐Rosenzweig",
+     "Long Yang",
+     "Guwei Zhang",
+     "Yizhou Zhang",
+     "Jingjing Dou",
+     "Youpeng Xu"
+    ],
+    "ja": [
+     "Jie Wang",
+     "Shiguang Miao",
+     "Quang‐Van Doan",
+     "Fei Chen",
+     "Ronnie Abolafia‐Rosenzweig",
+     "Long Yang",
+     "Guwei Zhang",
+     "Yizhou Zhang",
+     "Jingjing Dou",
+     "Youpeng Xu"
+    ]
+   },
+   "venue": {
+    "en": "Journal of Geophysical Research: Atmospheres",
+    "ja": "Journal of Geophysical Research: Atmospheres"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1029/2022jd038048",
+   "url": "https://doi.org/10.1029/2022jd038048",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2023-02-27",
+   "title": {
+    "en": "An advection fog event response to future climate forcing in the 2030s–2080s: a case study for Shanghai",
+    "ja": "An advection fog event response to future climate forcing in the 2030s–2080s: a case study for Shanghai"
+   },
+   "authors": {
+    "en": [
+     "Ying Gu",
+     "Hiroyuki Kusaka",
+     "Quang-Van Doan"
+    ],
+    "ja": [
+     "Ying Gu",
+     "Hiroyuki Kusaka",
+     "Quang-Van Doan"
+    ]
+   },
+   "venue": {
+    "en": "Frontiers of Earth Science",
+    "ja": "Frontiers of Earth Science"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1007/s11707-022-1002-5",
+   "url": "https://doi.org/10.1007/s11707-022-1002-5",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2023-02-07",
+   "title": {
+    "en": "Exploring the meteorological impacts of surface and rooftop heat mitigation strategies over a tropical city",
+    "ja": "Exploring the meteorological impacts of surface and rooftop heat mitigation strategies over a tropical city"
+   },
+   "authors": {
+    "en": [
+     "Ansar Khan",
+     "Samiran Khorat",
+     "Quang‐Van Doan",
+     "Rupali Khatun",
+     "Debashish Das",
+     "Rafiq Hamdi",
+     "Laura Carlosena",
+     "Mattheos Santamouris",
+     "Matei Georgescu",
+     "Dev Niyogi"
+    ],
+    "ja": [
+     "Ansar Khan",
+     "Samiran Khora",
+     "Quang‐Van Doan",
+     "Rupali Khatun",
+     "Debashish Das",
+     "Rafiq Hamdi",
+     "Laura Carlosena",
+     "Mattheos Santamouris",
+     "Matei Georgescu",
+     "Dev Niyogi"
+    ]
+   },
+   "venue": {
+    "en": "Journal of Geophysical Research: Atmospheres",
+    "ja": "Journal of Geophysical Research: Atmospheres"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1029/2022jd038099",
+   "url": "https://doi.org/10.1029/2022jd038099",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2022-12-14",
+   "title": {
+    "en": "Tracking Urban Footprint on Extreme Precipitation in an African Megacity",
+    "ja": "Tracking Urban Footprint on Extreme Precipitation in an African Megacity"
+   },
+   "authors": {
+    "en": [
+     "Quang-Van Doan",
+     "Shun Kobayashi",
+     "Hiroyuki Kusaka",
+     "Fei Chen",
+     "Cenlin He",
+     "Dev Niyogi"
+    ],
+    "ja": [
+     "Quang-Van Doan",
+     "Shun Kobayashi",
+     "Hiroyuki Kusaka",
+     "Fei Chen",
+     "Cenlin He",
+     "Dev Niyogi"
+    ]
+   },
+   "venue": {
+    "en": "Journal of Applied Meteorology and Climatology",
+    "ja": "Journal of Applied Meteorology and Climatology"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1175/jamc-d-22-0048.1",
+   "url": "https://doi.org/10.1175/jamc-d-22-0048.1",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2022-12",
+   "title": {
+    "en": "Development of current and future high-resolution gridded emission inventory of anthropogenic air pollutants for urban air quality studies in Hanoi, Vietnam",
+    "ja": "Development of current and future high-resolution gridded emission inventory of anthropogenic air pollutants for urban air quality studies in Hanoi, Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Thanh Hung Nguyen",
+     "Ngo Tho Hung",
+     "Tatsuya Nagashima",
+     "Yun Fat Lam",
+     "Quang-Van Doan",
+     "Junichi Kurokawa",
+     "Satoru Chatani",
+     "Ahmed Derdouri",
+     "Penwadee Cheewaphongphan",
+     "Ansar Khan",
+     "Dev Niyogi"
+    ],
+    "ja": [
+     "Thanh Hung Nguyen",
+     "Ngo Tho Hung",
+     "Tatsuya Nagashima",
+     "Yun Fat Lam",
+     "Quang-Van Doan",
+     "Junichi Kurokawa",
+     "Satoru Chatani",
+     "Ahmed Derdouri",
+     "Penwadee Cheewaphongphan",
+     "Ansar Khan",
+     "Dev Niyogi"
+    ]
+   },
+   "venue": {
+    "en": "Urban Climate",
+    "ja": "Urban Climate"
+   },
+   "volume": "46",
+   "number": "",
+   "pages": "101334",
+   "doi": "10.1016/j.uclim.2022.101334",
+   "url": "https://doi.org/10.1016/j.uclim.2022.101334",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2022-10-21",
+   "title": {
+    "en": "Identifying a new normal in extreme precipitation at a city scale under warmer climate regimes: A case study of the Tokyo metropolitan area, Japan",
+    "ja": "Identifying a new normal in extreme precipitation at a city scale under warmer climate regimes: A case study of the Tokyo metropolitan area, Japan"
+   },
+   "authors": {
+    "en": [
+     "Quang‐Van Doan",
+     "Fei Chen",
+     "Hiroyuki Kusaka",
+     "Jie Wang",
+     "Mizuo Kajino",
+     "Tetsuya Takemi"
+    ],
+    "ja": [
+     "Quang‐Van Doan",
+     "Fei Chen",
+     "Hiroyuki Kusaka",
+     "Jie Wang",
+     "Mizuo Kajino",
+     "Tetsuya Takemi"
+    ]
+   },
+   "venue": {
+    "en": "Journal of Geophysical Research: Atmospheres",
+    "ja": "Journal of Geophysical Research: Atmospheres"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1029/2022jd036810",
+   "url": "https://doi.org/10.1029/2022jd036810",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2022-09-23",
+   "title": {
+    "en": "Causes for asymmetric warming of sub‐diurnal temperature responding to global warming",
+    "ja": "Causes for asymmetric warming of sub‐diurnal temperature responding to global warming"
+   },
+   "authors": {
+    "en": [
+     "Quang‐Van Doan",
+     "Fei Chen",
+     "Yuki Asano",
+     "Ying Gu",
+     "Akifumi Nishi",
+     "Hiroyuki Kusaka",
+     "Dev Niyogi"
+    ],
+    "ja": [
+     "Quang‐Van Doan",
+     "Fei Chen",
+     "Yuki Asano",
+     "Ying Gu",
+     "Akifumi Nishi",
+     "Hiroyuki Kusaka",
+     "Dev Niyogi"
+    ]
+   },
+   "venue": {
+    "en": "Geophysical Research Letters",
+    "ja": "Geophysical Research Letters"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1029/2022gl100029",
+   "url": "https://doi.org/10.1029/2022gl100029",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2022-08-03",
+   "title": {
+    "en": "Development of a wind power ramp forecasting system via meteorological pattern analysis",
+    "ja": "Development of a wind power ramp forecasting system via meteorological pattern analysis"
+   },
+   "authors": {
+    "en": [
+     "Maki Okada",
+     "Koji Yamaguchi",
+     "Ryo Kodama",
+     "Norimitsu Ogasawara",
+     "Hisashi Kato",
+     "Van Quang Doan",
+     "Noriko N. Ishizaki",
+     "Hiroyuki Kusaka"
+    ],
+    "ja": [
+     "Maki Okada",
+     "Koji Yamaguchi",
+     "Ryo Kodama",
+     "Norimitsu Ogasawara",
+     "Hisashi Kato",
+     "Van Quang Doan",
+     "Noriko N. Ishizaki",
+     "Hiroyuki Kusaka"
+    ]
+   },
+   "venue": {
+    "en": "Wind Energy",
+    "ja": "Wind Energy"
+   },
+   "volume": "25",
+   "number": "11",
+   "pages": "1900–1916",
+   "doi": "10.1002/we.2774",
+   "url": "https://doi.org/10.1002/we.2774",
+   "open_access": true
+  },
+  {
+   "type": "journal",
+   "date": "2022-05-30",
+   "title": {
+    "en": "The protective effect of green space on heat-related respiratory hospitalization among children under 5 years of age in Hanoi, Vietnam",
+    "ja": "The protective effect of green space on heat-related respiratory hospitalization among children under 5 years of age in Hanoi, Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Vien Truong Nguyen",
+     "Quang-Van Doan",
+     "Ngoc Nguyen Tran",
+     "Ly Thi Mai Luong",
+     "Pham Minh Chinh",
+     "Phong K. Thai",
+     "Dung Phung",
+     "Hong H. T. C. Le",
+     "Tran Ngoc Dang"
+    ],
+    "ja": [
+     "Vien Truong Nguyen",
+     "Quang-Van Doan",
+     "Ngoc Nguyen Tran",
+     "Ly Thi Mai Luong",
+     "Pham Minh Chinh",
+     "Phong K. Thai",
+     "Dung Phung",
+     "Hong H. T. C. Le",
+     "Tran Ngoc Dang"
+    ]
+   },
+   "venue": {
+    "en": "Environmental Science and Pollution Research",
+    "ja": "Environmental Science and Pollution Research"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1007/s11356-022-21064-6",
+   "url": "https://doi.org/10.1007/s11356-022-21064-6",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2022-04-26",
+   "title": {
+    "en": "Increased Risk of Extreme Precipitation over an Urban Agglomeration with Future Global Warming",
+    "ja": "Increased Risk of Extreme Precipitation over an Urban Agglomeration with Future Global Warming"
+   },
+   "authors": {
+    "en": [
+     "Quang‐Van Doan",
+     "Fei Chen",
+     "Hiroyuki Kusaka",
+     "Anurag Dipankar",
+     "Ansar Khan",
+     "Rafiq Hamdi",
+     "Matthias Roth",
+     "Dev Niyogi"
+    ],
+    "ja": [
+     "Quang‐Van Doan",
+     "Fei Chen",
+     "Hiroyuki Kusaka",
+     "Anurag Dipankar",
+     "Ansar Khan",
+     "Rafiq Hamdi",
+     "Matthias Roth",
+     "Dev Niyogi"
+    ]
+   },
+   "venue": {
+    "en": "Earth's Future",
+    "ja": "Earth's Future"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1029/2021ef002563",
+   "url": "https://doi.org/10.1029/2021ef002563",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2022-02",
+   "title": {
+    "en": "Offshore wind resource in the context of global climate change over a tropical area",
+    "ja": "Offshore wind resource in the context of global climate change over a tropical area"
+   },
+   "authors": {
+    "en": [
+     "Quang Vu Dinh",
+     "Quang-Van Doan",
+     "Thanh Ngo-Duc",
+     "Van Nguyen Dinh",
+     "Nguyen Dinh Duc"
+    ],
+    "ja": [
+     "Quang Vu Dinh",
+     "Quang-Van Doan",
+     "Thanh Ngo-Duc",
+     "Van Nguyen Dinh",
+     "Nguyen Dinh Duc"
+    ]
+   },
+   "venue": {
+    "en": "Applied Energy",
+    "ja": "Applied Energy"
+   },
+   "volume": "308",
+   "number": "",
+   "pages": "118369",
+   "doi": "10.1016/j.apenergy.2021.118369",
+   "url": "https://doi.org/10.1016/j.apenergy.2021.118369",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2022-01-19",
+   "title": {
+    "en": "Optically Modulated Passive Broadband Daytime Radiative Cooling Materials Can Cool Cities in Summer and Heat Cities in Winter",
+    "ja": "Optically Modulated Passive Broadband Daytime Radiative Cooling Materials Can Cool Cities in Summer and Heat Cities in Winter"
+   },
+   "authors": {
+    "en": [
+     "Ansar Khan",
+     "Laura Carlosena",
+     "Jie Feng",
+     "Samiran Khorat",
+     "Rupali Khatun",
+     "Quang-Van Doan",
+     "Mattheos Santamouris"
+    ],
+    "ja": [
+     "Ansar Khan",
+     "Laura Carlosena",
+     "Jie Feng",
+     "Samiran Khorat",
+     "Rupali Khatun",
+     "Quang-Van Doan",
+     "Mattheos Santamouris"
+    ]
+   },
+   "venue": {
+    "en": "Sustainability",
+    "ja": "Sustainability"
+   },
+   "volume": "14",
+   "number": "3",
+   "pages": "1110",
+   "doi": "10.3390/su14031110",
+   "url": "https://doi.org/10.3390/su14031110",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-11",
+   "title": {
+    "en": "On the Winter Overcooling Penalty of Super Cool Photonic Materials in Cities",
+    "ja": "On the Winter Overcooling Penalty of Super Cool Photonic Materials in Cities"
+   },
+   "authors": {
+    "en": [
+     "Ansar Khan",
+     "Laura Carlosena",
+     "Samiran Khorat",
+     "Rupali Khatund",
+     "Quang-Van Doan",
+     "Jie Feng",
+     "Mattheos Santamouris"
+    ],
+    "ja": [
+     "Ansar Khan",
+     "Laura Carlosena",
+     "Samiran Khorat",
+     "Rupali Khatund",
+     "Quang-Van Doan",
+     "Jie Feng",
+     "Mattheos Santamouris"
+    ]
+   },
+   "venue": {
+    "en": "Solar Energy Advances",
+    "ja": "Solar Energy Advances"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "100009",
+   "doi": "10.1016/j.seja.2021.100009",
+   "url": "https://doi.org/10.1016/j.seja.2021.100009",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-09-08",
+   "title": {
+    "en": "Intensified salinity intrusion in coastal aquifers due to groundwater overextraction: a case study in the Mekong Delta, Vietnam",
+    "ja": "Intensified salinity intrusion in coastal aquifers due to groundwater overextraction: a case study in the Mekong Delta, Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Dang An Tran",
+     "Maki Tsujimura",
+     "Hai V. Pham",
+     "Tam V. Nguyen",
+     "Loc Huu Ho",
+     "Phu Le Vo",
+     "Khai Quang Ha",
+     "Thanh Duc Dang",
+     "Doan Van Binh",
+     "Quang-Van Doan"
+    ],
+    "ja": [
+     "Dang An Tran",
+     "Maki Tsujimura",
+     "Hai V. Pham",
+     "Tam V. Nguyen",
+     "Loc Huu Ho",
+     "Phu Le Vo",
+     "Khai Quang Ha",
+     "Thanh Duc Dang",
+     "Doan Van Binh",
+     "Quang-Van Doan"
+    ]
+   },
+   "venue": {
+    "en": "Environmental Science and Pollution Research",
+    "ja": "Environmental Science and Pollution Research"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1007/s11356-021-16282-3",
+   "url": "https://doi.org/10.1007/s11356-021-16282-3",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-08-02",
+   "title": {
+    "en": "Urban intensification of convective rainfall over the Singapore – Johor Bahru urban region",
+    "ja": "Urban intensification of convective rainfall over the Singapore – Johor Bahru urban region"
+   },
+   "authors": {
+    "en": [
+     "Andres Simon‐Moral",
+     "Anurag Dipankar",
+     "Quang‐Van Doan",
+     "Claudio Sanchez",
+     "Matthias Roth",
+     "Erik Becker",
+     "Xiang‐Yu Huang"
+    ],
+    "ja": [
+     "Andres Simon‐Moral",
+     "Anurag Dipankar",
+     "Quang‐Van Doan",
+     "Claudio Sanchez",
+     "Matthias Roth",
+     "Erik Becker",
+     "Xiang‐Yu Huang"
+    ]
+   },
+   "venue": {
+    "en": "Quarterly Journal of the Royal Meteorological Society",
+    "ja": "Quarterly Journal of the Royal Meteorological Society"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1002/qj.4147",
+   "url": "https://doi.org/10.1002/qj.4147",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-08",
+   "title": {
+    "en": "Evaluating the predictive power of different machine learning algorithms for groundwater salinity prediction of multi-layer coastal aquifers in the Mekong Delta, Vietnam",
+    "ja": "Evaluating the predictive power of different machine learning algorithms for groundwater salinity prediction of multi-layer coastal aquifers in the Mekong Delta, Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Dang An Tran",
+     "Maki Tsujimura",
+     "Nam Thang Ha",
+     "Van Tam Nguyen",
+     "Doan Van Binh",
+     "Thanh Duc Dang",
+     "Quang-Van Doan",
+     "Dieu Tien Bui",
+     "Trieu Anh Ngoc",
+     "Le Vo Phu",
+     "Pham Thi Bich Thuc",
+     "Tien Dat Pham"
+    ],
+    "ja": [
+     "Dang An Tran",
+     "Maki Tsujimura",
+     "Nam Thang Ha",
+     "Van Tam Nguyen",
+     "Doan Van Binh",
+     "Thanh Duc Dang",
+     "Quang-Van Doan",
+     "Dieu Tien Bui",
+     "Trieu Anh Ngoc",
+     "Le Vo Phu",
+     "Pham Thi Bich Thuc",
+     "Tien Dat Pham"
+    ]
+   },
+   "venue": {
+    "en": "Ecological Indicators",
+    "ja": "Ecological Indicators"
+   },
+   "volume": "127",
+   "number": "",
+   "pages": "107790",
+   "doi": "10.1016/j.ecolind.2021.107790",
+   "url": "https://doi.org/10.1016/j.ecolind.2021.107790",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-07",
+   "title": {
+    "en": "How urban growth changes the heat island effect and human thermal sensations over the last 100 years and towards the future in a European city?",
+    "ja": "How urban growth changes the heat island effect and human thermal sensations over the last 100 years and towards the future in a European city?"
+   },
+   "authors": {
+    "en": [
+     "Lidia Lazarova Vitanova",
+     "Hiroyuki Kusaka",
+     "Quang‐Van Doan",
+     "Shyamantha Subasinghe"
+    ],
+    "ja": [
+     "Lidia Lazarova Vitanova",
+     "Hiroyuki Kusaka",
+     "Quang‐Van Doan",
+     "Shyamantha Subasinghe"
+    ]
+   },
+   "venue": {
+    "en": "Meteorological Applications",
+    "ja": "Meteorological Applications"
+   },
+   "volume": "28",
+   "number": "4",
+   "pages": "",
+   "doi": "10.1002/met.2019",
+   "url": "https://doi.org/10.1002/met.2019",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-07",
+   "title": {
+    "en": "The heat mitigation potential and climatic impact of super-cool broadband radiative coolers on a city scale",
+    "ja": "The heat mitigation potential and climatic impact of super-cool broadband radiative coolers on a city scale"
+   },
+   "authors": {
+    "en": [
+     "Jie Feng",
+     "Ansar Khan",
+     "Quang-Van Doan",
+     "Kai Gao",
+     "Mattheos Santamouris"
+    ],
+    "ja": [
+     "Jie Feng",
+     "Ansar Khan",
+     "Quang-Van Doan",
+     "Kai Gao",
+     "Mattheos Santamouris"
+    ]
+   },
+   "venue": {
+    "en": "Cell Reports Physical Science",
+    "ja": "Cell Reports Physical Science"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "100485",
+   "doi": "10.1016/j.xcrp.2021.100485",
+   "url": "https://doi.org/10.1016/j.xcrp.2021.100485",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-04-22",
+   "title": {
+    "en": "S-SOM v1.0: a structural self-organizing map algorithm for weather typing",
+    "ja": "S-SOM v1.0: a structural self-organizing map algorithm for weather typing"
+   },
+   "authors": {
+    "en": [
+     "Quang-Van Doan",
+     "Hiroyuki Kusaka",
+     "Takuto Sato",
+     "Fei Chen"
+    ],
+    "ja": []
+   },
+   "venue": {
+    "en": "Geoscientific Model Development",
+    "ja": ""
+   },
+   "volume": "14",
+   "number": "4",
+   "pages": "2097–2111",
+   "doi": "10.5194/gmd-14-2097-2021",
+   "url": "https://doi.org/10.5194/gmd-14-2097-2021",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-04-12",
+   "title": {
+    "en": "Variable impact of COVID-19 lockdown on air quality across 91 Indian cities",
+    "ja": "Variable impact of COVID-19 lockdown on air quality across 91 Indian cities"
+   },
+   "authors": {
+    "en": [
+     "Ansar Khan",
+     "Samiran Khorat",
+     "Rupali Khatun",
+     "Quang-Van Doan",
+     "U. S. Nair",
+     "Dev Niyogi"
+    ],
+    "ja": []
+   },
+   "venue": {
+    "en": "Earth Interactions",
+    "ja": ""
+   },
+   "volume": "",
+   "number": "",
+   "pages": "1–51",
+   "doi": "10.1175/ei-d-20-0017.1",
+   "url": "https://doi.org/10.1175/ei-d-20-0017.1",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-04-07",
+   "title": {
+    "en": "Japan's South Foehn on the Toyama Plain: Dynamical or Thermodynamical Mechanisms?",
+    "ja": "Japan's South Foehn on the Toyama Plain: Dynamical or Thermodynamical Mechanisms?"
+   },
+   "authors": {
+    "en": [
+     "Hiroyuki Kusaka",
+     "Akifumi Nishi",
+     "Ai Kakinuma",
+     "Quang‐Van Doan",
+     "Taira Onodera",
+     "Shuhei Endo"
+    ],
+    "ja": []
+   },
+   "venue": {
+    "en": "International Journal of Climatology",
+    "ja": ""
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1002/joc.7133",
+   "url": "https://doi.org/10.1002/joc.7133",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-03",
+   "title": {
+    "en": "Exploring the effect of urbanization on hourly extreme rainfall over Yangtze River Delta of China",
+    "ja": "Exploring the effect of urbanization on hourly extreme rainfall over Yangtze River Delta of China"
+   },
+   "authors": {
+    "en": [
+     "Jie Wang",
+     "Fei Chen",
+     "Quang-Van Doan",
+     "Youpeng Xu"
+    ],
+    "ja": []
+   },
+   "venue": {
+    "en": "Urban Climate",
+    "ja": ""
+   },
+   "volume": "36",
+   "number": "",
+   "pages": "100781",
+   "doi": "10.1016/j.uclim.2021.100781",
+   "url": "https://doi.org/10.1016/j.uclim.2021.100781",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-01-21",
+   "title": {
+    "en": "Urban‐induced modifications to the diurnal cycle of rainfall over a tropical city",
+    "ja": "Urban‐induced modifications to the diurnal cycle of rainfall over a tropical city"
+   },
+   "authors": {
+    "en": [
+     "Quang‐Van Doan",
+     "Anurag Dipankar",
+     "Andrés Simón‐Moral",
+     "Claudio Sanchez",
+     "Venkatraman Prasanna",
+     "Matthias Roth",
+     "Xiang‐Yu Huang"
+    ],
+    "ja": [
+     "Quang‐Van Doan",
+     "Anurag Dipankar",
+     "Andrés Simón‐Moral",
+     "Claudio Sanchez",
+     "Venkatraman Prasanna",
+     "Matthias Roth",
+     "Xiang‐Yu Huang"
+    ]
+   },
+   "venue": {
+    "en": "Quarterly Journal of the Royal Meteorological Society",
+    "ja": "Quarterly Journal of the Royal Meteorological Society"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1002/qj.3966",
+   "url": "https://doi.org/10.1002/qj.3966",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2021-01",
+   "title": {
+    "en": "Hydropower Dams, River Drought and Health Effects: A Detection and Attribution Study in the Lower Mekong Delta Region",
+    "ja": "Hydropower Dams, River Drought and Health Effects: A Detection and Attribution Study in the Lower Mekong Delta Region"
+   },
+   "authors": {
+    "en": [
+     "Dung Phung",
+     "Thong Nguyen-Huy",
+     "Ngoc Nguyen Tran",
+     "Dang Ngoc Tran",
+     "Van Quang Doan",
+     "Son Nghiem",
+     "Nga Huy Nguyen",
+     "Trung Hieu Nguyen",
+     "Trude Bennett"
+    ],
+    "ja": [
+     "Dung Phung",
+     "Thong Nguyen-Huy",
+     "Ngoc Nguyen Tran",
+     "Dang Ngoc Tran",
+     "Van Quang Doan",
+     "Son Nghiem",
+     "Nga Huy Nguyen",
+     "Trung Hieu Nguyen",
+     "Trude Bennett"
+    ]
+   },
+   "venue": {
+    "en": "Climate Risk Management",
+    "ja": "Climate Risk Management"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "100280",
+   "doi": "10.1016/j.crm.2021.100280",
+   "url": "https://doi.org/10.1016/j.crm.2021.100280",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2020-11",
+   "title": {
+    "en": "The State-of-the-Art of Urban Climate Change Modeling and Observations",
+    "ja": "The State-of-the-Art of Urban Climate Change Modeling and Observations"
+   },
+   "authors": {
+    "en": [
+     "Rafiq Hamdi",
+     "Hiroyuki Kusaka",
+     "Quang-Van Doan",
+     "Peng Cai",
+     "Huili He",
+     "Geping Luo",
+     "Wenhui Kuang",
+     "Steven Caluwaerts",
+     "Francois Duchene",
+     "Bert Van Schaeybroek",
+     "Piet Termonia"
+    ],
+    "ja": [
+     "Rafiq Hamdi",
+     "Hiroyuki Kusaka",
+     "Quang-Van Doan",
+     "Peng Cai",
+     "Huili He",
+     "Geping Luo",
+     "Wenhui Kuang",
+     "Steven Caluwaerts",
+     "Francois Duchene",
+     "Bert Van Schaeybroek",
+     "Piet Termonia"
+    ]
+   },
+   "venue": {
+    "en": "Earth Systems and Environment",
+    "ja": "Earth Systems and Environment"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1007/s41748-020-00193-3",
+   "url": "https://doi.org/10.1007/s41748-020-00193-3",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2020-07-10",
+   "title": {
+    "en": "Air Quality Modeling Study on the Controlling Factors of Fine Particulate Matter (PM2.5) in Hanoi: A Case Study in December 2010",
+    "ja": "Air Quality Modeling Study on the Controlling Factors of Fine Particulate Matter (PM2.5) in Hanoi: A Case Study in December 2010"
+   },
+   "authors": {
+    "en": [
+     "Thanh Hung Nguyen",
+     "Tatsuya Nagashima",
+     "Quang-Van Doan"
+    ],
+    "ja": []
+   },
+   "venue": {
+    "en": "Atmosphere",
+    "ja": "Atmosphere"
+   },
+   "volume": "11",
+   "number": "7",
+   "pages": "733",
+   "doi": "10.3390/atmos11070733",
+   "url": "https://doi.org/10.3390/atmos11070733",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2020-05",
+   "title": {
+    "en": "Spatial patterns of health vulnerability to heatwaves in Vietnam",
+    "ja": "Spatial patterns of health vulnerability to heatwaves in Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Dang Ngoc Tran",
+     "Van Quang Doan",
+     "Vien Truong Nguyen",
+     "Ansar Khan",
+     "Phong K. Thai",
+     "Huang Cunrui",
+     "Cordia Chu",
+     "Elena Schak",
+     "Dung Phung"
+    ],
+    "ja": [
+     "Dang Ngoc Tran",
+     "Van Quang Doan",
+     "Vien Truong Nguyen",
+     "Ansar Khan",
+     "Phong K. Thai",
+     "Huang Cunrui",
+     "Cordia Chu",
+     "Elena Schak",
+     "Dung Phung"
+    ]
+   },
+   "venue": {
+    "en": "International Journal of Biometeorology",
+    "ja": "International Journal of Biometeorology"
+   },
+   "volume": "64",
+   "number": "5",
+   "pages": "863–872",
+   "doi": "10.1007/s00484-020-01876-2",
+   "url": "https://doi.org/10.1007/s00484-020-01876-2",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2020-03-25",
+   "title": {
+    "en": "Evaluation of resource spatial-temporal variation, dataset validity, infrastructures and zones for Vietnam offshore wind energy",
+    "ja": "Evaluation of resource spatial-temporal variation, dataset validity, infrastructures and zones for Vietnam offshore wind energy"
+   },
+   "authors": {
+    "en": [
+     "Vu Dinh Quang",
+     "Van Quang Doan",
+     "Van Nguyen Dinh",
+     "Nguyen Dinh Duc"
+    ],
+    "ja": []
+   },
+   "venue": {
+    "en": "Vietnam Journal of Science, Technology and Engineering",
+    "ja": ""
+   },
+   "volume": "62",
+   "number": "1",
+   "pages": "3–16",
+   "doi": "10.31276/vjste.62(1).03-16",
+   "url": "https://doi.org/10.31276/vjste.62(1).03-16",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2019-05",
+   "title": {
+    "en": "Roles of past, present, and future land use and anthropogenic heat release changes on urban heat island effects in Hanoi, Vietnam: Numerical experiments with a regional climate model",
+    "ja": "Roles of past, present, and future land use and anthropogenic heat release changes on urban heat island effects in Hanoi, Vietnam: Numerical experiments with a regional climate model"
+   },
+   "authors": {
+    "en": [
+     "Van Q. Doan",
+     "Hiroyuki Kusaka",
+     "Truong M. Nguyen"
+    ],
+    "ja": [
+     "Van Q. Doan",
+     "Hiroyuki Kusaka",
+     "Truong M. Nguyen"
+    ]
+   },
+   "venue": {
+    "en": "Sustainable Cities and Society",
+    "ja": "Sustainable Cities and Society"
+   },
+   "volume": "47",
+   "number": "",
+   "pages": "101479",
+   "doi": "10.1016/j.scs.2019.101479",
+   "url": "https://doi.org/10.1016/j.scs.2019.101479",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2019-05",
+   "title": {
+    "en": "Simulating micro-scale thermal interactions in different building environments for mitigating urban heat islands",
+    "ja": "Simulating micro-scale thermal interactions in different building environments for mitigating urban heat islands"
+   },
+   "authors": {
+    "en": [
+     "Soumendu Chatterjee",
+     "Ansar Khan",
+     "Apurba Dinda",
+     "Sk Mithun",
+     "Rupali Khatun",
+     "Hashem Akbari",
+     "Hiroyuki Kusaka",
+     "Chandana Mitra",
+     "Saad Saleem Bhatti",
+     "Quang Van Doan",
+     "Yupeng Wang"
+    ],
+    "ja": [
+     "Soumendu Chatterjee",
+     "Ansar Khan",
+     "Apurba Dinda",
+     "Sk Mithun",
+     "Rupali Khatun",
+     "Hashem Akbari",
+     "Hiroyuki Kusaka",
+     "Chandana Mitra",
+     "Saad Saleem Bhatti",
+     "Quang Van Doan",
+     "Yupeng Wang"
+    ]
+   },
+   "venue": {
+    "en": "Science of The Total Environment",
+    "ja": "Science of The Total Environment"
+   },
+   "volume": "663",
+   "number": "",
+   "pages": "610–631",
+   "doi": "10.1016/j.scitotenv.2019.01.299",
+   "url": "https://doi.org/10.1016/j.scitotenv.2019.01.299",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2019-05",
+   "title": {
+    "en": "Impacts of urban expansion on fog types in Shanghai, China: Numerical experiments by WRF model",
+    "ja": "Impacts of urban expansion on fog types in Shanghai, China: Numerical experiments by WRF model"
+   },
+   "authors": {
+    "en": [
+     "Ying Gu",
+     "Hiroyuki Kusaka",
+     "Van Quang Doan",
+     "Jianguo Tan"
+    ],
+    "ja": [
+     "Ying Gu",
+     "Hiroyuki Kusaka",
+     "Van Quang Doan",
+     "Jianguo Tan"
+    ]
+   },
+   "venue": {
+    "en": "Atmospheric Research",
+    "ja": "Atmospheric Research"
+   },
+   "volume": "220",
+   "number": "",
+   "pages": "57–74",
+   "doi": "10.1016/j.atmosres.2018.12.026",
+   "url": "https://doi.org/10.1016/j.atmosres.2018.12.026",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2019-05",
+   "title": {
+    "en": "Understanding Biases in Simulating the Diurnal Cycle of Convection over the Western Coast of Sumatra: Comparison with Pre-YMC Observation Campaign",
+    "ja": "Understanding Biases in Simulating the Diurnal Cycle of Convection over the Western Coast of Sumatra: Comparison with Pre-YMC Observation Campaign"
+   },
+   "authors": {
+    "en": [
+     "Anurag Dipankar",
+     "Stuart Webster",
+     "Xiang-Yu Huang",
+     "Van Quang Doan"
+    ],
+    "ja": [
+     "Anurag Dipankar",
+     "Stuart Webster",
+     "Xiang-Yu Huang",
+     "Van Quang Doan"
+    ]
+   },
+   "venue": {
+    "en": "Monthly Weather Review",
+    "ja": "Monthly Weather Review"
+   },
+   "volume": "147",
+   "number": "5",
+   "pages": "1615–1631",
+   "doi": "10.1175/mwr-d-18-0432.1",
+   "url": "https://doi.org/10.1175/mwr-d-18-0432.1",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2019-04",
+   "title": {
+    "en": "Application of mesoscale ensemble forecast method for prediction of wind speed ramps",
+    "ja": "Application of mesoscale ensemble forecast method for prediction of wind speed ramps"
+   },
+   "authors": {
+    "en": [
+     "Van Quang Doan",
+     "Hiroyuki Kusaka",
+     "Mio Matsueda",
+     "Ryosaku Ikeda"
+    ],
+    "ja": [
+     "Van Quang Doan",
+     "Hiroyuki Kusaka",
+     "Mio Matsueda",
+     "Ryosaku Ikeda"
+    ]
+   },
+   "venue": {
+    "en": "Wind Energy",
+    "ja": "Wind Energy"
+   },
+   "volume": "22",
+   "number": "4",
+   "pages": "499–508",
+   "doi": "10.1002/we.2302",
+   "url": "https://doi.org/10.1002/we.2302",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2019-02",
+   "title": {
+    "en": "Development of a multilayer urban canopy model combined with a ray tracing scheme",
+    "ja": "Development of a multilayer urban canopy model combined with a ray tracing scheme"
+   },
+   "authors": {
+    "en": [
+     "Doan",
+     "Quang Van",
+     "Kusaka, Hiroyuki"
+    ],
+    "ja": [
+     "Doan",
+     "Quang Van",
+     "Kusaka, Hiroyuki"
+    ]
+   },
+   "venue": {
+    "en": "SOLA",
+    "ja": "SOLA"
+   },
+   "volume": "15",
+   "number": "",
+   "pages": "37–40",
+   "doi": "",
+   "url": "https://www.jstage.jst.go.jp/article/sola/15/0/15_2019-008/_article",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2019-02",
+   "title": {
+    "en": "Numerical Study of the Urban Heat Island in Sendai City with Potential Natural Vegetation and the 1850s and 2000s Land-Use Data",
+    "ja": "Numerical Study of the Urban Heat Island in Sendai City with Potential Natural Vegetation and the 1850s and 2000s Land-Use Data"
+   },
+   "authors": {
+    "en": [
+     "Lidia Lazarova Vitanova",
+     "Hiroyuki Kusaka",
+     "Van Quang Doan",
+     "Akifumi Nishi"
+    ],
+    "ja": []
+   },
+   "venue": {
+    "en": "JOURNAL OF THE METEOROLOGICAL SOCIETY OF JAPAN",
+    "ja": ""
+   },
+   "volume": "97",
+   "number": "1",
+   "pages": "227–252",
+   "doi": "10.2151/jmsj.2019-013",
+   "url": "https://doi.org/10.2151/jmsj.2019-013",
+   "open_access": false
+  },
+  {
+   "type": "proceedings",
+   "date": "2019-01",
+   "title": {
+    "en": "Numerical approach for studying offshore wind power potential along the southern coast of Vietnam",
+    "ja": "Numerical approach for studying offshore wind power potential along the southern coast of Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Doan, Quang Van",
+     "Kusaka, Hiroyuki",
+     "Du, Van Toan",
+     "Nguyen, Dinh Duc",
+     "Cong, Thanh"
+    ],
+    "ja": [
+     "Doan, Quang Van",
+     "Kusaka, Hiroyuki",
+     "Du, Van Toan",
+     "Nguyen, Dinh Duc",
+     "Cong, Thanh"
+    ]
+   },
+   "venue": {
+    "en": "Lecture Notes in Civil Engineering, Springer",
+    "ja": "Lecture Notes in Civil Engineering, Springer"
+   },
+   "volume": "18",
+   "number": "",
+   "pages": "245–249",
+   "doi": "",
+   "url": "https://link.springer.com/chapter/10.1007/978-981-13-2306-5_33",
+   "open_access": false
+  },
+  {
+   "type": "proceedings",
+   "date": "2019-01",
+   "title": {
+    "en": "The zoning of offshore wind energy resources in the Vietnam sea",
+    "ja": "The zoning of offshore wind energy resources in the Vietnam sea"
+   },
+   "authors": {
+    "en": [
+     "Du, Van Toan",
+     "Doan, Quang Van",
+     "Pham, Le Duy Anh",
+     "Dinh, Van Nguyen"
+    ],
+    "ja": [
+     "Du, Van Toan",
+     "Doan, Quang Van",
+     "Pham, Le Duy Anh",
+     "Dinh, Van Nguyen"
+    ]
+   },
+   "venue": {
+    "en": "Lecture Notes in Civil Engineering, Springer",
+    "ja": "Lecture Notes in Civil Engineering, Springer"
+   },
+   "volume": "18",
+   "number": "",
+   "pages": "245–249",
+   "doi": "",
+   "url": "https://link.springer.com/chapter/10.1007/978-981-13-2306-5_34",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2019",
+   "title": {
+    "en": "Impacts of Land Use and Human Activity on Spatial-Pattern Characteristics of Temperature and the Heat Index in the Central City Area",
+    "ja": "土地利用と人間活動が都市中心部の気温と暑さ指数の分布特性に及ぼす影響"
+   },
+   "authors": {
+    "en": [
+     "KUSAKA Hiroyuki",
+     "IGARI Kosuke",
+     "KOKUBO Reiko",
+     "SATO Takuto",
+     "DOAN Quang Van"
+    ],
+    "ja": [
+     "日下博幸",
+     "猪狩浩介",
+     "小久保礼子",
+     "佐藤拓人",
+     "ドアングアンヴァン"
+    ]
+   },
+   "venue": {
+    "en": "E-journal GEO",
+    "ja": "E-journal GEO"
+   },
+   "volume": "14",
+   "number": "1",
+   "pages": "180–196",
+   "doi": "10.4157/ejgeo.14.180",
+   "url": "https://doi.org/10.4157/ejgeo.14.180",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2019",
+   "title": {
+    "en": "Usability and Challenges of Offshore Wind Energy in Vietnam Revealed by the Regional Climate Model Simulation",
+    "ja": "Usability and Challenges of Offshore Wind Energy in Vietnam Revealed by the Regional Climate Model Simulation"
+   },
+   "authors": {
+    "en": [
+     "Van Q. Doan",
+     "Van Nguyen Dinh",
+     "Hiroyuki Kusaka",
+     "Thanh Cong",
+     "Ansar Khan",
+     "Du Van Toan",
+     "Nguyen Dinh Duc"
+    ],
+    "ja": [
+     "Van Q. Doan",
+     "Van Nguyen Dinh",
+     "Hiroyuki Kusaka",
+     "Thanh Cong",
+     "Ansar Khan",
+     "Du Van Toan",
+     "Nguyen Dinh Duc"
+    ]
+   },
+   "venue": {
+    "en": "SOLA",
+    "ja": "SOLA"
+   },
+   "volume": "15",
+   "number": "0",
+   "pages": "113–118",
+   "doi": "10.2151/sola.2019-021",
+   "url": "https://doi.org/10.2151/sola.2019-021",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2018-07",
+   "title": {
+    "en": "Projections of urban climate in the 2050s in a fast-growing city in Southeast Asia: The greater Ho Chi Minh City metropolitan area, Vietnam",
+    "ja": "Projections of urban climate in the 2050s in a fast-growing city in Southeast Asia: The greater Ho Chi Minh City metropolitan area, Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Doan",
+     "Quang Van",
+     "Kusaka, Hiroyuki"
+    ],
+    "ja": [
+     "Doan",
+     "Quang Van",
+     "Kusaka, Hiroyuki"
+    ]
+   },
+   "venue": {
+    "en": "International Journal of Climatology",
+    "ja": "International Journal of Climatology"
+   },
+   "volume": "38",
+   "number": "",
+   "pages": "4155–4171",
+   "doi": "",
+   "url": "https://rmets.onlinelibrary.wiley.com/doi/epdf/10.1002/joc.5559",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2018-04",
+   "title": {
+    "en": "Green Space and Deaths Attributable to the Urban Heat Island Effect in Ho Chi Minh City.",
+    "ja": "Green Space and Deaths Attributable to the Urban Heat Island Effect in Ho Chi Minh City."
+   },
+   "authors": {
+    "en": [
+     "Tran Ngoc Dang",
+     "Doan Quang Van",
+     "Hiroyuki Kusaka",
+     "Xerxes T Seposo",
+     "Yasushi Honda"
+    ],
+    "ja": [
+     "Tran Ngoc Dang",
+     "Doan Quang Van",
+     "Hiroyuki Kusaka",
+     "Xerxes T Seposo",
+     "Yasushi Honda"
+    ]
+   },
+   "venue": {
+    "en": "American journal of public health",
+    "ja": "American journal of public health"
+   },
+   "volume": "108",
+   "number": "S2",
+   "pages": "S137-S143–S143",
+   "doi": "10.2105/AJPH.2017.304123",
+   "url": "https://doi.org/10.2105/AJPH.2017.304123",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2017-12",
+   "title": {
+    "en": "Step-wise land-class elimination approach for extracting mixed-type built-up areas of Kolkata megacity",
+    "ja": "Step-wise land-class elimination approach for extracting mixed-type built-up areas of Kolkata megacity"
+   },
+   "authors": {
+    "en": [
+     "Khan, Ansar",
+     "Chatterjee, Soumendu",
+     "Akbari, Hashem",
+     "Bhatti, Saad Saleem",
+     "Dinda, Apurba",
+     "Mitra, Chandana",
+     "Hong, Haoyuan",
+     "Doan",
+     "Quang Van"
+    ],
+    "ja": [
+     "Khan, Ansar",
+     "Chatterjee, Soumendu",
+     "Akbari, Hashem",
+     "Bhatti, Saad Saleem",
+     "Dinda, Apurba",
+     "Mitra, Chandana",
+     "Hong, Haoyuan",
+     "Doan",
+     "Quang Van"
+    ]
+   },
+   "venue": {
+    "en": "Geocarto International",
+    "ja": "Geocarto International"
+   },
+   "volume": "34",
+   "number": "",
+   "pages": "504–527",
+   "doi": "10.1080/10106049.2017.1408704",
+   "url": "https://doi.org/10.1080/10106049.2017.1408704",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2016-09-01",
+   "title": {
+    "en": "Impact of future urbanization on temperature and thermal comfort index in a developing tropical city: Ho Chi Minh City",
+    "ja": "Impact of future urbanization on temperature and thermal comfort index in a developing tropical city: Ho Chi Minh City"
+   },
+   "authors": {
+    "en": [
+     "Quang-Van Doan",
+     "Hiroyuki Kusaka",
+     "Quoc-Bang Ho"
+    ],
+    "ja": [
+     "Quang-Van Doan",
+     "Hiroyuki Kusaka",
+     "Quoc-Bang Ho"
+    ]
+   },
+   "venue": {
+    "en": "Urban Climate",
+    "ja": "Urban Climate"
+   },
+   "volume": "17",
+   "number": "",
+   "pages": "20–31",
+   "doi": "10.1016/j.uclim.2016.04.003",
+   "url": "https://doi.org/10.1016/j.uclim.2016.04.003",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2016-08",
+   "title": {
+    "en": "Numerical study on regional climate change due to the rapid urbanization of greater Ho Chi Minh City's metropolitan area over the past 20 years",
+    "ja": "Numerical study on regional climate change due to the rapid urbanization of greater Ho Chi Minh City's metropolitan area over the past 20 years"
+   },
+   "authors": {
+    "en": [
+     "Quang-Van Doan",
+     "Hiroyuki Kusaka"
+    ],
+    "ja": []
+   },
+   "venue": {
+    "en": "International Journal of Climatology",
+    "ja": "International Journal of Climatology"
+   },
+   "volume": "36",
+   "number": "10",
+   "pages": "3633–3650",
+   "doi": "10.1002/joc.4582",
+   "url": "https://doi.org/10.1002/joc.4582",
+   "open_access": false
+  }
+ ],
+ "conferences": []
+}

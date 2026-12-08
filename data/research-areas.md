@@ -6,7 +6,7 @@ Discovery of novel atmospheric sciences using artificial intelligence and data m
 
 ## Image
 
-assets/research/ai.png
+assets/research/ai.jpg
 
 ## Numerical Modeling
 
@@ -14,7 +14,7 @@ Development and application of numerical models for climate and weather predicti
 
 ## Image
 
-assets/research/modeling.png
+assets/research/modeling.jpg
 
 ## Extreme Weather & Climate
 
@@ -22,7 +22,7 @@ Investigation of extreme weather and climate mechanisms, particularly how they c
 
 ## Image
 
-assets/research/extreme.png
+assets/research/extreme.jpg
 
 ## Urban Climate
 
@@ -30,38 +30,38 @@ Investigation of urban climate change focusing on local urbanization impacts and
 
 ## Image
 
-assets/research/urban.png
+assets/research/urban.jpg
 
 # ja
 
 ## 大気情報学
 
-人工知能とデータマイニング技術を用いた新たな大気科学の発見。私たちは、大規模な観測およびモデルデータセットからパターンを抽出する機械学習フレームワークを開発し、従来の分析方法では検出できないメカニズムを明らかにします。
+人工知能とデータマイニングを活用し、大気科学の新たな知見を探ります。大規模な観測データやモデル出力からパターンを抽出する機械学習手法を開発し、従来の解析では捉えられなかったメカニズムの解明に取り組んでいます。
 
 ## Image
 
-assets/research/ai.png
+assets/research/ai.jpg
 
 ## 数値モデリング
 
-気候・気象予測のための数値モデルの開発と応用、特に陸空相互作用モデリングに焦点を当てています。私たちの仕事には、次世代モデルのための高解像度地域気候シミュレーションとパラメータ化開発が含まれます。
+気候・気象予測のための数値モデルの開発と応用に取り組んでいます。特に陸面―大気相互作用に着目し、高解像度の領域気候シミュレーションや次世代モデルに向けたパラメタリゼーションの開発を行っています。
 
 ## Image
 
-assets/research/modeling.png
+assets/research/modeling.jpg
 
 ## 極端気象・気候
 
-極端気象・気候メカニズムの調査、特にグローバル気候変動下での変化。私たちは、熱波、大雨、熱帯低気圧を動的および統計的アプローチで研究し、リスク評価と早期警戒システムを改善します。
+極端な気象・気候現象のメカニズムと、地球温暖化に伴うその変化を研究しています。熱波、豪雨、熱帯低気圧を対象に力学的・統計的手法を組み合わせ、リスク評価と早期警戒の高度化を目指しています。
 
 ## Image
 
-assets/research/extreme.png
+assets/research/extreme.jpg
 
 ## 都市気候
 
-局所的な都市化影響とグローバル変化効果に焦点を当てた都市気候変動の調査。私たちは都市気候リスクを特定し、都市ヒートアイランド分析、都市洪水リスクモデリング、都市規模での緑地インフラ評価を含む緩和ソリューションを開発します。
+都市化による局所的な影響と地球規模の気候変動の両面から、都市の気候変化を研究しています。ヒートアイランド解析、都市型水害のリスク評価、緑のインフラの効果検証などを通じて、都市の気候リスクの把握と対策の提案を行っています。
 
 ## Image
 
-assets/research/urban.png
+assets/research/urban.jpg

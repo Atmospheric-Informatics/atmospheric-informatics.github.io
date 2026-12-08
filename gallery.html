@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery – Atmospheric Informatics Laboratory</title>
+  <meta name="description" content="Photos from the Atmospheric Informatics Laboratory, University of Tsukuba: fieldwork, conferences and lab life." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%233a8fc7%27/%3E%3Cg fill=%27none%27 stroke=%27white%27 stroke-width=%272%27 stroke-linecap=%27round%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2710%27/%3E%3Cpath d=%27M7 13c3-2 6-2 9 0s6 2 9 0M6 18c3.3-2 6.7-2 10 0s6.7 2 10 0%27/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --navy:#12213d;--blue:#3a8fc7;--blue-light:#5aafe7;--sky:#e8f4fd;--white:#fff;
+    --paper:#fbfaf7;--rule:#e4e1d9;--rule-soft:#efece6;--gray-text:#64748b;--text:#1e293b;--muted:#8a94a6;
+    --oa:#c2410c;--radius:10px;--trans:.25s ease;
+    --serif:'Merriweather','Noto Serif JP',Georgia,serif;
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter','Noto Sans JP',sans-serif;color:var(--text);background:var(--paper);line-height:1.7;overflow-x:hidden}
+  html[lang=ja] body{font-family:'Noto Sans JP','Inter',sans-serif}
+  html[lang=ja]{--serif:'Noto Serif JP','Merriweather',serif}
+  a{color:var(--blue);text-decoration:none;transition:color var(--trans)}
+  a:hover{color:var(--navy)}
+  .container{max-width:1080px;margin:0 auto;padding:0 32px}
+
+  /* ── Nav (shared look with the other pages) ── */
+  nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(18,33,61,.96);backdrop-filter:blur(10px);height:64px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 1px 0 rgba(255,255,255,.06),0 4px 20px rgba(0,0,0,.2)}
+  .nav-brand{display:flex;align-items:center;gap:12px;color:var(--white);flex-shrink:0}
+  .nav-logo{width:36px;height:36px;border-radius:10px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center}
+  .nav-logo svg{width:24px;height:24px}
+  .brand-text{display:inline-flex;align-items:baseline;gap:2px;font-size:.88rem;font-weight:560;color:rgba(255,255,255,.9);line-height:1}
+  .brand-initial{font-size:clamp(1.26rem,1.7vw,1.5rem);font-weight:760;line-height:1;color:rgba(255,255,255,.98)}
+  .brand-word{color:rgba(255,255,255,.72)}
+  .brand-gap{display:inline-block;width:.22em}
+  .nav-right{display:flex;align-items:center;gap:10px}
+  .nav-links{display:flex;gap:2px}
+  .nav-links a{color:rgba(255,255,255,.72);padding:6px 13px;border-radius:7px;font-size:.89rem;font-weight:500;transition:all var(--trans)}
+  .nav-links a:hover,.nav-links a.active{color:var(--white);background:rgba(255,255,255,.1)}
+  .lang-switcher{display:flex;gap:2px;background:rgba(255,255,255,.07);border-radius:8px;padding:3px}
+  .lang-btn{padding:5px 11px;border-radius:6px;background:transparent;border:none;color:rgba(255,255,255,.5);font-size:.76rem;font-weight:700;cursor:pointer;transition:all var(--trans);letter-spacing:.04em}
+  .lang-btn.active{background:var(--blue);color:var(--white);box-shadow:0 2px 8px rgba(58,143,199,.4)}
+  .lang-btn:hover:not(.active){color:var(--white);background:rgba(255,255,255,.1)}
+  .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+  .nav-toggle span{width:22px;height:2px;background:rgba(255,255,255,.8);border-radius:2px}
+
+  /* ── Header ── */
+  .page-head{padding:132px 0 52px;border-bottom:1px solid var(--rule);background:linear-gradient(180deg,#fff 0%,var(--paper) 100%)}
+  .section-label{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+  .section-label::before{content:'';width:24px;height:2px;background:var(--blue);border-radius:2px}
+  .page-title{font-family:var(--serif);font-size:clamp(2rem,4vw,2.7rem);font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:16px;letter-spacing:-.01em}
+  .page-title span{color:var(--blue)}
+  .page-sub{color:var(--gray-text);font-size:1.02rem;max-width:640px;line-height:1.8}
+  .profiles{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .profile-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 15px;border:1px solid var(--rule);border-radius:8px;background:var(--white);font-size:.84rem;font-weight:600;color:var(--navy)}
+  .profile-btn:hover{border-color:var(--blue);color:var(--blue)}
+  .profile-btn svg{width:15px;height:15px;flex-shrink:0}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:28px 24px}
+  .gallery-item{margin:0}
+  .gallery-thumb{display:block;width:100%;padding:0;border:none;background:none;cursor:zoom-in;border-radius:var(--radius);overflow:hidden}
+  .gallery-thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--rule-soft);transition:transform .4s ease}
+  .gallery-thumb:hover img{transform:scale(1.03)}
+  .gallery-thumb:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+  .gallery-caption{display:flex;flex-direction:column;gap:2px;margin-top:10px;font-size:.88rem;color:var(--text);line-height:1.5}
+  .gallery-date{font-size:.72rem;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+
+  /* Lightbox */
+  .lightbox{margin:auto;border:none;padding:0;background:transparent;max-width:min(92vw,1280px);max-height:92vh;overflow:visible}
+  .lightbox::backdrop{background:rgba(10,18,34,.88)}
+  .lightbox img{display:block;max-width:min(92vw,1280px);max-height:80vh;width:auto;height:auto;border-radius:6px;margin:0 auto}
+  .lightbox-caption{color:rgba(255,255,255,.88);font-size:.92rem;text-align:center;margin-top:12px;line-height:1.5}
+  .lightbox-caption .gallery-date{color:rgba(255,255,255,.55);margin-right:10px}
+  .lb-btn{position:fixed;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(18,33,61,.6);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+  .lb-btn:hover{background:var(--blue)}
+  .lb-btn[hidden]{display:none}
+  .lb-btn svg{width:18px;height:18px}
+  .lb-prev{left:16px}.lb-next{right:16px}
+  .lb-close{top:16px;right:16px;transform:none}
+
+  .years{position:sticky;top:64px;z-index:50;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);margin-top:34px;padding:10px 0;display:flex;flex-wrap:wrap;gap:4px}
+  .years button{border:none;background:none;font:inherit;font-size:.84rem;font-weight:600;color:var(--gray-text);padding:4px 9px;border-radius:6px;cursor:pointer;font-variant-numeric:tabular-nums}
+  .years button:hover{color:var(--navy);background:var(--rule-soft)}
+  .year-block{padding-top:34px;scroll-margin-top:120px}
+  .year-title{font-family:var(--serif);font-size:1.4rem;font-weight:700;color:var(--navy);padding-bottom:10px;border-bottom:2px solid var(--navy);margin-bottom:22px;font-variant-numeric:lining-nums}
+  .empty{padding:48px 0;color:var(--muted);text-align:center}
+  .source{margin:40px 0 80px;font-size:.8rem;color:var(--muted)}
+  footer{padding:48px 0;background:var(--navy);color:rgba(255,255,255,.65);text-align:center}
+
+  @media(max-width:760px){
+    .nav-links{display:none}
+    .nav-toggle{display:flex}
+    .nav-links.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--navy);padding:14px 20px;gap:3px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+    .container{padding:0 16px}
+    nav{padding:0 16px}
+    .brand-text{display:none}
+    .page-head{padding:104px 0 40px}
+    .search{max-width:none;margin-left:0}
+    .years{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+    .years::-webkit-scrollbar{display:none}
+    .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}
+    .lb-prev,.lb-next{top:auto;bottom:16px;transform:none}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  </style>
+  <!-- Data for opening this page by double-click (file://) / ダブルクリックで開くためのデータ. Generated by scripts/build-offline.py -->
+  <script src="data/generated/offline.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</head>
+<body>
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="11.5"/><path d="M5.5 12.5c3.5-2.2 7-2.2 10.5 0s7 2.2 10.5 0M4.6 17.5c3.8-2.4 7.6-2.4 11.4 0s7.6 2.4 11.4 0M7.5 22.5c2.8-1.6 5.7-1.6 8.5 0s5.7 1.6 8.5 0"/></svg></div>
+    <span class="brand-text"><span class="brand-initial">A</span><span class="brand-word">tmospheric</span><span class="brand-gap"></span><span class="brand-initial">I</span><span class="brand-word">nformatics Lab</span></span>
+  </div>
+  <div class="nav-right">
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" data-i18n="nav_home">Home</a>
+      <a href="members.html" data-i18n="nav_members">Members</a>
+      <a href="projects.html" data-i18n="nav_projects">Projects</a>
+      <a href="index.html#news" data-i18n="nav_news">News</a>
+      <a href="publications.html" data-i18n="nav_publications">Publications</a>
+      <a href="index.html#join" data-i18n="nav_join">Join Us</a>
+    </div>
+    <div class="lang-switcher">
+      <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
+      <button class="lang-btn" id="btn-ja" onclick="switchLang('ja')">日本語</button>
+    </div>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="container">
+    <div class="section-label" data-i18n="label_gallery">Lab Life</div>
+    <h1 class="page-title" data-i18n-html="gallery_page_title">Lab <span>Gallery</span></h1>
+    <p class="page-sub" data-i18n="gallery_page_sub"></p>
+  </div>
+</header>
+
+<main class="container" style="padding-bottom:88px">
+  <div class="years" id="years" aria-label="Years"></div>
+  <div id="gallery-list"></div>
+</main>
+
+<footer>
+  <div class="container">
+    <p style="margin-bottom:8px;" data-i18n="footer_affiliation">Center for Computational Sciences, University of Tsukuba</p>
+    <p style="font-size:.9rem;">&copy; <span id="year"></span> <span data-i18n="lab_name">Atmospheric Informatics Laboratory</span></p>
+  </div>
+</footer>
+
+<script>
+let lang = (localStorage.getItem('lang') || navigator.language || 'en').startsWith('ja') ? 'ja' : 'en';
+let ui = {};
+function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}
+async function fetchFile(path){if(location.protocol==='file:'){const t=window.OFFLINE_DATA?.[path];if(t==null) console.warn('Missing offline data for',path,'- run scripts/build-offline.py');return t??null}try{const r=await fetch(path);if(!r.ok) throw new Error(r.status);return await r.text()}catch(e){console.warn('Could not load',path,e.message);return null}}
+function applyUI(){const t=ui[lang];if(!t) return;document.querySelectorAll('[data-i18n]').forEach(el=>{if(t[el.dataset.i18n]!==undefined) el.textContent=t[el.dataset.i18n]});document.querySelectorAll('[data-i18n-html]').forEach(el=>{if(t[el.dataset.i18nHtml]!==undefined) el.innerHTML=t[el.dataset.i18nHtml]});document.documentElement.lang=lang;document.getElementById('btn-en').classList.toggle('active',lang==='en');document.getElementById('btn-ja').classList.toggle('active',lang==='ja');}
+
+// All photos, newest first, grouped by year (photos without a date go last).
+async function render(){
+  const items = LabGallery.parse(await fetchFile('data/generated/gallery.csv'), lang);
+  const list = document.getElementById('gallery-list'), bar = document.getElementById('years');
+  if (!items.length) { list.innerHTML = ''; bar.style.display = 'none'; return; }
+  const groups = [];
+  items.forEach((it, i) => {
+    const y = it.date.slice(0, 4) || (ui[lang]?.gallery_undated || 'Other');
+    const g = groups[groups.length - 1];
+    if (g && g.y === y) g.items.push(it); else groups.push({ y, start: i, items: [it] });
+  });
+  list.innerHTML = groups.map(g => `<section class="year-block" id="y-${g.y}"><h2 class="year-title">${g.y}</h2><div class="gallery-grid">${LabGallery.gridHtml(g.items, g.start)}</div></section>`).join('');
+  LabGallery.bind(list, items);
+  bar.style.display = groups.length > 1 ? '' : 'none';
+  bar.innerHTML = groups.map(g => `<button type="button" onclick="document.getElementById('y-${g.y}').scrollIntoView({behavior:'smooth'})">${g.y}</button>`).join('');
+}
+
+async function switchLang(l){ if (l === lang) return; lang = l; localStorage.setItem('lang', lang); applyUI(); render(); }
+(async function boot(){
+  ui = JSON.parse(await fetchFile('data/ui.json') || '{}');
+  applyUI();
+  document.getElementById('year').textContent = new Date().getFullYear();
+  render();
+})();
+</script>
+</body>
+</html>

@@ -16,8 +16,7 @@ Dr. Doan Q.V. serves as a Lead Author for the **IPCC Special Report on Climate C
 ## Stats
 
 **4+** – Core Research Areas
-**10+** – Active Projects
-**60+** – Publications
+**70+** – Publications
 
 ## Tagline
 
@@ -35,35 +34,34 @@ Exploring the next paradigm of atmospheric science through AI, data mining, and 
 
 # ja
 
-**大気情報学研究室 (AI Lab)** は、**筑波大学**の**計算科学研究センター**の一部で、茨城県、日本にあります。
+**大気情報学研究室（AI Lab）**は、**筑波大学 計算科学研究センター**に所属する研究室です。
 
-私たちの使命は、データサイエンス、人工知能、データマイニング、数値モデリングを統合して大気システムの理解を進めることで、**大気科学の次のパラダイム**を探求することです。グローバル気候変動の文脈で、地域および都市規模での極端気象・気候イベントに特別な重点を置いています。
+物理モデル、人工知能、データマイニング、高性能計算を融合し、大気システムの解明と予測を進める**大気科学の新たなパラダイム**の開拓を目指しています。特に、地球温暖化のもとで地域・都市スケールの極端気象・気候に注目しています。
 
-Doan Q.V.博士は、**IPCC「気候変動と都市」特別報告書**の筆頭著者を務めており、日本から選ばれた4人の筆頭著者のうちの1人です。
+主宰者の Doan Q.V. は、**IPCC「気候変動と都市に関する特別報告書」**の代表執筆者を務めています（世界約 100 名の執筆者のうち、日本からは 4 名）。
 
 ## Affiliations
 
-**筑波大学** – 計算科学研究センター、茨城県、日本
-**CORDEX機械学習タスクフォース** – 積極的な貢献者および参加者
-**CORDEX旗艦パイロット研究** – URB-RCCおよびCORDEX SEAイニシアチブ
-**IPCC「気候変動と都市」特別報告書** – 筆頭著者代表
+**筑波大学** – 計算科学研究センター（茨城県つくば市）
+**CORDEX 機械学習タスクフォース** – メンバーとして参画
+**CORDEX Flagship Pilot Studies** – URB-RCC、CORDEX-SEA に参画
+**IPCC「気候変動と都市に関する特別報告書」** – 代表執筆者
 
 ## Stats
 
-**4+** – 主要研究分野
-**10+** – 進行中プロジェクト
-**50+** – 論文数
+**4+** – 研究テーマ
+**70+** – 論文
 
 ## Tagline
 
-AI、データマイニング、数値モデリングを通じて大気科学の次のパラダイムを探求 — 気候、都市、計算の交差点で。
+AI、データマイニング、数値モデリングで、大気科学の新たなパラダイムを切り拓く。気候・都市・計算科学が交わる領域の研究室です。
 
 ## Links
 
 [筑波大学](https://www.tsukuba.ac.jp/) – 所属大学
-[計算科学研究センター](https://www.ccs.tsukuba.ac.jp/) – 筑波大学CCS
-[世界気象機関](https://public.wmo.int/ja) – WMOグローバルイニシアチブ
-[CORDEX](https://cordex.org/) – 調整された地域気候ダウンスケーリング実験
-[GitHub – AtmosSciTools](https://github.com/AtmosSciTools) – 私たちのオープンソース研究ツール
+[計算科学研究センター](https://www.ccs.tsukuba.ac.jp/) – 所属センター
+[世界気象機関（WMO）](https://public.wmo.int/ja) – 機械学習タスクフォース
+[CORDEX](https://cordex.org/) – WCRP 地域気候ダウンスケーリング協同実験
+[GitHub – AtmosSciTools](https://github.com/AtmosSciTools) – 研究室のオープンソースツール
 [IPCC](https://www.ipcc.ch/) – 気候変動に関する政府間パネル
-[日本気象学会](https://www.metsoc.jp/) – MSJ会議および論文
+[日本気象学会](https://www.metsoc.jp/) – 所属学会

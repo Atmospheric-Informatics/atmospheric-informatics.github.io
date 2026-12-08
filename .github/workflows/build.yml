@@ -1,0 +1,68 @@
+# Rebuild the website data after every push, and once a week.
+# Edit data/*.xlsx (members, projects, gallery, news) and push: this workflow converts them to
+# data/generated/*, refreshes publications from researchmap, shrinks new photos, commits the
+# result and asks GitHub Pages to publish it. Nothing has to be run on your own computer.
+#
+# プッシュ後（および毎週）にサイトのデータを自動で再生成します。data/*.xlsx を編集してプッシュするだけで、
+# data/generated/ の更新、researchmap からの論文取得、写真の縮小、コミット、GitHub Pages への反映まで行います。
+
+name: Build site data
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/generated/**"
+  schedule:
+    - cron: "0 21 * * 0"   # every Monday 06:00 JST: refresh the publication list
+  workflow_dispatch:        # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write   # commit the generated files
+  pages: write      # request a GitHub Pages rebuild
+
+concurrency:
+  group: build-site-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow (image resizing)
+        run: pip install pillow
+
+      - name: Build data
+        run: python scripts/build-offline.py
+
+      - name: Commit generated files
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/generated assets/gallery assets/photos assets/research
+          if git diff --cached --quiet; then
+            echo "No changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Rebuild generated site data [skip ci]"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Ask GitHub Pages to publish
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true   # not needed when Pages already rebuilds on every push
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds"

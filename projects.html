@@ -4,35 +4,37 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Projects – Atmospheric Informatics Laboratory</title>
-  <meta name="description" content="Projects and research themes for the Atmospheric Informatics Laboratory, University of Tsukuba." />
+  <meta name="description" content="Funded research projects of the Atmospheric Informatics Laboratory, University of Tsukuba." />
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2312213d'/><text y='72' x='12' font-size='68'>🌐</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%233a8fc7%27/%3E%3Cg fill=%27none%27 stroke=%27white%27 stroke-width=%272%27 stroke-linecap=%27round%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2710%27/%3E%3Cpath d=%27M7 13c3-2 6-2 9 0s6 2 9 0M6 18c3.3-2 6.7-2 10 0s6.7 2 10 0%27/%3E%3C/g%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 
   <style>
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-  :root{--navy:#12213d;--navy-mid:#1c3358;--navy-light:#264573;--blue:#3a8fc7;--blue-light:#5aafe7;--sky:#e8f4fd;--white:#fff;--gray-light:#f5f7fa;--gray-mid:#e1e6ed;--gray-text:#64748b;--text:#1e293b;--accent:#f0a500;--radius:10px;--shadow:0 4px 24px rgba(18,33,61,.10);--shadow-lg:0 12px 48px rgba(18,33,61,.18);--trans:.25s ease;}
+  :root{
+    --navy:#12213d;--navy-mid:#1c3358;--blue:#3a8fc7;--blue-light:#5aafe7;--sky:#e8f4fd;--white:#fff;
+    --paper:#fbfaf7;--rule:#e4e1d9;--rule-soft:#efece6;--gray-text:#64748b;--text:#1e293b;--muted:#8a94a6;
+    --radius:10px;--trans:.25s ease;
+    /* Funding-type palette (muted, print-like) */
+    --t-kakenhi:#2f6f9f;--t-government:#3d7d6a;--t-international:#7a5a92;--t-foundation:#a87b2c;--t-industry:#5f6b7a;--t-other:#8a94a6;
+    --serif:'Merriweather','Noto Serif JP',Georgia,serif;
+  }
   html{scroll-behavior:smooth}
-  body{font-family:'Inter','Noto Sans JP',sans-serif;color:var(--text);background:var(--white);line-height:1.7;overflow-x:hidden}
+  body{font-family:'Inter','Noto Sans JP',sans-serif;color:var(--text);background:var(--paper);line-height:1.7;overflow-x:hidden}
   html[lang=ja] body{font-family:'Noto Sans JP','Inter',sans-serif}
+  html[lang=ja]{--serif:'Noto Serif JP','Merriweather',serif}
   a{color:var(--blue);text-decoration:none;transition:color var(--trans)}
-  a:hover{color:var(--blue-light)}
-  img{max-width:100%;display:block}
-  section{padding:110px 0}
-  .container{max-width:1140px;margin:0 auto;padding:0 32px}
-  .section-label{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-  .section-label::before{content:'';width:24px;height:2px;background:var(--blue);border-radius:2px;flex-shrink:0}
-  .section-title{font-family:'Merriweather',serif;font-size:2.1rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:12px}
-  html[lang=ja] .section-title{font-family:'Noto Sans JP',sans-serif}
-  .section-title span{color:var(--blue)}
-  .section-subtitle{color:var(--gray-text);font-size:1.02rem;margin-bottom:52px;max-width:580px;line-height:1.75}
+  a:hover{color:var(--navy)}
+  .container{max-width:1080px;margin:0 auto;padding:0 32px}
 
-  nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(18,33,61,.96);backdrop-filter:blur(10px);height:64px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 1px 0 rgba(255,255,255,.06),0 4px 20px rgba(0,0,0,.2);transition:background var(--trans)}
+  /* ── Nav (shared look with the other pages) ── */
+  nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(18,33,61,.96);backdrop-filter:blur(10px);height:64px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 1px 0 rgba(255,255,255,.06),0 4px 20px rgba(0,0,0,.2)}
   .nav-brand{display:flex;align-items:center;gap:12px;color:var(--white);flex-shrink:0}
-  .nav-logo{width:36px;height:36px;background:linear-gradient(135deg,#58b0ea,#3a8fc7);border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:1.12rem;box-shadow:0 4px 14px rgba(58,143,199,.35)}
-  .brand-text{display:inline-flex;align-items:baseline;gap:2px;font-size:.88rem;font-weight:560;letter-spacing:.01em;color:rgba(255,255,255,.9);line-height:1}
+  .nav-logo{width:36px;height:36px;border-radius:10px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center}
+  .nav-logo svg{width:24px;height:24px}
+  .brand-text{display:inline-flex;align-items:baseline;gap:2px;font-size:.88rem;font-weight:560;color:rgba(255,255,255,.9);line-height:1}
   .brand-initial{font-size:clamp(1.26rem,1.7vw,1.5rem);font-weight:760;line-height:1;color:rgba(255,255,255,.98)}
   .brand-word{color:rgba(255,255,255,.72)}
   .brand-gap{display:inline-block;width:.22em}
@@ -44,43 +46,72 @@
   .lang-btn{padding:5px 11px;border-radius:6px;background:transparent;border:none;color:rgba(255,255,255,.5);font-size:.76rem;font-weight:700;cursor:pointer;transition:all var(--trans);letter-spacing:.04em}
   .lang-btn.active{background:var(--blue);color:var(--white);box-shadow:0 2px 8px rgba(58,143,199,.4)}
   .lang-btn:hover:not(.active){color:var(--white);background:rgba(255,255,255,.1)}
-  .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
-  .nav-toggle span{width:22px;height:2px;background:rgba(255,255,255,.8);border-radius:2px;transition:all var(--trans)}
+  .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+  .nav-toggle span{width:22px;height:2px;background:rgba(255,255,255,.8);border-radius:2px}
 
-  /* Projects */
-  .project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,360px));gap:24px;justify-content:start}
-  .project-card{background:var(--white);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;transition:all var(--trans);border-top:4px solid var(--blue);height:100%}
-  .project-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
-  .project-card-body{padding:22px;display:flex;flex-direction:column;gap:12px;min-height:440px}
-  .project-card h3{font-size:1.05rem;font-weight:700;color:var(--navy);line-height:1.35}
-  .project-card img{width:100%;height:170px;object-fit:cover;border-radius:10px;display:block}
-  .project-summary{font-size:.9rem;color:var(--gray-text);line-height:1.65;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
-  .project-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
-  .meta-chip{display:inline-flex;align-items:center;gap:6px;background:var(--gray-light);border:1px solid var(--gray-mid);color:var(--gray-text);font-size:.73rem;font-weight:600;padding:4px 8px;border-radius:999px;line-height:1.2;max-width:100%}
-  .meta-chip-people{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .project-readmore{margin-top:auto;align-self:flex-start;font-size:.82rem;font-weight:700;color:var(--blue)}
-  .project-readmore:hover{color:var(--navy)}
+  /* ── Header ── */
+  .page-head{padding:132px 0 56px;border-bottom:1px solid var(--rule);background:linear-gradient(180deg,#fff 0%,var(--paper) 100%)}
+  .section-label{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+  .section-label::before{content:'';width:24px;height:2px;background:var(--blue);border-radius:2px}
+  .page-title{font-family:var(--serif);font-size:clamp(2rem,4vw,2.7rem);font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:16px;letter-spacing:-.01em}
+  .page-title span{color:var(--blue)}
+  .page-sub{color:var(--gray-text);font-size:1.02rem;max-width:640px;line-height:1.8}
 
-  .project-category{margin-bottom:60px}
-  .category-title{font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:20px;border-bottom:2px solid var(--blue);padding-bottom:10px}
-  .project-list{display:flex;flex-direction:column;gap:10px}
-  .project-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;background:var(--white);border:1px solid var(--gray-mid);border-radius:10px;padding:12px 14px}
-  .project-row-title{font-weight:700;color:var(--navy);font-size:.95rem;line-height:1.35}
-  .project-row-summary{font-size:.84rem;color:var(--gray-text);line-height:1.55;margin-top:4px}
-  .project-row-meta{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
-  .project-row-link{font-size:.8rem;font-weight:700;color:var(--blue)}
+  /* ── Filters ── */
+  .filters{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding:44px 0 8px}
+  .seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;background:var(--white);padding:3px}
+  .seg button{border:none;background:none;padding:6px 13px;border-radius:6px;font:inherit;font-size:.82rem;font-weight:600;color:var(--gray-text);cursor:pointer;transition:all var(--trans)}
+  .seg button.active{background:var(--navy);color:var(--white)}
+  .seg button:hover:not(.active){color:var(--navy);background:var(--rule-soft)}
 
-  @media(max-width:680px){
+  /* ── Project list ── */
+  .group{margin-top:34px}
+  .group-title{display:flex;align-items:baseline;gap:12px;font-family:var(--serif);font-size:1.12rem;color:var(--navy);padding-bottom:10px;border-bottom:2px solid var(--navy);margin-bottom:6px}
+  .proj{display:grid;grid-template-columns:132px minmax(0,1fr);gap:28px;padding:24px 0;border-bottom:1px solid var(--rule)}
+  .proj-period{font-variant-numeric:tabular-nums;color:var(--gray-text);font-size:.86rem;line-height:1.5;padding-top:3px}
+  .proj-period b{display:block;font-family:var(--serif);font-size:1.02rem;color:var(--navy);font-weight:700}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:9px}
+  .tag{display:inline-flex;align-items:center;gap:6px;font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--rule);color:var(--gray-text);background:var(--white)}
+  html[lang=ja] .tag{letter-spacing:.02em}
+  .tag-type{color:var(--c);border-color:color-mix(in srgb,var(--c) 35%,transparent);background:color-mix(in srgb,var(--c) 7%,white)}
+  .tag-type::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--c)}
+  .tag-pi{background:var(--navy);border-color:var(--navy);color:var(--white)}
+  .proj-title{font-family:var(--serif);font-size:1.12rem;font-weight:700;color:var(--navy);line-height:1.45;margin-bottom:10px}
+  .proj-title a{color:inherit}
+  .proj-title a:hover{color:var(--blue)}
+  .proj-summary{font-size:.92rem;color:var(--gray-text);margin-bottom:10px;max-width:720px}
+  .meta{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font-size:.86rem;max-width:760px}
+  .meta dt{color:var(--muted);font-weight:600;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;padding-top:2px}
+  html[lang=ja] .meta dt{letter-spacing:.02em}
+  .meta dd{color:var(--text)}
+  .progress{display:flex;align-items:center;gap:12px;margin-top:12px;font-size:.76rem;color:var(--muted);font-variant-numeric:tabular-nums}
+  .progress-track{flex:0 1 220px;height:4px;background:var(--rule-soft);border-radius:4px;overflow:hidden}
+  .progress-fill{height:100%;background:var(--c);border-radius:4px}
+  .empty{padding:40px 0;color:var(--muted);text-align:center}
+
+  .source{margin:48px 0 80px;font-size:.8rem;color:var(--muted)}
+  footer{padding:48px 0;background:var(--navy);color:rgba(255,255,255,.65);text-align:center}
+
+  @media(max-width:760px){
     .nav-links{display:none}
     .nav-toggle{display:flex}
-    .project-grid{grid-template-columns:1fr}
+    .nav-links.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--navy);padding:14px 20px;gap:3px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+    .container{padding:0 16px}
+    nav{padding:0 16px}
+    .brand-text{display:none}
+    .page-head{padding:104px 0 40px}
+    .proj{grid-template-columns:1fr;gap:8px}
+    .proj-period b{display:inline;margin-right:6px}
   }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
   </style>
+  <!-- Data for opening this page by double-click (file://) / ダブルクリックで開くためのデータ. Generated by scripts/build-offline.py -->
+  <script src="data/generated/offline.js"></script>
 </head>
 <body>
 <nav>
   <div class="nav-brand">
-    <div class="nav-logo">🌐</div>
+    <div class="nav-logo"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="11.5"/><path d="M5.5 12.5c3.5-2.2 7-2.2 10.5 0s7 2.2 10.5 0M4.6 17.5c3.8-2.4 7.6-2.4 11.4 0s7.6 2.4 11.4 0M7.5 22.5c2.8-1.6 5.7-1.6 8.5 0s5.7 1.6 8.5 0"/></svg></div>
     <span class="brand-text"><span class="brand-initial">A</span><span class="brand-word">tmospheric</span><span class="brand-gap"></span><span class="brand-initial">I</span><span class="brand-word">nformatics Lab</span></span>
   </div>
   <div class="nav-right">
@@ -89,149 +120,146 @@
       <a href="members.html" data-i18n="nav_members">Members</a>
       <a href="projects.html" class="active" data-i18n="nav_projects">Projects</a>
       <a href="index.html#news" data-i18n="nav_news">News</a>
-      <a href="index.html#publications" data-i18n="nav_publications">Publications</a>
-      <a href="index.html#gallery" data-i18n="nav_gallery">Gallery</a>
+      <a href="publications.html" data-i18n="nav_publications">Publications</a>
       <a href="index.html#join" data-i18n="nav_join">Join Us</a>
     </div>
     <div class="lang-switcher">
       <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       <button class="lang-btn" id="btn-ja" onclick="switchLang('ja')">日本語</button>
     </div>
-    <div class="nav-toggle" onclick="toggleNav()" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </div>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<section id="projects">
+<header class="page-head">
   <div class="container">
-    <div class="anim">
-      <div class="section-label" data-i18n="label_research">What We Do</div>
-      <h2 class="section-title" data-i18n-html="research_title">Research <span>Areas</span></h2>
-      <p class="section-subtitle" data-i18n="research_subtitle"></p>
-    </div>
-    <div class="project-grid" id="project-grid"></div>
+    <div class="section-label" data-i18n="proj_label">Research Projects</div>
+    <h1 class="page-title" data-i18n-html="proj_title">Funded <span>Research</span></h1>
+    <p class="page-sub" data-i18n="proj_subtitle"></p>
   </div>
-</section>
+</header>
 
-<footer style="padding:48px 0;background:var(--navy);color:rgba(255,255,255,.65);text-align:center;">
+<main class="container">
+  <div class="filters">
+    <div class="seg" id="f-status" role="group"></div>
+    <div class="seg" id="f-role" role="group"></div>
+  </div>
+  <div id="list"></div>
+
+  <p class="source"><a href="https://trios.tsukuba.ac.jp/researcher/0000004328" target="_blank" rel="noopener noreferrer" data-i18n="proj_source">Source: TRIOS</a></p>
+</main>
+
+<footer>
   <div class="container">
-    <p style="margin-bottom:8px;">Center for Computational Sciences, University of Tsukuba</p>
-    <p style="font-size:.9rem;">&copy; <span id="year"></span> Atmospheric Informatics Laboratory</p>
+    <p style="margin-bottom:8px;" data-i18n="footer_affiliation">Center for Computational Sciences, University of Tsukuba</p>
+    <p style="font-size:.9rem;">&copy; <span id="year"></span> <span data-i18n="lab_name">Atmospheric Informatics Laboratory</span></p>
   </div>
 </footer>
 
 <script>
 let lang = (localStorage.getItem('lang') || navigator.language || 'en').startsWith('ja') ? 'ja' : 'en';
 let ui = {};
+let projects = [];
+const filter = { status: 'all', role: 'all' };
+const TYPES = ['kakenhi', 'government', 'international', 'foundation', 'industry', 'other'];
 
 function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}
-async function fetchFile(path){try{const r=await fetch(path);if(!r.ok) throw new Error(r.status);return await r.text()}catch(e){console.warn('Could not load',path,e.message);return null}}
-
+async function fetchFile(path){if(location.protocol==='file:'){const t=window.OFFLINE_DATA?.[path];if(t==null) console.warn('Missing offline data for',path,'- run scripts/build-offline.py');return t??null}try{const r=await fetch(path);if(!r.ok) throw new Error(r.status);return await r.text()}catch(e){console.warn('Could not load',path,e.message);return null}}
 function applyUI(){const t=ui[lang];if(!t) return;document.querySelectorAll('[data-i18n]').forEach(el=>{if(t[el.dataset.i18n]!==undefined) el.textContent=t[el.dataset.i18n]});document.querySelectorAll('[data-i18n-html]').forEach(el=>{if(t[el.dataset.i18nHtml]!==undefined) el.innerHTML=t[el.dataset.i18nHtml]});document.documentElement.lang=lang;document.getElementById('btn-en').classList.toggle('active',lang==='en');document.getElementById('btn-ja').classList.toggle('active',lang==='ja');}
 
-function parseSections(text){
-  const categories = {};
-  let currentCategory = null;
-  let currentProject = null;
-  text.split('\n').forEach(line => {
-    const h2 = line.match(/^##\s+(.+)/);
-    const h3 = line.match(/^###\s+(.+)/);
-    if (h2) {
-      currentCategory = h2[1].trim();
-      categories[currentCategory] = {};
-      currentProject = null;
-    } else if (h3 && currentCategory) {
-      const heading = h3[1].trim();
-      if (/^image$/i.test(heading) && currentProject) {
-        // Keep the image marker inside the current project block.
-        categories[currentCategory][currentProject].push(line);
-      } else {
-        currentProject = heading;
-        categories[currentCategory][currentProject] = [];
-      }
-    } else if (currentProject && currentCategory) {
-      categories[currentCategory][currentProject].push(line);
-    }
-  });
-  return categories;
-}
-
-async function switchLang(l){if(l===lang) return;lang=l;localStorage.setItem('lang',lang);applyUI();loadProjects();}
+const T = (k) => ui[lang]?.[k] ?? ui.en?.[k] ?? k;
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pick = (row, key) => {
+  const en = (row[`${key}_en`] || '').trim(), ja = (row[`${key}_ja`] || '').trim();
+  return lang === 'ja' ? (ja || en) : (en || ja);
+};
+// Current language only, no fallback (for optional fields, so pages don't mix languages).
+const pickStrict = (row, key) => (row[`${key}_${lang}`] || '').trim();
+// "2026-05" -> month index; end months count as the whole month.
+const ym = (s) => { const m = /^(\d{4})-(\d{1,2})/.exec(s || ''); return m ? (+m[1]) * 12 + (+m[2] - 1) : null; };
+const fmtYM = (i) => i == null ? '' : `${Math.floor(i / 12)}.${String(i % 12 + 1).padStart(2, '0')}`;
+const now = new Date();
+const NOW = now.getFullYear() * 12 + now.getMonth();
 
 async function loadProjects(){
-  const fullText = await fetchFile('data/projects.md');
-  if (!fullText) return;
-  // Extract the block for the current language (# en / # ja)
-  const langBlockMatch = fullText.match(new RegExp(`# ${lang}\n([\\s\\S]*?)(?=\n# \\w|$)`));
-  const text = langBlockMatch ? langBlockMatch[1] : fullText;
-  const categories = parseSections(text);
-  const container = document.querySelector('.container');
-  const originalGrid = document.getElementById('project-grid');
-  if (originalGrid) originalGrid.remove();
-  container.querySelectorAll('.project-category').forEach(el => el.remove());
-  Object.entries(categories).forEach(([catTitle, projects]) => {
-    const isFinished = /finished|完了/i.test(catTitle);
-    const catDiv = document.createElement('div');
-    catDiv.className = 'project-category';
-    catDiv.innerHTML = `<h3 class="category-title">${catTitle}</h3><div class="${isFinished?'project-list':'project-grid'}"></div>`;
-    const listEl = catDiv.querySelector(isFinished ? '.project-list' : '.project-grid');
-    Object.entries(projects).forEach(([title, lines]) => {
-      const content = lines.join('\n').trim();
-      if (!content) return;
-      const imageMatch = content.match(/###\s*Image\s*\n([\s\S]*)$/i);
-      let image = '';
-      let body = content;
-      if (imageMatch) {
-        image = imageMatch[1].trim().split('\n')[0].trim();
-        body = content.replace(/###\s*Image[\s\S]*$/i, '').trim();
-      }
-
-      const statusMatch = body.match(/\*\*(Status|状況):\*\*\s*(.+)/i);
-      const peopleMatch = body.match(/\*\*(Key people|主要メンバー):\*\*\s*(.+)/i);
-      const linkMatch = body.match(/\*\*(Link|リンク):\*\*\s*(https?:\/\/\S+)/i);
-      const overviewMatch = body.match(/\*\*(Overview|概要):\*\*\s*([\s\S]*?)(?=\n\s*-\s*\*\*|$)/i);
-
-      const status = statusMatch ? statusMatch[2].trim() : '';
-      const people = peopleMatch ? peopleMatch[2].trim() : '';
-      const link = linkMatch ? linkMatch[2].trim() : '';
-      const periodM = status.match(/[\(（]([^\)）]+)[\)）]/);
-      const period = periodM ? periodM[1].trim() : '';
-      const summary = overviewMatch ? overviewMatch[2].replace(/\s+/g,' ').trim() : body.replace(/\n+/g,' ').trim();
-
-      if(isFinished) {
-        const chips = `${status?`<span class="meta-chip">${status}</span>`:''}${period?`<span class="meta-chip">${period}</span>`:''}${people?`<span class="meta-chip meta-chip-people">${people}</span>`:''}`;
-        const action = link ? `<a class="project-row-link" href="${link}" target="_blank" rel="noopener noreferrer">Read more</a>` : '';
-        const summaryHtml = summary ? `<div class="project-row-summary">${summary}</div>` : '';
-        listEl.innerHTML += `<div class="project-row anim"><div><div class="project-row-title">${title}</div>${summaryHtml}${chips?`<div class="project-row-meta" style="justify-content:flex-start;margin-top:6px">${chips}</div>`:''}</div>${action}</div>`;
-      } else {
-        const imgHtml = image ? `<img src="${image}" alt="${title}" loading="lazy" onerror="this.style.display='none'">` : '';
-        const chips = `${status?`<span class="meta-chip">${status}</span>`:''}${period?`<span class="meta-chip">${period}</span>`:''}${people?`<span class="meta-chip meta-chip-people">${people}</span>`:''}`;
-        const readMore = link ? `<a class="project-readmore" href="${link}" target="_blank" rel="noopener noreferrer">Read more</a>` : '';
-        listEl.innerHTML += `<div class="project-card anim"><div class="project-card-body">${imgHtml}<h3>${title}</h3><p class="project-summary">${summary}</p>${chips?`<div class="project-meta">${chips}</div>`:''}${readMore}</div></div>`;
-      }
-    });
-    container.appendChild(catDiv);
-  });
+  const text = await fetchFile('data/generated/projects.csv');
+  if (!text) return;
+  const { data } = Papa.parse(text.trim(), { header: true, skipEmptyLines: true });
+  projects = data
+    .filter(r => (r.active || 'TRUE').trim().toUpperCase() !== 'FALSE' && ((r.title_en || '').trim() || (r.title_ja || '').trim()))
+    .map((r, i) => {
+      const start = ym(r.start), end = ym(r.end);
+      const status = start != null && NOW < start ? 'upcoming' : end != null && NOW > end ? 'completed' : 'ongoing';
+      const type = TYPES.includes((r.type || '').trim()) ? r.type.trim() : 'other';
+      return { r, i, start, end, status, type, role: (r.role || '').trim() === 'pi' ? 'pi' : 'co' };
+    })
+    .sort((a, b) => ({ ongoing: 0, upcoming: 1, completed: 2 }[a.status] - { ongoing: 0, upcoming: 1, completed: 2 }[b.status])
+                    || (b.start ?? 0) - (a.start ?? 0));
+  render();
 }
 
-async function highlightActiveNav() {
-  const path = window.location.pathname.split('/').pop();
-  const links = document.querySelectorAll('.nav-links a');
-  links.forEach(a => a.classList.remove('active'));
-  if(!path || path === '' || path === 'index.html' || path === '/') {
-    document.querySelector('.nav-links a[href="index.html"]').classList.add('active');
-  } else {
-    const target = document.querySelector(`.nav-links a[href$="${path}"]`);
-    if(target) target.classList.add('active');
+function render(){
+  renderFilters();
+  renderList();
+}
+
+function renderFilters(){
+  const seg = (id, key, opts) => {
+    document.getElementById(id).innerHTML = opts.map(([v, label]) =>
+      `<button class="${filter[key] === v ? 'active' : ''}" aria-pressed="${filter[key] === v}" onclick="setFilter('${key}','${v}')">${esc(label)}</button>`).join('');
+  };
+  seg('f-status', 'status', [['all', T('proj_filter_all')], ['ongoing', T('proj_ongoing')], ['completed', T('proj_completed')]]);
+  seg('f-role', 'role', [['all', T('proj_filter_all')], ['pi', T('proj_role_pi')], ['co', T('proj_role_co')]]);
+}
+
+function setFilter(key, v){ filter[key] = v; renderFilters(); renderList(); }
+
+function renderList(){
+  const shown = projects.filter(p =>
+    (filter.status === 'all' || p.status === filter.status || (filter.status === 'ongoing' && p.status === 'upcoming')) &&
+    (filter.role === 'all' || p.role === filter.role));
+  const list = document.getElementById('list');
+  if (!shown.length) { list.innerHTML = `<p class="empty">${esc(T('proj_empty'))}</p>`; return; }
+  list.innerHTML = ['ongoing', 'upcoming', 'completed'].map(st => {
+    const items = shown.filter(p => p.status === st);
+    if (!items.length) return '';
+    return `<section class="group"><h2 class="group-title">${esc(T('proj_' + st))}</h2>${items.map(card).join('')}</section>`;
+  }).join('');
+}
+
+function card(p){
+  const r = p.r;
+  const title = pick(r, 'title');
+  const link = (r.link || '').trim();
+  const funder = pick(r, 'funder'), program = pick(r, 'program');
+  const pi = pickStrict(r, 'pi'), summary = pickStrict(r, 'summary');
+  const funding = [funder, program].filter(Boolean).map(esc).join(' — ');
+  let progress = '';
+  if (p.status === 'ongoing' && p.start != null && p.end != null) {
+    const total = p.end - p.start + 1, done = Math.min(total, NOW - p.start + 1);
+    progress = `<div class="progress"><div class="progress-track"><div class="progress-fill" style="width:${(done / total * 100).toFixed(1)}%"></div></div>${esc(T('proj_progress').replace('{a}', done).replace('{b}', total))}</div>`;
   }
+  return `<article class="proj" id="p-${p.i}" style="--c:var(--t-${p.type})">
+    <div class="proj-period"><b>${fmtYM(p.start)}</b>– ${fmtYM(p.end) || '…'}</div>
+    <div>
+      <div class="tags"><span class="tag tag-type">${esc(T('proj_type_' + p.type))}</span>${p.role === 'pi' ? `<span class="tag tag-pi">${esc(T('proj_role_pi'))}</span>` : `<span class="tag">${esc(T('proj_role_co'))}</span>`}</div>
+      <h3 class="proj-title">${link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>` : esc(title)}</h3>
+      ${summary ? `<p class="proj-summary">${esc(summary)}</p>` : ''}
+      <dl class="meta">
+        ${funding ? `<dt>${esc(T('proj_funding'))}</dt><dd>${funding}</dd>` : ''}
+        ${pi ? `<dt>${esc(T('proj_pi'))}</dt><dd>${esc(pi)}</dd>` : ''}
+      </dl>
+      ${progress}
+    </div>
+  </article>`;
 }
+
+async function switchLang(l){ if (l === lang) return; lang = l; localStorage.setItem('lang', lang); applyUI(); render(); }
 
 async function boot(){
   ui = JSON.parse(await fetchFile('data/ui.json') || '{}');
   applyUI();
-  document.getElementById('year').textContent=new Date().getFullYear();
-  highlightActiveNav();
+  document.getElementById('year').textContent = now.getFullYear();
   await loadProjects();
 }
 boot();

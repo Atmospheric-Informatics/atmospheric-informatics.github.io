@@ -1,0 +1,13 @@
+name_en,name_ja,category,enrolled,finish,photo,research_area_en,research_area_ja,thesis_phd_en,thesis_phd_ja,thesis_master_en,thesis_master_ja,thesis_ug_en,thesis_ug_ja,personal_desc_en,personal_desc_ja,personal_page,graduated,degree,now_en,now_ja,sub_role_en,sub_role_ja,active
+Doan Quang Van,Doan Quang Van,pi,,,doan.jpg,Atmospheric informatics; numerical modeling; extreme events; climate change,大気情報学・都市気候AI,,,,,,,Integrating AI and physics for atmospheric science.,AIと物理に基づく気候リスク研究に取り組んでいます。,https://atmospheric-informatics.github.io/,,,,,Associate Professor,准教授,TRUE
+Miyuki Nakasendo,中仙道　美雪,as,,,,,,,,,,,,,,,,,,,,,TRUE
+Xue Lingbo,Xue Lingbo,postdoc,,,,"WRF, HRLDAS","WRF, HRLDAS",,,,,,,,,,,,,,,,TRUE
+Nguyen Vinh Binh,Nguyen Vinh Binh,phd,2026-04,,,"Complex network, heatwaves",複雑ネットワーク、熱波,To be decided,未定,Complex network to understand atmospheric teleconnection of heatwave events in the tropics.,,Attribution of rainfall to synoptic weather patterns using Structural Self-organizing Map (S-SOM) .,,,,,,,,,,,TRUE
+HARRINGTON-TSUNOGAI John,ハリントン 角替 穣恩,master,2025-04,,,,,,,Development of Visualization in Climate Change Through Global Climate Analogues.,気候アナログを用いた全球的な気候変動の可視化手法,,,,,,,,,,,,TRUE
+NAKAMURA Koki,中村 洸貴,master,2025-04,,,,,,,Exploring the Technological Possibility of AI-Based Climate Downscaling Using Convolutional Neural Networks.,畳み込みニューラルネットワークによる気候ダウンスケーリング手法の開拓,,,,,,,,,,,,TRUE
+SASAGAWA Yusuke,笹川 由佑,master,2025-04,,,,,,,Research of uncertainty of Intensity -Duration-Frequency (IDF) curves in Japan.,,,,,,,,,,,,,TRUE
+YUASA Mamoru,湯浅 衛,master,2025-04,,,,,,,Estimation of Land Surface Conditions Using Land Surface Models and Institutional Verification.,地表面物理モデルを用いた陸面状態の推定と精度評価,,,,,,,,,,,,TRUE
+PAUDEL Achyut,PAUDEL Achyut,master,2025-09,,,,,,,Projected Shifts in Köppen Climate Zones over South Asia: An Elevation-Sensitive Analysis,,,,,,,,,,,,,TRUE
+NISHIWAKI Minoru,西脇稔,master,2026-04,,,,,,,,,,,,,,,,,,,,TRUE
+AZHARI Sakina Fadiya,AZHARI Sakina Fadiya,ug,2023-04,,,,,,,,,,,,,,,,,,,,TRUE
+Vitanova Lidia,Vitanova Lidia,visit,,,,Urban digital twins,都市デジタルツイン,,,,,,,,,,,,,,,,TRUE

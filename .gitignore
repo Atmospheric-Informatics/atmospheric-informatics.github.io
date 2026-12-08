@@ -1,0 +1,5 @@
+.DS_Store
+# Excel lock files while a workbook is open
+~$*
+# Python cache
+__pycache__/

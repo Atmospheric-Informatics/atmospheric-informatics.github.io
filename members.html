@@ -6,32 +6,31 @@
   <title>Members – Atmospheric Informatics Laboratory</title>
   <meta name="description" content="Team members of the Atmospheric Informatics Laboratory, University of Tsukuba." />
 
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2312213d'/><text y='72' x='12' font-size='68'>🌐</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%233a8fc7%27/%3E%3Cg fill=%27none%27 stroke=%27white%27 stroke-width=%272%27 stroke-linecap=%27round%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2710%27/%3E%3Cpath d=%27M7 13c3-2 6-2 9 0s6 2 9 0M6 18c3.3-2 6.7-2 10 0s6.7 2 10 0%27/%3E%3C/g%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 
   <style>
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-  :root{--navy:#12213d;--navy-mid:#1c3358;--navy-light:#264573;--blue:#3a8fc7;--blue-light:#5aafe7;--sky:#e8f4fd;--white:#fff;--gray-light:#f5f7fa;--gray-mid:#e1e6ed;--gray-text:#64748b;--text:#1e293b;--accent:#f0a500;--radius:10px;--shadow:0 4px 24px rgba(18,33,61,.10);--shadow-lg:0 12px 48px rgba(18,33,61,.18);--trans:.25s ease;}
+  :root{
+    --navy:#12213d;--navy-mid:#1c3358;--blue:#3a8fc7;--blue-light:#5aafe7;--sky:#e8f4fd;--white:#fff;
+    --paper:#fbfaf7;--rule:#e4e1d9;--rule-soft:#efece6;--gray-text:#64748b;--text:#1e293b;--muted:#8a94a6;
+    --radius:10px;--trans:.25s ease;--serif:'Merriweather','Noto Serif JP',Georgia,serif;
+  }
   html{scroll-behavior:smooth}
-  body{font-family:'Inter','Noto Sans JP',sans-serif;color:var(--text);background:var(--white);line-height:1.7;overflow-x:hidden}
+  html[lang=ja]{--serif:'Noto Serif JP','Merriweather',serif}
+  body{font-family:'Inter','Noto Sans JP',sans-serif;color:var(--text);background:var(--paper);line-height:1.7;overflow-x:hidden}
   html[lang=ja] body{font-family:'Noto Sans JP','Inter',sans-serif}
   a{color:var(--blue);text-decoration:none;transition:color var(--trans)}
-  a:hover{color:var(--blue-light)}
+  a:hover{color:var(--navy)}
   img{max-width:100%;display:block}
-  section{padding:110px 0}
-  .container{max-width:1140px;margin:0 auto;padding:0 32px}
-  .section-label{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-  .section-label::before{content:'';width:24px;height:2px;background:var(--blue);border-radius:2px;flex-shrink:0}
-  .section-title{font-family:'Merriweather',serif;font-size:2.1rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:12px}
-  html[lang=ja] .section-title{font-family:'Noto Sans JP',sans-serif}
-  .section-title span{color:var(--blue)}
-  .section-subtitle{color:var(--gray-text);font-size:1.02rem;margin-bottom:52px;max-width:580px;line-height:1.75}
+  .container{max-width:1080px;margin:0 auto;padding:0 32px}
 
   nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(18,33,61,.96);backdrop-filter:blur(10px);height:64px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 1px 0 rgba(255,255,255,.06),0 4px 20px rgba(0,0,0,.2);transition:background var(--trans)}
   .nav-brand{display:flex;align-items:center;gap:12px;color:var(--white);flex-shrink:0}
-  .nav-logo{width:36px;height:36px;background:linear-gradient(135deg,#58b0ea,#3a8fc7);border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:1.12rem;box-shadow:0 4px 14px rgba(58,143,199,.35)}
+  .nav-logo{width:36px;height:36px;border-radius:10px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center}
+  .nav-logo svg{width:24px;height:24px}
   .brand-text{display:inline-flex;align-items:baseline;gap:2px;font-size:.88rem;font-weight:560;letter-spacing:.01em;color:rgba(255,255,255,.9);line-height:1}
   .brand-initial{font-size:clamp(1.26rem,1.7vw,1.5rem);font-weight:760;line-height:1;color:rgba(255,255,255,.98)}
   .brand-word{color:rgba(255,255,255,.72)}
@@ -47,40 +46,107 @@
   .nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
   .nav-toggle span{width:22px;height:2px;background:rgba(255,255,255,.8);border-radius:2px;transition:all var(--trans)}
 
-  .team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:24px}
-  .member-group-label{grid-column:1/-1;font-size:1.05rem;font-weight:700;color:var(--navy);margin-top:18px;margin-bottom:10px;border-bottom:1px solid rgba(0,0,0,.08);padding-bottom:6px}
-  .member-card{text-align:center;transition:all var(--trans)}
-  .member-card a{display:block;text-decoration:none}
-  .member-photo-wrap{width:124px;height:124px;margin:0 auto 14px;position:relative}
-  .member-photo-wrap img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid rgba(58,143,199,.35);transition:all var(--trans);background:var(--navy-light)}
-  .member-card:hover .member-photo-wrap img{border-color:var(--blue-light);box-shadow:0 0 0 5px rgba(58,143,199,.18),0 8px 20px rgba(0,0,0,.3)}
-  .member-overlay{position:absolute;inset:0;border-radius:50%;background:rgba(58,143,199,0);display:flex;align-items:center;justify-content:center;transition:all var(--trans)}
-  .member-card:hover .member-overlay{background:rgba(58,143,199,.18)}
-  .member-overlay span{color:white;font-size:1.1rem;opacity:0;transition:opacity var(--trans)}
-  .member-card:hover .member-overlay span{opacity:1}
-  .member-placeholder{width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,#eaf4ff,#d6e9fb);display:flex;align-items:center;justify-content:center;font-size:2rem;color:rgba(38,69,115,.42);border:3px solid rgba(58,143,199,.28)}
-  .member-name{font-size:.95rem;font-weight:600;color:var(--navy);margin-bottom:4px}
-  .member-role{font-size:.8rem;color:var(--blue-light);font-weight:500}
-  .member-subrole{font-size:.76rem;color:var(--blue);font-weight:600;margin-top:3px}
-  .member-bio{font-size:.75rem;color:rgba(0,0,0,.6);margin-top:5px;line-height:1.5}
-  .member-meta{margin-top:7px;text-align:left;display:flex;flex-direction:column;gap:4px}
-  .member-meta-line{font-size:.73rem;color:rgba(0,0,0,.58);line-height:1.45}
-  .member-meta-label{color:var(--blue);font-weight:600;margin-right:4px}
-  .member-personal{font-size:.73rem;color:rgba(0,0,0,.6);margin-top:7px;line-height:1.45;text-align:left}
-  .member-links{margin-top:8px;text-align:left}
-  .member-link{font-size:.74rem;color:var(--blue);text-decoration:none;border-bottom:1px dashed rgba(58,143,199,.55)}
-  .member-link:hover{color:var(--navy);border-bottom-color:rgba(18,33,61,.55)}
+  .nav-toggle{background:none;border:none}
 
-  @media(max-width:680px){
+  /* ── Header ── */
+  .page-head{padding:132px 0 52px;border-bottom:1px solid var(--rule);background:linear-gradient(180deg,#fff 0%,var(--paper) 100%)}
+  .section-label{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+  html[lang=ja] .section-label{letter-spacing:.06em}
+  .section-label::before{content:'';width:24px;height:2px;background:var(--blue);border-radius:2px}
+  .page-title{font-family:var(--serif);font-size:clamp(2rem,4vw,2.7rem);font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:16px;letter-spacing:-.01em}
+  .page-title span{color:var(--blue)}
+  .page-sub{color:var(--gray-text);font-size:1.02rem;max-width:640px;line-height:1.8}
+
+  /* ── Head-count strip ── */
+  .stats{display:flex;flex-wrap:wrap;margin-top:40px;border-top:1px solid var(--rule)}
+  .stat{padding:18px 32px 2px 0}
+  .stat + .stat{padding-left:32px;border-left:1px solid var(--rule)}
+  .stat-num{font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--navy);line-height:1.1;font-variant-numeric:lining-nums tabular-nums}
+  .stat-label{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  html[lang=ja] .stat-label{letter-spacing:.02em;font-size:.76rem}
+
+  /* ── Groups ── */
+  .team{padding:12px 0 88px}
+  .group{margin-top:48px}
+  .group-title{font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--navy);padding-bottom:10px;border-bottom:2px solid var(--navy)}
+  .people{display:flex;flex-direction:column}
+  /* One person per row: avatar | name | details (wide column for thesis titles) */
+  .person{display:grid;grid-template-columns:56px 240px minmax(0,1fr);gap:24px;align-items:start;padding:22px 0;border-bottom:1px solid var(--rule)}
+  .person.no-details{align-items:center}
+  .avatar{width:56px;height:56px;border-radius:50%;overflow:hidden;background:var(--sky);color:var(--navy);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:.98rem;letter-spacing:.02em;border:1px solid var(--rule)}
+  .avatar img{width:100%;height:100%;object-fit:cover}
+  .person-head{padding-top:4px}
+  .person-name{font-family:var(--serif);font-size:1.02rem;font-weight:700;color:var(--navy);line-height:1.4}
+  .person-name a{color:inherit}
+  .person-name a:hover{color:var(--blue)}
+  .grade{display:inline-block;margin-top:6px;font-size:.68rem;font-weight:700;letter-spacing:.04em;color:var(--gray-text);border:1px solid var(--rule);background:var(--white);border-radius:999px;padding:1px 9px}
+  .person-role{font-size:.85rem;color:var(--blue);font-weight:600;margin-top:2px}
+  .details{display:flex;flex-direction:column;gap:12px;padding-top:4px}
+  .detail dt{color:var(--muted);font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+  html[lang=ja] .detail dt{letter-spacing:.02em;font-size:.72rem}
+  .detail dd{font-size:.94rem;color:var(--text);line-height:1.6}
+  .detail.thesis dd{font-family:var(--serif);font-size:.96rem;color:var(--navy)}
+  .person-link{display:inline-flex;align-items:center;gap:5px;font-size:.84rem;font-weight:600}
+  .person-link svg{width:14px;height:14px}
+
+  .subgroup{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:.98rem;font-weight:700;color:var(--blue);padding:26px 0 4px;font-variant-numeric:lining-nums tabular-nums}
+  .subgroup::after{content:'';flex:1;border-top:1px dashed var(--rule)}
+  .group .subgroup:first-child{padding-top:16px}
+  .subgroup + .person{padding-top:12px}
+  .by-year .grade{display:none}
+
+  /* Alumni: compact rows grouped by graduation year */
+  .alum{display:grid;grid-template-columns:56px 240px minmax(0,1fr);gap:24px;align-items:start;padding:18px 0;border-bottom:1px solid var(--rule)}
+  .alum-year{font-family:var(--serif);font-weight:700;color:var(--muted);font-size:.98rem;padding-top:4px;font-variant-numeric:lining-nums tabular-nums}
+  .alum .details{gap:8px}
+
+  /* PI: one larger entry */
+  .person.lead{grid-template-columns:168px minmax(0,1fr);gap:36px;padding:30px 0}
+  .person.lead .avatar{width:168px;height:200px;border-radius:var(--radius);font-size:2.2rem}
+  .person.lead .person-name{font-size:1.45rem}
+  .person.lead .person-role{font-size:.95rem}
+  .person.lead .bio{font-size:.98rem;color:var(--gray-text);line-height:1.8;margin:12px 0 4px;max-width:640px}
+  .person.lead .details{padding-top:12px;max-width:640px}
+
+  .honours{margin-top:22px;max-width:640px}
+  .honours h4{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  html[lang=ja] .honours h4{letter-spacing:.04em;font-size:.76rem}
+  .honours ol{list-style:none;border-top:1px solid var(--rule)}
+  .honours li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;padding:8px 0;border-bottom:1px solid var(--rule-soft);font-size:.9rem;line-height:1.5}
+  .honours .yr{color:var(--muted);font-variant-numeric:tabular-nums}
+  .honours .org{color:var(--gray-text)}
+  .honours a{color:var(--navy);font-weight:600}
+  .honours a:hover{color:var(--blue)}
+  footer{padding:48px 0;background:var(--navy);color:rgba(255,255,255,.65);text-align:center}
+
+  @media(max-width:760px){
     .nav-links{display:none}
     .nav-toggle{display:flex}
+    .nav-links.open{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--navy);padding:14px 20px;gap:3px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+    nav{padding:0 16px}
+    .brand-text{display:none}
+    .container{padding:0 16px}
+    .page-head{padding:104px 0 40px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr)}
+    .stat,.stat + .stat{padding:14px 10px 2px 0;border-left:none}
+    .stat:nth-child(n+4){border-top:1px solid var(--rule)}
+    .person{grid-template-columns:48px minmax(0,1fr);gap:4px 16px}
+    .person .avatar{width:48px;height:48px;font-size:.9rem}
+    .person .details{grid-column:2;padding-top:8px}
+    .person.lead{grid-template-columns:1fr;gap:18px}
+    .person.lead .details{grid-column:auto}
+    .alum{grid-template-columns:48px minmax(0,1fr);gap:4px 16px}
+    .alum .details{grid-column:2;padding-top:6px}
+    .person.lead .avatar{width:120px;height:144px}
   }
   </style>
+  <!-- Data for opening this page by double-click (file://) / ダブルクリックで開くためのデータ. Generated by scripts/build-offline.py -->
+  <script src="data/generated/offline.js"></script>
 </head>
 <body>
 <nav>
   <div class="nav-brand">
-    <div class="nav-logo">🌐</div>
+    <div class="nav-logo"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="11.5"/><path d="M5.5 12.5c3.5-2.2 7-2.2 10.5 0s7 2.2 10.5 0M4.6 17.5c3.8-2.4 7.6-2.4 11.4 0s7.6 2.4 11.4 0M7.5 22.5c2.8-1.6 5.7-1.6 8.5 0s5.7 1.6 8.5 0"/></svg></div>
     <span class="brand-text"><span class="brand-initial">A</span><span class="brand-word">tmospheric</span><span class="brand-gap"></span><span class="brand-initial">I</span><span class="brand-word">nformatics Lab</span></span>
   </div>
   <div class="nav-right">
@@ -89,35 +155,32 @@
       <a href="members.html" data-i18n="nav_members">Members</a>
       <a href="projects.html" data-i18n="nav_projects">Projects</a>
       <a href="index.html#news" data-i18n="nav_news">News</a>
-      <a href="index.html#publications" data-i18n="nav_publications">Publications</a>
-      <a href="index.html#gallery" data-i18n="nav_gallery">Gallery</a>
+      <a href="publications.html" data-i18n="nav_publications">Publications</a>
       <a href="index.html#join" data-i18n="nav_join">Join Us</a>
     </div>
     <div class="lang-switcher">
       <button class="lang-btn active" id="btn-en" onclick="switchLang('en')">EN</button>
       <button class="lang-btn" id="btn-ja" onclick="switchLang('ja')">日本語</button>
     </div>
-    <div class="nav-toggle" onclick="toggleNav()" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </div>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<section id="members">
+<header class="page-head">
   <div class="container">
-    <div class="anim">
-      <div class="section-label" data-i18n="label_team">People</div>
-      <h2 class="section-title" data-i18n-html="team_title">Our <span>Team</span></h2>
-      <p class="section-subtitle" data-i18n="team_subtitle"></p>
-    </div>
-    <div class="team-grid" id="team-grid"></div>
+    <div class="section-label" data-i18n="label_team">People</div>
+    <h1 class="page-title" data-i18n-html="team_title">Our <span>Team</span></h1>
+    <p class="page-sub" data-i18n="team_subtitle"></p>
+    <div class="stats" id="stats"></div>
   </div>
-</section>
+</header>
 
-<footer style="padding:48px 0;background:var(--navy);color:rgba(255,255,255,.65);text-align:center;">
+<main class="container team" id="team-grid"></main>
+
+<footer>
   <div class="container">
-    <p style="margin-bottom:8px;">Center for Computational Sciences, University of Tsukuba</p>
-    <p style="font-size:.9rem;">&copy; <span id="year"></span> Atmospheric Informatics Laboratory</p>
+    <p style="margin-bottom:8px;" data-i18n="footer_affiliation">Center for Computational Sciences, University of Tsukuba</p>
+    <p style="font-size:.9rem;">&copy; <span id="year"></span> <span data-i18n="lab_name">Atmospheric Informatics Laboratory</span></p>
   </div>
 </footer>
 
@@ -126,7 +189,7 @@ let lang = (localStorage.getItem('lang') || navigator.language || 'en').startsWi
 let ui = {};
 
 function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}
-async function fetchFile(path){try{const r=await fetch(path);if(!r.ok) throw new Error(r.status);return await r.text()}catch(e){console.warn('Could not load',path,e.message);return null}}
+async function fetchFile(path){if(location.protocol==='file:'){const t=window.OFFLINE_DATA?.[path];if(t==null) console.warn('Missing offline data for',path,'- run scripts/build-offline.py');return t??null}try{const r=await fetch(path);if(!r.ok) throw new Error(r.status);return await r.text()}catch(e){console.warn('Could not load',path,e.message);return null}}
 
 function applyUI(){
   const t = ui[lang];
@@ -159,32 +222,106 @@ function observeAnims(){
   document.querySelectorAll('.anim').forEach(el => obs.observe(el));
 }
 
+/* ── Ordering: Latin alphabet on the English page, 五十音 on the Japanese page ── */
+// Gojūon (五十音) sort key from a romanised name, e.g. "NAKAMURA Koki" -> [na, ka, mu, ra, ko, u?...]
+const GOJUON = ['a','i','u','e','o','ka','ki','ku','ke','ko','sa','shi','su','se','so','ta','chi','tsu','te','to',
+  'na','ni','nu','ne','no','ha','hi','fu','he','ho','ma','mi','mu','me','mo','ya','yu','yo','ra','ri','ru','re','ro','wa','wo','n'];
+const KANA = (() => {
+  const m = {};
+  GOJUON.forEach((s, i) => { m[s] = [i]; });
+  const alias = { si:'shi', ti:'chi', tu:'tsu', hu:'fu', zi:'shi', ji:'shi', di:'chi', du:'tsu', zu:'su',
+    ga:'ka', gi:'ki', gu:'ku', ge:'ke', go:'ko', za:'sa', ze:'se', zo:'so', da:'ta', de:'te', do:'to',
+    ba:'ha', bi:'hi', bu:'fu', be:'he', bo:'ho', pa:'ha', pi:'hi', pu:'fu', pe:'he', po:'ho',
+    va:'ha', vi:'hi', vu:'fu', ve:'he', vo:'ho', la:'ra', li:'ri', lu:'ru', le:'re', lo:'ro',
+    ca:'ka', co:'ko', cu:'ku', qa:'ka', qu:'ku', xa:'sa', xi:'shi', xu:'su', xe:'se', xo:'so',
+    fa:'fu', fi:'fu', fe:'fu', fo:'fu', wi:'u', we:'u', ye:'i', yi:'i', ce:'se', ci:'shi', je:'shi', jo:'shi', ja:'shi', ju:'shi' };
+  for (const [k, v] of Object.entries(alias)) m[k] = m[v];
+  // Contracted sounds (kya, sho, chu ...): base syllable followed by ya/yu/yo.
+  for (const c of ['k','g','n','h','b','p','m','r']) for (const y of ['a','u','o']) m[c + 'y' + y] = [...m[c + 'i'], ...m['y' + y]];
+  for (const [c, base] of [['sh','shi'],['ch','chi'],['j','shi']]) for (const v of ['a','u','o']) m[c + v] = [...m[base], ...m['y' + v]];
+  m.she = m.shi; m.che = m.chi; m.tsa = m.tsu;
+  return m;
+})();
+function kanaKey(romaji) {
+  const s = (romaji || '').toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
+  const key = [];
+  let i0 = /^n[^aeiouy]/.test(s) ? 1 : 0;   // Nguyen -> guen (グエン)
+  for (let i = i0; i < s.length;) {
+    // double consonant (kk, tt, ss ...) = small tsu, sorted as tsu
+    if (s[i] === s[i + 1] && !'aeioun'.includes(s[i])) { key.push(...KANA.tsu); i++; continue; }
+    let hit = null;
+    for (const len of [3, 2, 1]) { const part = s.slice(i, i + len); if (KANA[part]) { hit = part; break; } }
+    if (hit) { key.push(...KANA[hit]); i += hit.length; continue; }
+    // stray consonant (e.g. final "l" in Paudel): sort like its u-row syllable, else ん
+    const u = KANA[s[i] + 'u'];
+    key.push(...(u || KANA.n)); i++;
+  }
+  return key;
+}
+function compareKana(a, b) {
+  const x = kanaKey(a), y = kanaKey(b);
+  for (let i = 0; i < Math.min(x.length, y.length); i++) if (x[i] !== y[i]) return x[i] - y[i];
+  return x.length - y.length;
+}
+
+// Fixed group order, so a new row can be added anywhere in members.xlsx.
+const GROUP_ORDER = ['pi', 'postdoc', 'visit', 'phd', 'master', 'ug', 'rs', 'as', 'alumni'];
+function compareNames(a, b){
+  if (lang === 'ja') return compareKana(a.nameEn || a.name, b.nameEn || b.name) || (a.nameEn || a.name).localeCompare(b.nameEn || b.name);
+  return (a.nameEn || a.name).localeCompare(b.nameEn || b.name, 'en', { sensitivity: 'base' });
+}
+
 async function loadMembers(){
-  const text = await fetchFile('data/members.csv');
+  const text = await fetchFile('data/generated/members.csv');
+  const awardsText = await fetchFile('data/awards.csv');
+  const awards = awardsText ? Papa.parse(awardsText.trim(), { header:true, skipEmptyLines:true }).data.sort((a, b) => (b.date || '').localeCompare(a.date || '')) : [];
   if(!text) return;
   const { data } = Papa.parse(text.trim(), { header:true, skipEmptyLines:true });
   const grid = document.getElementById('team-grid');
   grid.innerHTML = '';
 
+  // Students: year (B/M/D + n) and graduation are derived from "enrolled" (YYYY-MM).
+  // After enrolled + standard length (or "finish"), they are listed under Alumni automatically.
+  const PROGRAM = { ug: { prefix: 'B', years: 4, degree: 'B' }, master: { prefix: 'M', years: 2, degree: 'M' }, phd: { prefix: 'D', years: 3, degree: 'D' } };
+  const ym = v => { const m = /^(\d{4})-(\d{1,2})/.exec(v || ''); return m ? +m[1] * 12 + (+m[2] - 1) : null; };
+  const today = new Date(); const NOW = today.getFullYear() * 12 + today.getMonth();
+  data.forEach(row => {
+    const prog = PROGRAM[(row.category || '').trim().toLowerCase()];
+    const start = ym(row.enrolled);
+    if (!prog || start == null) return;
+    const end = ym(row.finish) ?? (start + prog.years * 12 - 1);   // last month of the programme
+    if (NOW > end) {
+      row.category = 'alumni';
+      row.graduated = row.graduated || String(Math.floor(end / 12));
+      row.degree = row.degree || prog.degree;
+      row.grade = '';
+    } else if (NOW >= start) {
+      row.grade = prog.prefix + (Math.floor((NOW - start) / 12) + 1);
+    }
+  });
+
   const rows = data
     .map((row, idx) => {
-      const pickLocalized = (baseKey) => {
-        const en = (row[`${baseKey}_en`] || '').trim();
-        const ja = (row[`${baseKey}_ja`] || '').trim();
-        return lang === 'ja' ? (ja || en) : (en || ja);
-      };
+      // Optional fields: current language only, so a page never mixes EN and JA.
+      const pickLocalized = (baseKey) => (row[`${baseKey}_${lang}`] || '').trim();
+      // Thesis titles: fall back to English when a student has no Japanese title.
+      const pickThesis = (baseKey) => pickLocalized(baseKey) || (row[`${baseKey}_en`] || '').trim();
       const name = (lang==='ja' && row.name_ja?.trim() ? row.name_ja : row.name_en)?.trim() || row.name?.trim() || row.name_en?.trim() || row.name_ja?.trim() || '';
       const roleEn = row.role_en?.trim() || row.role?.trim() || '';
       const roleJa = row.role_ja?.trim() || row.role?.trim() || '';
       const role = (lang==='ja' && roleJa ? roleJa : roleEn) || roleEn || roleJa || '';
-      const subRole = (lang==='ja' && row.sub_role_ja?.trim() ? row.sub_role_ja : row.sub_role_en)?.trim() || row.sub_role?.trim() || row.sub_role_en?.trim() || row.sub_role_ja?.trim() || '';
-      const grade = (lang==='ja' && row.grade_ja?.trim() ? row.grade_ja : row.grade_en)?.trim() || row.grade?.trim() || row.grade_en?.trim() || row.grade_ja?.trim() || '';
-      const researchArea = (lang==='ja' && row.research_area_ja?.trim() ? row.research_area_ja : row.research_area_en)?.trim() || row.research_area?.trim() || row.research_area_en?.trim() || row.research_area_ja?.trim() || '';
-      const thesisUg = pickLocalized('thesis_ug');
-      const thesisMaster = pickLocalized('thesis_master');
-      const thesisPhd = pickLocalized('thesis_phd');
-      const personalDesc = (lang==='ja' && row.personal_desc_ja?.trim() ? row.personal_desc_ja : row.personal_desc_en)?.trim() || row.personal_desc?.trim() || row.personal_desc_en?.trim() || row.personal_desc_ja?.trim() || '';
-      const photo = row.photo?.trim() || '';
+      const subRole = pickLocalized('sub_role');
+      const grade = (row.grade || '').trim();   // computed from "enrolled" above
+      const researchArea = pickLocalized('research_area');
+      const thesisUg = pickThesis('thesis_ug');
+      const thesisMaster = pickThesis('thesis_master');
+      const thesisPhd = pickThesis('thesis_phd');
+      const personalDesc = pickLocalized('personal_desc');
+      const graduated = (row.graduated || '').trim();
+      const degree = (row.degree || '').trim();
+      const now = pickLocalized('now');
+      const photoRaw = row.photo?.trim() || '';
+      const photo = photoRaw && !photoRaw.includes('/') ? `assets/photos/${photoRaw}` : photoRaw;  // file name only -> assets/photos/
       const link  = row.personal_page?.trim() || row.link?.trim() || '';
       const category = (row.category || '').trim().toLowerCase() || 'other';
       const categoryLabelEn = row.category_en?.trim() || '';
@@ -197,15 +334,29 @@ async function loadMembers(){
       const showRole = showRoleRaw ? (showRoleRaw === 'true') : false;
       const active = ((row.active || 'true').trim().toLowerCase() !== 'false');
       return {
-        name, role, roleEn, roleJa, subRole, grade, photo, link, category, categoryLabelEn, categoryLabelJa,
-        researchArea, thesisUg, thesisMaster, thesisPhd, personalDesc,
+        name, nameEn: (row.name_en || '').trim(), enrolled: (row.enrolled || '').trim(), role, roleEn, roleJa, subRole, grade, photo, link, category, categoryLabelEn, categoryLabelJa,
+        researchArea, thesisUg, thesisMaster, thesisPhd, personalDesc, graduated, degree, now,
         categoryOrder: Number.isFinite(categoryOrderRaw) ? categoryOrderRaw : 999,
         sortOrder: Number.isFinite(sortOrder) ? sortOrder : (idx + 1),
         showRole,
         active
       };
     })
-    .filter(row => row.active);
+    .filter(row => row.active && row.name);
+
+  // Head-count strip (computed from the data, after students who finished moved to Alumni)
+  const count = cats => rows.filter(r => cats.includes(r.category)).length;
+  const T = k => ui[lang]?.[k] ?? ui.en?.[k] ?? k;
+  const stats = [
+    [rows.filter(r => r.category !== 'alumni').length, 'stat_members'],
+    [count(['pi', 'postdoc', 'visit']), 'stat_researchers'],
+    [count(['phd']), 'stat_phd'],
+    [count(['master']), 'stat_master'],
+    [count(['ug']), 'stat_ug'],
+    [count(['rs']), 'stat_rs'],
+    [count(['alumni']), 'stat_alumni'],
+  ].filter(([n]) => n > 0);
+  document.getElementById('stats').innerHTML = stats.map(([n, k]) => `<div class="stat"><div class="stat-num">${n}</div><div class="stat-label">${T(k)}</div></div>`).join('');
 
   const categoryInfo = {};
   rows.forEach(row => {
@@ -218,6 +369,9 @@ async function loadMembers(){
     if(!Number.isFinite(categoryInfo[row.category].minSort) || row.sortOrder < categoryInfo[row.category].minSort) {
       categoryInfo[row.category].minSort = row.sortOrder;
     }
+    const g = `group_${row.category}`;
+    if(!categoryInfo[row.category].en) categoryInfo[row.category].en = row.categoryLabelEn || ui.en?.[g] || '';
+    if(!categoryInfo[row.category].ja) categoryInfo[row.category].ja = row.categoryLabelJa || ui.ja?.[g] || '';
     if(!categoryInfo[row.category].en && row.categoryLabelEn) categoryInfo[row.category].en = row.categoryLabelEn;
     if(!categoryInfo[row.category].ja && row.categoryLabelJa) categoryInfo[row.category].ja = row.categoryLabelJa;
     if(!categoryInfo[row.category].en && row.roleEn) categoryInfo[row.category].en = row.roleEn;
@@ -230,51 +384,72 @@ async function loadMembers(){
     }
   });
 
+  const rank = c => { const k = GROUP_ORDER.indexOf(c); return k < 0 ? GROUP_ORDER.length - 1 : k; };
   rows.sort((a,b) => {
-    const ao = categoryInfo[a.category]?.order ?? 999;
-    const bo = categoryInfo[b.category]?.order ?? 999;
-    if(ao !== bo) return ao - bo;
-    const al = (lang==='ja' ? categoryInfo[a.category]?.ja : categoryInfo[a.category]?.en) || categoryInfo[a.category]?.en || categoryInfo[a.category]?.ja || a.category;
-    const bl = (lang==='ja' ? categoryInfo[b.category]?.ja : categoryInfo[b.category]?.en) || categoryInfo[b.category]?.en || categoryInfo[b.category]?.ja || b.category;
-    if(al !== bl) return al.localeCompare(bl);
-    if(a.sortOrder !== b.sortOrder) return a.sortOrder - b.sortOrder;
-    return a.name.localeCompare(b.name);
-  });
-
-  let lastCategory = '';
-  let memberIdx = 0;
-  rows.forEach(row => {
-    const sectionLabel = (lang==='ja' ? categoryInfo[row.category]?.ja : categoryInfo[row.category]?.en) || categoryInfo[row.category]?.en || categoryInfo[row.category]?.ja || row.category;
-    if(sectionLabel !== lastCategory){
-      grid.innerHTML += `<div class="member-group-label">${sectionLabel}</div>`;
-      lastCategory = sectionLabel;
+    if (a.category !== b.category) return rank(a.category) - rank(b.category) || a.category.localeCompare(b.category);
+    if (a.category === 'alumni') return (b.graduated || '').localeCompare(a.graduated || '') || compareNames(a, b);
+    if (PROGRAM[a.category]) {   // students: year (seniors first) -> intake month (April above September) -> name
+      const ea = ym(a.enrolled), eb = ym(b.enrolled);
+      if (ea !== eb) return ea == null ? 1 : eb == null ? -1 : ea - eb;
     }
-
-    const delay = memberIdx < 4 ? `anim-delay-${(memberIdx%4)+1}` : '';
-    memberIdx += 1;
-
-    const iconOnlyPhoto = !row.photo || /placeholder\.(jpg|jpeg|png|webp|gif)$/i.test(row.photo);
-    const photoHtml = iconOnlyPhoto ? '' : `<img src="${row.photo}" alt="${row.name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`;
-    const placeholderHtml = `<div class="member-placeholder" ${iconOnlyPhoto?'':'style="display:none"'}>👤</div>`;
-    const overlay = row.link ? `<div class="member-overlay"><span>🔗</span></div>` : '';
-    const nameLine = row.grade ? `${row.name} (${row.grade})` : row.name;
-    const roleHtml = (row.showRole && row.role) ? `<div class="member-role">${row.role}</div>` : '';
-    const subRoleHtml = row.subRole ? `<div class="member-subrole">${row.subRole}</div>` : '';
-    const labels = lang==='ja'
-      ? { area:'研究分野', ug:'学士論文', ms:'修士論文', phd:'博士論文', profile:'自己紹介', page:'個人ページ' }
-      : { area:'Research Area', ug:'UG Thesis', ms:'Master Thesis', phd:'Doctoral Thesis', profile:'Profile', page:'Personal Page' };
-    const metaLines = [];
-    if(row.researchArea) metaLines.push(`<div class="member-meta-line"><span class="member-meta-label">${labels.area}:</span>${row.researchArea}</div>`);
-    if(row.thesisPhd) metaLines.push(`<div class="member-meta-line"><span class="member-meta-label">${labels.phd}:</span>${row.thesisPhd}</div>`);
-    if(row.thesisMaster) metaLines.push(`<div class="member-meta-line"><span class="member-meta-label">${labels.ms}:</span>${row.thesisMaster}</div>`);
-    if(row.thesisUg) metaLines.push(`<div class="member-meta-line"><span class="member-meta-label">${labels.ug}:</span>${row.thesisUg}</div>`);
-    const metaHtml = metaLines.length ? `<div class="member-meta">${metaLines.join('')}</div>` : '';
-    const personalHtml = row.personalDesc ? `<div class="member-personal"><span class="member-meta-label">${labels.profile}:</span>${row.personalDesc}</div>` : '';
-    const linksHtml = row.link ? `<div class="member-links"><a class="member-link" href="${row.link}" target="_blank" rel="noopener noreferrer">${labels.page}</a></div>` : '';
-    const inner = `<div class="member-photo-wrap">${photoHtml}${placeholderHtml}${overlay}</div><div class="member-name">${nameLine}</div>${roleHtml}${subRoleHtml}${metaHtml}${personalHtml}${linksHtml}`;
-    grid.innerHTML += `<div class="member-card anim ${delay}">${inner}</div>`;
+    return compareNames(a, b);
   });
 
+  const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const LINK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+  const labels = lang==='ja'
+    ? { area:'研究キーワード', ug:'卒業論文', ms:'修士論文', phd:'博士論文', profile:'自己紹介', page:'個人ページ', thesis:'論文', now:'現在', degB:'学士', degM:'修士', degD:'博士' }
+    : { area:'Research keywords', ug:'BSc thesis', ms:'MSc thesis', phd:'PhD thesis', profile:'Profile', page:'Personal page', thesis:'Thesis', now:'Now', degB:'BSc', degM:'MSc', degD:'PhD' };
+  // Initials from the romanised name, e.g. "NAKAMURA Koki" -> "NK".
+  const initials = r => (r.nameEn || r.name).split(/[\s-]+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('');
+
+  const groups = [];
+  rows.forEach(row => {
+    const label = (lang==='ja' ? categoryInfo[row.category]?.ja : categoryInfo[row.category]?.en) || categoryInfo[row.category]?.en || categoryInfo[row.category]?.ja || row.category;
+    const last = groups[groups.length - 1];
+    if (last && last.label === label) last.items.push(row); else groups.push({ label, cat: row.category, items: [row] });
+  });
+
+  grid.innerHTML = groups.map(g => {
+    const byYear = PROGRAM[g.cat] && new Set(g.items.map(r => r.grade)).size > 1;
+    let lastGrade = null;
+    return `<section class="group${byYear ? ' by-year' : ''}"><h2 class="group-title">${esc(g.label)}</h2><div class="people">${g.items.map(row => {
+    let sub = '';
+    if (byYear && row.grade !== lastGrade) { lastGrade = row.grade; sub = `<div class="subgroup">${esc(row.grade || '—')}</div>`; }
+    const lead = g.cat === 'pi';
+    if (g.cat === 'alumni') {
+      const deg = { B: labels.degB, M: labels.degM, D: labels.degD }[row.degree.toUpperCase()] || row.degree;
+      const thesis = { B: row.thesisUg, M: row.thesisMaster, D: row.thesisPhd }[row.degree.toUpperCase()] || row.thesisPhd || row.thesisMaster || row.thesisUg;
+      const name = row.link ? `<a href="${esc(row.link)}" target="_blank" rel="noopener noreferrer">${esc(row.name)}</a>` : esc(row.name);
+      return `<article class="alum">
+        <div class="alum-year">${esc(row.graduated)}</div>
+        <div><h3 class="person-name">${name}</h3>${deg ? `<span class="grade">${esc(deg)}</span>` : ''}</div>
+        <div class="details">${thesis ? `<dl class="detail thesis"><dt>${esc(labels.thesis)}</dt><dd>${esc(thesis)}</dd></dl>` : ''}${row.now ? `<dl class="detail"><dt>${esc(labels.now)}</dt><dd>${esc(row.now)}</dd></dl>` : ''}</div>
+      </article>`;
+    }
+    const hasPhoto = row.photo && !/placeholder\.(jpg|jpeg|png|webp|gif)$/i.test(row.photo);
+    const avatar = `<div class="avatar">${hasPhoto ? `<img src="${esc(row.photo)}" alt="${esc(row.name)}" loading="lazy" onerror="this.replaceWith(document.createTextNode('${initials(row)}'))">` : initials(row)}</div>`;
+    const name = row.link ? `<a href="${esc(row.link)}" target="_blank" rel="noopener noreferrer">${esc(row.name)}</a>` : esc(row.name);
+    const meta = [];
+    if (row.researchArea) meta.push([labels.area, row.researchArea]);
+    if (row.thesisPhd) meta.push([labels.phd, row.thesisPhd, true]);
+    if (row.thesisMaster) meta.push([labels.ms, row.thesisMaster, true]);
+    if (row.thesisUg) meta.push([labels.ug, row.thesisUg, true]);
+    if (row.personalDesc && !lead) meta.push([labels.profile, row.personalDesc]);
+    const details = meta.map(([k, v, thesis]) => `<dl class="detail${thesis ? ' thesis' : ''}"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></dl>`).join('')
+      + (row.link ? `<a class="person-link" href="${esc(row.link)}" target="_blank" rel="noopener noreferrer">${esc(labels.page)} ${LINK}</a>` : '');
+    const head = `<h3 class="person-name">${name}</h3>${row.grade ? `<span class="grade">${esc(row.grade)}</span>` : ''}${row.subRole ? `<div class="person-role">${esc(row.subRole)}</div>` : ''}`;
+    // PI: honours & awards from data/awards.csv
+    const honours = lead && awards.length ? `<div class="honours"><h4>${lang === 'ja' ? '受賞歴' : 'Honours & Awards'}</h4><ol>${awards.map(a => {
+      const t = (lang === 'ja' ? a.title_ja : a.title_en) || a.title_en || a.title_ja;
+      const o = (lang === 'ja' ? a.org_ja : a.org_en) || '';
+      const title = a.link ? `<a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>` : esc(t);
+      return `<li><span class="yr">${esc((a.date || '').slice(0, 4))}</span><span>${title}${o ? `<span class="org"> — ${esc(o)}</span>` : ''}</span></li>`;
+    }).join('')}</ol></div>` : '';
+    if (lead) return sub + `<article class="person lead">${avatar}<div>${head}${row.personalDesc ? `<p class="bio">${esc(row.personalDesc)}</p>` : ''}${details ? `<div class="details">${details}</div>` : ''}${honours}</div></article>`;
+    return sub + `<article class="person${details ? '' : ' no-details'}">${avatar}<div class="person-head">${head}</div>${details ? `<div class="details">${details}</div>` : '<div></div>'}</article>`;
+  }).join('')}</div></section>`;
+  }).join('');
   observeAnims();
 }
 
