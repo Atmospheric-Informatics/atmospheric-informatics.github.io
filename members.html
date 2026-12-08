@@ -321,7 +321,9 @@ async function loadMembers(){
       const degree = (row.degree || '').trim();
       const now = pickLocalized('now');
       const photoRaw = row.photo?.trim() || '';
-      const photo = photoRaw && !photoRaw.includes('/') ? `assets/photos/${photoRaw}` : photoRaw;  // file name only -> assets/photos/
+      // Photos are shown only with the person's consent; otherwise their initials are used.
+      const consent = (row.photo_consent || '').trim().toUpperCase() === 'TRUE';
+      const photo = !consent ? '' : (photoRaw && !photoRaw.includes('/') ? `assets/photos/${photoRaw}` : photoRaw);  // file name only -> assets/photos/
       const link  = row.personal_page?.trim() || row.link?.trim() || '';
       const category = (row.category || '').trim().toLowerCase() || 'other';
       const categoryLabelEn = row.category_en?.trim() || '';

@@ -117,6 +117,7 @@ CHOICES = {
     "type": {"JSPS KAKENHI": "kakenhi", "Government": "government", "International": "international",
              "Foundation / society": "foundation", "Industry": "industry", "Other": "other"},
     "active": {"Yes": "TRUE", "No": "FALSE"},
+    "photo_consent": {"Yes": "TRUE", "No": "FALSE"},
 }
 
 
