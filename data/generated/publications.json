@@ -6,6 +6,88 @@
  "papers": [
   {
    "type": "journal",
+   "date": "2026-12-09",
+   "title": {
+    "en": "Climatic roofs for scalable urban cooling and energy resilience in tropical cities",
+    "ja": "Climatic roofs for scalable urban cooling and energy resilience in tropical cities"
+   },
+   "authors": {
+    "en": [
+     "Rupali Khatun",
+     "Ansar Khan",
+     "Samiran Khorat",
+     "Debashish Das",
+     "Quang Van Doan",
+     "Rafiq Hamdi",
+     "Hashem Akbari",
+     "Dev Niyogi",
+     "Mattheos Santamouris"
+    ],
+    "ja": [
+     "Rupali Khatun",
+     "Ansar Khan",
+     "Samiran Khora",
+     "Debashish Das",
+     "Quang Van Doan",
+     "Rafiq Hamdi",
+     "Hashem Akbari",
+     "Dev Niyogi",
+     "Mattheos Santamouris"
+    ]
+   },
+   "venue": {
+    "en": "Communications Earth &amp; Environment",
+    "ja": ""
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.1038/s43247-026-04112-8",
+   "url": "https://doi.org/10.1038/s43247-026-04112-8",
+   "open_access": false
+  },
+  {
+   "type": "journal",
+   "date": "2026-11-28",
+   "title": {
+    "en": "Wetland mapping in a tropical estuary using an integrated Object-Based Image Analysis (OBIA), Sentinel-2 imagery, and tree-based machine learning: A case study of the Cua Dai estuary, Vietnam",
+    "ja": "Wetland mapping in a tropical estuary using an integrated Object-Based Image Analysis (OBIA), Sentinel-2 imagery, and tree-based machine learning: A case study of the Cua Dai estuary, Vietnam"
+   },
+   "authors": {
+    "en": [
+     "Anh Tuan Tran",
+     "Thi Anh Nguyet Nguyen",
+     "Viet Hong Pham",
+     "Thi Tam Tran",
+     "Thuy Linh Nguyen",
+     "Hai Dang Vu",
+     "Le Phuong Vu",
+     "Quang-Van Doan"
+    ],
+    "ja": [
+     "Anh Tuan Tran",
+     "Thi Anh Nguyet Nguyen",
+     "Viet Hong Pham",
+     "Thi Tam Tran",
+     "Thuy Linh Nguyen",
+     "Hai Dang Vu",
+     "Le Phuong Vu",
+     "Quang-Van Doan"
+    ]
+   },
+   "venue": {
+    "en": "Vietnam Journal of Marine Science and Technology",
+    "ja": "Vietnam Journal of Marine Science and Technology"
+   },
+   "volume": "",
+   "number": "",
+   "pages": "",
+   "doi": "10.15625/1859-3097/24382",
+   "url": "https://doi.org/10.15625/1859-3097/24382",
+   "open_access": false
+  },
+  {
+   "type": "journal",
    "date": "2026-10-01",
    "title": {
     "en": "Assessing urban heat islands in Southeast Asia megacities: An integrated study of land use, climate change and heatwave occurrences",
